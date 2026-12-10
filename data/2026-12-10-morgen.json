@@ -1,0 +1,2271 @@
+{
+ "datum": "2026-12-10",
+ "zeit": "morgen",
+ "erstellt": "10.12.2026 05:35",
+ "intro": "Die Federal Reserve erhöht den Leitzins um 0,25 Prozent ‹‹SRC|Wirtschaftswoche|https://www.wiwo.de/politik/deutschland/fed-zinsentscheid-usnotenbank-erhoeht-leitzins-um-025-prozent/100276137.html››. Nvidia legt den Quartalsbericht vor, wobei das Grundgehalt von Huang auf einen Dollar sinkt ‹‹SRC|Handelsblatt Technik|https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-nvidia-legt-quartalsbericht-vor-huangs-grundgehalt-sinkt-auf-einen-dollar/100276553.html››.",
+ "wikipedia": {
+  "text": "Vor 50 Jahren (1976): Die Band Wings veröffent­licht ihr sechstes Album Wings over America; am selben Tag erscheint A Day at the Races, das fünfte Studio­album von Queen.",
+  "url": "https://de.wikipedia.org/wiki/Wings"
+ },
+ "destatis": {
+  "text": "Exporte im Oktober 2026: -2,1 % zum September 2026",
+  "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_427_51.html",
+  "quelle": "Destatis"
+ },
+ "wm": {},
+ "kategorien": [
+  {
+   "name": "🏛️ Innenpolitik",
+   "punkte": [
+    "• AfD hat Ulrich Siegmund zum Ministerpräsidenten in Sachsen‑Anhalt gewählt, die neue Landesregierung plant die Kündigung aller Rundfunkstaatsverträge und stellt ein ausschließlich männliches Kabinett mit umstrittenen Ministern zusammen ‹‹SRC|Tagesschau|https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html››‹‹SRC|Deutsche Welle|https://www.dw.com/en/afd-government-in-saxony-anhalt-how-far-right-is-it/a-80183494?maca=en-rss-en-all-1573-rdf››.",
+    "• Bundeskanzler Friedrich Merz versprach nach der Wahl, die Rechte aller Menschen, einschließlich Minderheiten, zu schützen ‹‹SRC|Deutsche Welle|https://www.dw.com/en/germany-merz-vows-to-protect-rights-of-everyone-including-minorities/live-80174550?maca=en-rss-en-all-1573-rdf››."
+   ],
+   "links": [
+    {
+     "quelle": "Tagesschau",
+     "titel": "Nach Siegmund-Wahl in Sachsen-Anhalt: Tumulte im Bundestag",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html",
+     "vorschau": "Die Ministerpräsidentenwahl in Sachsen-Anhalt hat auch den Bundestag beschäftigt. Die Befragung von Bundeskanzler Merz nutzte die Linke zu scharfen Attacken gegen die CDU. Merz hielt dagegen und nannte die Vorwürfe \"infam\"."
+    },
+    {
+     "quelle": "Deutsche Welle",
+     "titel": "Germany: Merz vows to protect rights of everyone, including minorities",
+     "url": "https://www.dw.com/en/germany-merz-vows-to-protect-rights-of-everyone-including-minorities/live-80174550?maca=en-rss-en-all-1573-rdf",
+     "vorschau": "Chancellor Friedrich Merz promised to protect the rights of everyone in Germany after the AfD's Ulrich Siegmund settled into his seat as premier of Saxony-Anhalt."
+    },
+    {
+     "quelle": "Deutschlandfunk",
+     "titel": "AfD an der Macht - Quantensprung für die Normalisierung",
+     "url": "https://www.deutschlandfunk.de/normalisierung-der-afd-100.html",
+     "vorschau": "Der neue AfD-Ministerpräsident bildet im Eiltempo sein Kabinett und startet die Regierungsarbeit. Die Bundes-AfD sieht darin den Auftakt auf dem Weg ins Kanzleramt. Welche Strategie verfolgt sie und wie können politische Gegner darauf reagieren? Zerback, Sarah"
+    },
+    {
+     "quelle": "Deutsche Welle",
+     "titel": "AfD government in Saxony-Anhalt: How far-right is it?",
+     "url": "https://www.dw.com/en/afd-government-in-saxony-anhalt-how-far-right-is-it/a-80183494?maca=en-rss-en-all-1573-rdf",
+     "vorschau": "The AfD has appointed an all-male cabinet for Saxony-Anhalt. Several of the new state ministers have neo-Nazi backgrounds or stand accused of having had ties to far-right extremist groups in the past."
+    },
+    {
+     "quelle": "NYT World",
+     "titel": "The Far Right AfD’s Win in Germany Rattles Europe",
+     "url": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
+     "vorschau": "A system built to prevent a rerun of Nazism worked for decades to marginalize parties deemed extreme. That’s over now, and Europe is rattled."
+    }
+   ],
+   "weitere": [
+    {
+     "quelle": "Wirtschaftswoche",
+     "titel": "Regierungsbefragung: Tumulte bei Befragung von Merz im Bundestag",
+     "url": "https://www.wiwo.de/politik/deutschland/regierungsbefragung-tumulte-bei-befragung-von-merz-im-bundestag/100276447.html",
+     "vorschau": "Die Schockwelle nach der Wahl eines AfD-Ministerpräsidenten erreicht den Bundestag. Die Befragung des Kanzlers nutzt die Linke zu scharfen Attacken gegen die CDU. Merz hält dagegen."
+    },
+    {
+     "quelle": "Tagesspiegel",
+     "titel": "Kanzlerberater Roland Koch (CDU): „Die SPD ist für AfD-Wahlerfolge mitverantwortlich“",
+     "url": "https://www.tagesspiegel.de/politik/kanzlerberater-roland-koch-cdu-die-spd-ist-fur-afd-wahlerfolge-mitverantwortlich-16386747.html",
+     "vorschau": "Hessens Ex-Ministerpräsident Roland Koch hält die Debatte über die Stimmen für Ulrich Siegmund (AfD) für „überflüssig“. Er wirft der SPD vor, Vereinbarungen verzögern und verwässern zu wollen."
+    },
+    {
+     "quelle": "Wirtschaftswoche",
+     "titel": "Ökostromförderung: Merz und Reiche segnen Energiekompromiss der Fraktionen ab",
+     "url": "https://www.wiwo.de/politik/deutschland/eeg-und-netzpaket-merz-und-reiche-segnen-energiekompromiss-der-fraktionen-ab/100275706.html",
+     "vorschau": "Nach langem Ringen könnten die Energiereformen nun doch noch in dieser Woche vom Bundestag verabschiedet werden. Das Kabinett will die deutlichen Änderungen der Fraktionen mittragen."
+    },
+    {
+     "quelle": "Tagesschau",
+     "titel": "Nach Siegmund-Wahl in Sachsen-Anhalt: Der geschwächte Kanzler",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/merz-nach-wahl-sachsen-anhalt-100.html",
+     "vorschau": "Der Kanzler ist nach der Wahl von Siegmund zum Ministerpräsidenten in Sachsen-Anhalt unter Druck: Er versucht es im Bundestag mit Vehemenz. Doch folgt ihm seine Partei noch? Merz steht eine unangenehmen Debatte bevor. Von K. Palzer."
+    },
+    {
+     "quelle": "Politico Europe",
+     "titel": "Hat die CDU ein AfD-Problem?",
+     "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/hat-die-cdu-ein-afd-problem/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "vorschau": "Eisige Stimmung oder Business as usual? Zum ersten Mal nimmt mit Ulrich Siegmund ein AfD-Ministerpräsident an der Ministerpräsidentenkonferenz teil. Rasmus Buchsteiner analysiert, wie die anderen Länderchefs reagieren und ob das vertrauliche Format der Runde nun vor dem Aus steht. Mitten in diese Lage platzt die Ankündigung von Manuela Schwesig, auch als direkte Antwort auf den […]"
+    },
+    {
+     "quelle": "Tagesschau",
+     "titel": "Schwesig zur Kandidatur für SPD-Vorsitz: \"Wir müssen die Partei sein, die Haltung zeigt\"",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/schwesig-tagesthemen-100.html",
+     "vorschau": "Im tagesthemen-Interview hat die SPD-Politikerin Schwesig ihre Kandidatur für den Parteivorsitz begründet. Sie wolle, dass die SPD wieder Orientierung gebe und Haltung zeige. Der \"Vormarsch der AfD\" müsse aufgehalten werden."
+    },
+    {
+     "quelle": "Tagesschau",
+     "titel": "Das Fachwissen sitzt im Kabinett Siegmund in der zweiten Reihe",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/kabinett-siegmund-sachsen-anhalt-100.html",
+     "vorschau": "Erstmals stellt die AfD in Sachsen-Anhalt eine Regierung. Acht Minister sollen das Parteiprogramm schnell umsetzen. Doch sie bringen wenig Erfahrung mit. Die Fachleute sitzen in der zweiten Reihe. Von Lars Frohmüller."
+    },
+    {
+     "quelle": "Zeit Online",
+     "titel": "Reaktionen auf AfD-Landesregierung: Weimer ruft zu Schutz von Kulturstätten in Sachsen-Anhalt vor AfD auf",
+     "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-ulrich-siegmund-ministerpraesident-sachsen-anhalt-kultur-justiz",
+     "vorschau": "Staatsminister Wolfram Weimer will Kultureinrichtungen in Sachsen-Anhalt vor der AfD-Landesregierung schützen. Der Richterbund fordert Änderungen zur Stärkung der Justiz."
+    },
+    {
+     "quelle": "Tagesspiegel",
+     "titel": "Erster AfD-Ministerpräsident: Umfrage: Jeder Dritte findet Wahl von Siegmund gut",
+     "url": "https://www.tagesspiegel.de/politik/dpa-erster-afd-ministerprasident-umfrage-jeder-dritte-findet-wahl-von-siegmund-gut-16390212.html",
+     "vorschau": "Sachsen-Anhalt hat den ersten AfD-Ministerpräsidenten Deutschlands. Viele halten ihn einer Umfrage zufolge für nicht geeignet für das Amt. Aber er hat auch einige Unterstützer - nicht nur im Osten."
+    },
+    {
+     "quelle": "Tagesschau",
+     "titel": "Schwesig will für SPD-Parteivorsitz kandidieren",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/spd-schwesig-kandidatur-100.html",
+     "vorschau": "Mitte Januar wird auf einem Bundesparteitag die komplette Führung der SPD neu gewählt. Nach Ex-Arbeitsminister Heil hat nun auch die Ministerpräsidentin von Mecklenburg-Vorpommern, Schwesig, ihre Kandidatur bekanntgegeben."
+    },
+    {
+     "quelle": "Tagesschau",
+     "titel": "Liveblog Sachsen-Anhalt: + AfD-Regierung will Rundfunkstaatsverträge kündigen +",
+     "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
+     "vorschau": "Sachsen-Anhalts neue AfD-Landesregierung plant offenbar, sämtliche Rundfunkstaatsverträge zu kündigen. Ex-Kanzlerin Merkel bezeichnet die Wahl Siegmunds zum Ministerpräsidenten als \"Einschnitt in die Geschichte\"."
+    },
+    {
+     "quelle": "Wirtschaftswoche",
+     "titel": "Machtkampf in der SPD: Schwesig kandidiert für SPD-Parteivorstand",
+     "url": "https://www.wiwo.de/politik/deutschland/machtkampf-in-der-spd-schwesig-kandidiert-fuer-spd-parteivorstand/100276523.html",
+     "vorschau": "Jetzt sind zwei im Rennen um den SPD-Vorsitz. Die Wunschkandidatin vieler erklärt ihre Kandidatur. Doch mit wem will sie die Partei führen?"
+    },
+    {
+     "quelle": "FT World",
+     "titel": "An alarming watershed in Germany",
+     "url": "https://www.ft.com/content/1990e45e-a255-4166-ad4c-6e8e1f53a167?syn-25a6b1a6=1",
+     "vorschau": "The AfD’s ascent to power in Saxony-Anhalt is a test for postwar democracy"
+    },
+    {
+     "quelle": "Tagesschau",
+     "titel": "Die erste Ministerpräsidentenkonferenz mit Siegmund",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/ministerpraesidentenkonferenz-siegmund-100.html",
+     "vorschau": "Kurz nach seiner Vereidigung in Sachsen-Anhalt nimmt mit Siegmund heute erstmals ein AfD-Politiker an der Konferenz der Regierungschefs der Bundesländer teil. Für die anderen Teilnehmer wird es ein Spagat. Von Chris Berdrow."
+    },
+    {
+     "quelle": "Deutschlandfunk",
+     "titel": "Sachsen-Anhalt: Eine Wahl und ihre Folgen",
+     "url": "https://www.deutschlandfunk.de/afd-ministerpraesident-die-folgen-der-wahl-von-ulrich-siegmund-in-sachsen-anhalt-100.html",
+     "vorschau": "Nach der Wahl des ersten AfD-Ministerpräsidenten in der Geschichte Deutschlands blickt die Bundesrepublik auf Sachsen-Anhalt: Wie geht es nun weiter? Was bedeutet diese Wahl - für das Bundesland, die Menschen dort und die Bundespolitik? Peetz, Katharina"
+    },
+    {
+     "quelle": "Deutschlandfunk",
+     "titel": "Verfassungsrechtlerin: Demokratie wird nicht abgeschafft, aber beschädigt",
+     "url": "https://www.deutschlandfunk.de/interview-prof-sophie-schoenberger-verfassungsrechtlerin-zu-sachsen-anhalt-100.html",
+     "vorschau": "Die AfD regiert in Sachsen-Anhalt ohne eigene Mehrheit. Doch viele politische Weichen kann sie auch allein stellen, erklärt Verfassungsrechtlerin Sophie Schönberger. Jetzt seien demokratische Kontrollmechanismen und die Zivilgesellschaft gefragt. Heinlein, Stefan"
+    },
+    {
+     "quelle": "Euractiv",
+     "titel": "Midterms misery for Socialists",
+     "url": "https://www.rapporteur.com/news/midterms-misery-for-socialists/",
+     "vorschau": "Also, in tonight’s edition: EU trade defence, Germany mulls AfD ban, right to disconnect"
+    }
+   ]
+  },
+  {
+   "name": "🌐 Großmächte & Geopolitik",
+   "punkte": [
+    "• US‑Außenminister Marco Rubio bezeichnete die Äußerungen von Präsident Zelenskyj als undankbar und warnte, dass ein Ende des russischen Krieges noch weit entfernt sei ‹‹SRC|Deutsche Welle|https://www.dw.com/en/ukraine-rubio-calls-zelenskyy-s-remarks-ungrateful-to-us/a-80186003?maca=en-rss-en-all-1573-rdf››.",
+    "• Die Huthi-Rebellen intensivieren Angriffe auf Saudi‑Arabien, was die US‑Militärstrategie gegen den Iran weiter verkompliziert ‹‹SRC|WSJ World|https://www.wsj.com/world/middle-east/the-houthis-are-destabilizing-the-middle-east-who-are-they-a54b57eb?mod=rss_worldnews››."
+   ],
+   "links": [
+    {
+     "quelle": "Deutsche Welle",
+     "titel": "Ukraine: Rubio calls Zelenskyy's remarks 'ungrateful' to US",
+     "url": "https://www.dw.com/en/ukraine-rubio-calls-zelenskyy-s-remarks-ungrateful-to-us/a-80186003?maca=en-rss-en-all-1573-rdf",
+     "vorschau": "Washington's top diplomat has told Kyiv to show more gratitude for US aid. Marco Rubio also warned that an end to Russia's war may be a long way off, even as other US negotiators point to progress in talks."
+    },
+    {
+     "quelle": "NYT US",
+     "titel": "Before Iran War, Top Commander Pushed for More Planning in Secret Message",
+     "url": "https://www.nytimes.com/2026/12/09/us/politics/iran-war-memo.html",
+     "vorschau": "The leader of U.S. forces in the Middle East laid out the risks of attacking Iran without clearer goals for what would come afterward. “Otherwise, we risk being left in a position that could be ugly,” he wrote."
+    },
+    {
+     "quelle": "WSJ World",
+     "titel": "Saudi Arabia’s Powerful Prince Stays in Shadows as Houthi Attacks Escalate",
+     "url": "https://www.wsj.com/world/middle-east/saudi-arabias-powerful-prince-stays-in-shadows-as-houthi-attacks-escalate-6b5c98c7?mod=rss_worldnews",
+     "vorschau": "Crown Prince Mohammed bin Salman, the frontman of the kingdom’s face-lift over the past decade, hasn’t addressed his nation over the strikes."
+    },
+    {
+     "quelle": "FT US",
+     "titel": "Rubio calls Zelenskyy ‘ungrateful’ as he downplays peace deal",
+     "url": "https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb?syn-25a6b1a6=1",
+     "vorschau": "US secretary of state casts doubt on quick end to Russia’s war in Ukraine days after FBI director visits Moscow"
+    },
+    {
+     "quelle": "WSJ World",
+     "titel": "The Houthis Are Destabilizing the Middle East. Who Are They?",
+     "url": "https://www.wsj.com/world/middle-east/the-houthis-are-destabilizing-the-middle-east-who-are-they-a54b57eb?mod=rss_worldnews",
+     "vorschau": "Increasingly bold attacks on Saudi Arabia are complicating the U.S. fight with Iran."
+    }
+   ],
+   "weitere": [
+    {
+     "quelle": "NYT World",
+     "titel": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
+     "url": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
+     "vorschau": "European leaders are eager to end Russia’s war against Ukraine, but not on Moscow’s terms, so despite President Trump’s assurances, they are making plans for continued fighting."
+    },
+    {
+     "quelle": "NYT US",
+     "titel": "Columns Begin to Go Up at President Trump’s White House Ballroom",
+     "url": "https://www.nytimes.com/2026/12/09/us/politics/columns-trump-white-house-ballroom.html",
+     "vorschau": "The site has largely been a pit of mud and rebar. But in recent months, a soaring concrete skeleton has emerged, with columns as one of the latest additions."
+    },
+    {
+     "quelle": "WSJ World",
+     "titel": "Five Takeaways From Marco Rubio’s Marathon End-of-Year Briefing",
+     "url": "https://www.wsj.com/politics/national-security/five-takeaways-from-marco-rubios-marathon-end-of-year-briefing-1f98a766?mod=rss_worldnews",
+     "vorschau": "The secretary of state spoke on topics ranging from Iran, Venezuela and the war in Ukraine, but was mum on his own 2028 ambitions."
+    },
+    {
+     "quelle": "NYT Politics",
+     "titel": "Pelosi Departs Seeing ‘Darkness’ of Trump and Hope in a New Congress",
+     "url": "https://www.nytimes.com/2026/12/09/us/politics/nancy-pelosi-farewell-congress-trump.html",
+     "vorschau": "Making her farewell rounds on Capitol Hill, the former speaker said Congress had failed to serve as a check on President Trump but could renew its role as Democrats assume power next month."
+    },
+    {
+     "quelle": "NYT US",
+     "titel": "Trump Officials Broke Law by Campaigning Against Mamdani, Watchdog Says",
+     "url": "https://www.nytimes.com/2026/12/09/us/politics/trump-officials-mamdani-hatch-act.html",
+     "vorschau": "The federal government’s Office of Special Counsel found that Howard Lutnick, Scott Bessent and Kristi Noem violated the Hatch Act. The White House defended cabinet secretaries’ actions as nothing out of the ordinary."
+    },
+    {
+     "quelle": "Guardian World",
+     "titel": "US seismologist was put on ‘secret’ trial in China because he is American, wife says",
+     "url": "https://www.theguardian.com/world/2026/dec/10/american-citizen-youlin-chen-secret-trial-china-nuclear-research-trump-xi-jinping-meeting",
+     "vorschau": "Trump and Xi have discussed Youlin Chen, who has studied underground nuclear tests, twice this year with the US leader expected to raise his case again at the G20 China has put an American seismologist on trial despite US efforts to secure his release, his family confirmed, a move that comes before President Donald Trump is expected to meet Chinese leader Xi Jinping next week. Youlin Chen , who has researched how to detect underground nuclear tests using seismological data, “had a one-day secret"
+    },
+    {
+     "quelle": "CNBC Finance",
+     "titel": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+     "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+     "vorschau": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable."
+    },
+    {
+     "quelle": "NYT US",
+     "titel": "Rubio Says U.S. Agencies Have Differences Over Nvidia Scandal and Chip Exports",
+     "url": "https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html",
+     "vorschau": "Secretary of State Marco Rubio said the State Department and the National Security Council had different priorities than the Commerce Department, which promotes business."
+    },
+    {
+     "quelle": "FT US",
+     "titel": "US government shutdown looms as Senate holds out for sweeping funding deal",
+     "url": "https://www.ft.com/content/f16b0234-29bb-4843-ba09-9f56c5de5822?syn-25a6b1a6=1",
+     "vorschau": "House of Representatives has passed a narrow bill to keep the government funded until March"
+    },
+    {
+     "quelle": "NYT Economy",
+     "titel": "Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.",
+     "url": "https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html",
+     "vorschau": "Few economists agreed with President Trump’s argument that high interest rates were stifling growth and threatening a fiscal “disaster.”"
+    },
+    {
+     "quelle": "NYT US",
+     "titel": "Trump’s Attorney General Pushes New York to Accept Federal Agents to Combat Subway Crime",
+     "url": "https://www.nytimes.com/2026/12/09/us/politics/new-york-subway-attack-blanche-mamdani.html",
+     "vorschau": "“The only path forward” was a surge of federal law enforcement, the U.S. attorney general said in a letter to Mayor Zohran Mamdani, echoing an offer President Trump made to the mayor."
+    },
+    {
+     "quelle": "NYT US",
+     "titel": "Trump Orders Review of Pardon Industry He Helped Create",
+     "url": "https://www.nytimes.com/2026/12/09/us/politics/trump-pardons-clemency.html",
+     "vorschau": "The president tasked his White House lawyers with determining whether clemency seekers paid for assistance."
+    },
+    {
+     "quelle": "NYT Politics",
+     "titel": "Justices Will Weigh Whether Trump Policy Violates Anti-Torture Laws",
+     "url": "https://www.nytimes.com/2026/12/09/us/politics/justices-will-weigh-whether-trump-policy-violates-anti-torture-laws.html",
+     "vorschau": "A treaty, as codified into U.S. law by Congress, prohibits the government from deporting people to countries where it is “more likely than not” that they will face torture or persecution."
+    },
+    {
+     "quelle": "NYT World",
+     "titel": "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss",
+     "url": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
+     "vorschau": "Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say."
+    },
+    {
+     "quelle": "Guardian World",
+     "titel": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
+     "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
+     "vorschau": "Showcase of military prowess suggests Beijing is making significant technological advances despite spending much less than the US From submarine-hunting helicopters, uncrewed fighter jets and drones of all sizes to combat humanoid robots: a formidable array of hardware from across China’s armed forces is on display this week at the country’s most important airshow. The event in the southern city of Zhuhai has become a biennial showcase of the People’s Liberation Army (PLA)’s growing modernisatio"
+    },
+    {
+     "quelle": "Tagesspiegel",
+     "titel": "Ende einer politischen Ära?: Israel vor möglichem Machtwechsel: Was jetzt wichtig ist",
+     "url": "https://www.tagesspiegel.de/internationales/dpa-ende-einer-politischen-ara-israel-vor-moglichem-machtwechsel-was-jetzt-wichtig-ist-16390208.html",
+     "vorschau": "Nach Jahren an der Macht könnte für Benjamin Netanjahu heute der letzte Tag als israelischer Ministerpräsident anbrechen. Doch die von Gadi Eisenkot angestrebte Machtübernahme ist noch nicht sicher."
+    },
+    {
+     "quelle": "Tagesschau",
+     "titel": "Abstimmung in der Knesset: Kommt es zum Machtwechsel in Israel?",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-machtwechsel-abstimmung-100.html",
+     "vorschau": "Netanjahu könnte heute nach Jahren an der Macht in Israel abgelöst werden. Vor der entscheidenden Abstimmung konnte Oppositionschef Eisenkot seine Koalition erweitern. Doch eine Minderheitsregierung stünde vor schwierigen Kompromissen. Von B. Meier."
+    },
+    {
+     "quelle": "Zeit Online",
+     "titel": "USA und Russland: US-Justizministerium bestätigt Russlandreise von FBI-Chef Kash Patel",
+     "url": "https://www.zeit.de/politik/ausland/2026-12/kash-patel-fbi-russland-reise-todd-blanche",
+     "vorschau": "Erstmals seit über einem Jahrzehnt ist ein Direktor der US-Bundespolizei nach Moskau gereist. Kash Patel habe Gespräche über Cyberkriminalität und Terrorismus geführt."
+    },
+    {
+     "quelle": "Tagesspiegel",
+     "titel": "Tallinns Verteidigungsminister Marin Herem: „Russland spielt wie so oft die Opferrolle. Dabei haben sie angefangen“",
+     "url": "https://www.tagesspiegel.de/internationales/tallinns-verteidigungsminister-marin-herem-russland-spielt-wie-so-oft-die-opferrolle-dabei-haben-sie-angefangen-nicht-auf-russlands-aggression-zu-reagieren-hatte-viel-schlimmere-folgen-ich-versichere-ihnen-die-grenzschliessung-war-nur-der-16373001.html",
+     "vorschau": "Anfang Dezember ließ Estland seine Grenze zu Russland schließen. Der Verteidigungsminister rechnet mit größeren Angriffen aus Moskau. Er warnt: Sein Land sei darauf nicht ausreichend vorbereitet."
+    },
+    {
+     "quelle": "WSJ World",
+     "titel": "FBI Director Patel Makes Unannounced Trip to Russia",
+     "url": "https://www.wsj.com/us-news/law/fbi-director-patel-makes-unannounced-trip-to-russia-5e635299?mod=rss_worldnews",
+     "vorschau": "Speculation had swirled after online trackers spotted a U.S. government plane land in Moscow."
+    },
+    {
+     "quelle": "Guardian World",
+     "titel": "Kash Patel makes unannounced Moscow trip, first by an FBI director since 2013",
+     "url": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow",
+     "vorschau": "Axios reported Patel met with Russia’s Federal Security Service director Alexander Bortnikov, according to sources The FBI director, Kash Patel, made an unannounced visit to Moscow on Sunday, becoming the first head of the US agency to travel to Russia in over a decade. Patel, whose visit was first reported on Wednesday by Axios, met with Russian officials. Continue reading..."
+    },
+    {
+     "quelle": "Zeit Online",
+     "titel": "Chip-Konzern: Nvidia fürchtet erhebliche Strafen wegen Taiwan-Lieferungen",
+     "url": "https://www.zeit.de/news/2026-12/10/jahresgehalt-von-nvidia-chef-huang-sinkt-auf-einen-dollar",
+     "vorschau": ""
+    },
+    {
+     "quelle": "FT US",
+     "titel": "Fed defies Trump with interest rate rise and ‘hawkish’ projections",
+     "url": "https://www.ft.com/content/15c39cff-b87a-4f08-8e9f-67baf2901f96?syn-25a6b1a6=1",
+     "vorschau": "Central bank increases borrowing costs for second time in 2026 despite president’s demands for deep cuts"
+    },
+    {
+     "quelle": "FT US",
+     "titel": "Supreme Court questions Trump’s 24-hour deportations to third countries",
+     "url": "https://www.ft.com/content/fe9d6b12-2ce1-49b2-86c6-b351903a84f6?syn-25a6b1a6=1",
+     "vorschau": "Justices heard the first of three major cases on the president’s aggressive immigration policies"
+    },
+    {
+     "quelle": "Deutsche Welle",
+     "titel": "Trump lashes out at Fed after US interest rate hike",
+     "url": "https://www.dw.com/en/trump-lashes-out-at-fed-after-us-interest-rate-hike/a-80185881?maca=en-rss-en-all-1573-rdf",
+     "vorschau": "Trump says the Fed had the jitters and overreacted by raising rates that he wants to see being cut. The US central bank is signaling two more increases in 2027, which could keep mortgages and other loans expensive."
+    },
+    {
+     "quelle": "Deutsche Welle",
+     "titel": "Former ICC judge Pillay to collect Nobel Peace Prize in Oslo",
+     "url": "https://www.dw.com/en/former-icc-judge-pillay-to-collect-nobel-peace-prize-in-oslo/a-80184204?maca=en-rss-en-all-1573-rdf",
+     "vorschau": "South African jurist Navi Pillay will receive the prize for her work as an advocate for global justice. She said her compatriots see the award as a victory over US President Trump, though she says that is not the point."
+    },
+    {
+     "quelle": "CNBC Economy",
+     "titel": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+     "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+     "vorschau": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates."
+    },
+    {
+     "quelle": "CNBC Economy",
+     "titel": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
+     "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+     "vorschau": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence."
+    },
+    {
+     "quelle": "Tagesschau",
+     "titel": "Quartalsbericht: Nvidia befürchtet Strafen wegen Taiwan-Lieferungen",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-quartalsbericht-100.html",
+     "vorschau": "Wenn Nvidia-Chef Huang heute vor US-Abgeordneten erscheint, dürfte es auch um einen Kunden in Taiwan gehen. Um wen es geht, ist noch unklar - doch der Chipkonzern hält hohe Strafen für möglich. Zudem streicht Nvidia seinem Chef die Vergütung."
+    },
+    {
+     "quelle": "NYT US",
+     "titel": "Trump Administration Strips American Bar Association’s Ability to Accredit Law Schools",
+     "url": "https://www.nytimes.com/2026/12/09/us/american-bar-association-accreditation.html",
+     "vorschau": "The move is a blow to the nation’s largest legal organization and another example of the Trump administration’s efforts to reshape higher education."
+    },
+    {
+     "quelle": "NYT US",
+     "titel": "Trump Nominee Won’t Say if Women Can Be Fired for Getting Pregnant",
+     "url": "https://www.nytimes.com/2026/12/09/us/politics/trump-women-pregnant.html",
+     "vorschau": "Matthew Zandi, who would enforce workplace discrimination laws, declined to say it is illegal to fire workers for becoming pregnant — even though that is explicitly stated in a 1978 law."
+    },
+    {
+     "quelle": "NYT Politics",
+     "titel": "Not Fit to Print: What Steven Cheung’s Attack-Dog Style Revealed About the White House",
+     "url": "https://www.nytimes.com/2026/12/09/us/politics/steven-cheung-trump-white-house.html",
+     "vorschau": "Mr. Cheung never spoke from behind the White House lectern, but with his poisonous posts online, he made his voice heard."
+    },
+    {
+     "quelle": "NYT Politics",
+     "titel": "Trump’s Immigration Agenda Dominates the Supreme Court’s Term",
+     "url": "https://www.nytimes.com/2026/12/09/us/politics/trumps-immigration-agenda-supreme-court.html",
+     "vorschau": "The justices will hear at least three cases related to immigration this term, on deportations, detentions and asylum claims."
+    },
+    {
+     "quelle": "NYT World",
+     "titel": "Pakistan and Afghanistan Trade Strikes After Attack on Mining Project",
+     "url": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html",
+     "vorschau": "An insurgent attack on Pakistan’s most ambitious mining project inflamed tensions between the two countries, expanding their ‘open war’ to a new region."
+    },
+    {
+     "quelle": "WSJ World",
+     "titel": "Opinion | It’s True: Canada Needs to Beef Up Its Military",
+     "url": "https://www.wsj.com/opinion/its-true-canada-needs-to-beef-up-its-military-681e4b1f?mod=rss_worldnews",
+     "vorschau": "Donald Trump isn’t the first president to complain that Ottawa isn’t doing enough to defend North America."
+    },
+    {
+     "quelle": "WSJ World",
+     "titel": "Opinion | Will Gazans Reject Hamas?",
+     "url": "https://www.wsj.com/opinion/will-gazans-reject-hamas-c8d4bbea?mod=rss_worldnews",
+     "vorschau": "International leaders can talk all they want about rebuilding Gaza, but it won’t work until enough Gazans oppose the terrorist organization."
+    },
+    {
+     "quelle": "NYT World",
+     "titel": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
+     "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+     "vorschau": "Gadi Eisenkot’s agreement with an ultra-Orthodox Jewish party sets the stage for a vote in Parliament on the coalition on Thursday."
+    },
+    {
+     "quelle": "Zeit Online",
+     "titel": "Autoindustrie: US-Repräsentantenhaus genehmigt Stopp von Autoimporten aus China",
+     "url": "https://www.zeit.de/politik/ausland/2026-12/connected-vehicle-security-act-usa-chinesische-autos-gesetz",
+     "vorschau": "US-Abgeordnete sehen chinesische Autos als Bedrohung für die heimische Industrie und wollen deren Import verhindern. Der Senat muss dem Gesetzentwurf noch zustimmen."
+    },
+    {
+     "quelle": "WSJ World",
+     "titel": "China’s Censors Tackle Billionaire Romance and Other ‘Vulgar’ Microdrama Tropes",
+     "url": "https://www.wsj.com/world/china/chinas-censors-tackle-billionaire-romance-and-other-vulgar-microdrama-tropes-4c460036?mod=rss_worldnews",
+     "vorschau": "The Communist Party, on a mission to purify popular culture, is taking a stand against addictive, “low-quality” entertainment."
+    },
+    {
+     "quelle": "WSJ World",
+     "titel": "Opinion | Iran’s Regime Isn’t Dead, but Neither Is It ‘Resilient’",
+     "url": "https://www.wsj.com/opinion/irans-regime-isnt-dead-but-neither-is-it-resilient-91d20351?mod=rss_worldnews",
+     "vorschau": "It clings to power and makes the people it rules miserable. But the war has weakened it considerably."
+    },
+    {
+     "quelle": "Deutsche Welle",
+     "titel": "Israel: Eisenkot strikes deal with ultra-Orthodox party",
+     "url": "https://www.dw.com/en/israel-eisenkot-strikes-deal-with-ultra-orthodox-party/a-80184874?maca=en-rss-en-all-1573-rdf",
+     "vorschau": "Gadi Eisenkot's chances of forming a minority government received a boost on Wednesday when he reached a deal with United Torah Judaism. But reported compromises on military service exemptions could upset supporters."
+    },
+    {
+     "quelle": "Tagesschau",
+     "titel": "Israel: Eisenkot schließt Koalitionsvereinbarung mit Ultraorthodoxen",
+     "url": "https://www.tagesschau.de/ausland/europa/eisenkot-israel-koalition-100.html",
+     "vorschau": "Israels Oppositionsführer Eisenkot hat sich mit den Ultraorthodoxen auf eine Regierungsbeteiligung geeinigt. Am Donnerstag soll das Parlament über die Koalition abstimmen. Doch Eisenkots Mehrheit ist dünn - und auch im eigenen Lager gibt es Zweifel."
+    },
+    {
+     "quelle": "NYT US",
+     "titel": "FBI Director Kash Patel Stops in Russia for a Mystery Visit",
+     "url": "https://www.nytimes.com/2026/12/09/us/politics/kash-patel-fbi-russia-visit.html",
+     "vorschau": "The trip’s purpose remains unclear, but it was the first such trip by the director of the F.B.I. since Robert S. Mueller III visited in 2013."
+    },
+    {
+     "quelle": "NYT Economy",
+     "titel": "Fed Raises Rates as Officials Signal More Increases Ahead",
+     "url": "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html",
+     "vorschau": "The Federal Reserve on Wednesday made clear that it had more work to do to tame elevated inflation, despite President Trump’s calls for rate cuts."
+    },
+    {
+     "quelle": "WSJ US",
+     "titel": "Elizabeth Warren’s Next Target: AI Companies",
+     "url": "https://www.wsj.com/politics/policy/elizabeth-warrens-next-target-ai-companies-e7e9ce4f?mod=rss_Technology",
+     "vorschau": "The incoming chair of the Senate Banking Committee, which oversees chip exports, laid out her most detailed AI policies to date."
+    },
+    {
+     "quelle": "NYT US",
+     "titel": "House Passes Bill Limiting Stock Trades Across the Government",
+     "url": "https://www.nytimes.com/2026/12/09/us/politics/house-stock-trading-government-officials.html",
+     "vorschau": "The measure, which would apply to Congress, the president and the Supreme Court justices, has drawn broad support amid a public rebuke of corruption."
+    },
+    {
+     "quelle": "NYT Politics",
+     "titel": "House Votes to Ban Sales of Chinese Cars in the U.S.",
+     "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
+     "vorschau": "Critics warn that the protectionist legislation, which now moves to the Senate, could hinder American automakers’ ability to compete internationally."
+    },
+    {
+     "quelle": "NYT Politics",
+     "titel": "House Passes Bill to Avert Government Shutdown, but a Deal Is Elusive",
+     "url": "https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html",
+     "vorschau": "The House approved a measure to fund the government through March, but the Senate was still hoping to move a different one including a big year-end policy package."
+    },
+    {
+     "quelle": "FT US",
+     "titel": "US pleads with shipowners to take more risk to get oil through Strait of Hormuz",
+     "url": "https://www.ft.com/content/bee86882-cb78-49b4-8955-45af0e9ea78f?syn-25a6b1a6=1",
+     "vorschau": "American officials ask companies to transport larger volumes of crude through the strategic waterway despite attacks by Iran"
+    },
+    {
+     "quelle": "NYT US",
+     "titel": "Officials Say Wiretap Law Must Be Revived Now. Its Text Allows More Time.",
+     "url": "https://www.nytimes.com/2026/12/09/us/fisa-section-702-surveillance-law.html",
+     "vorschau": "Republican leaders are pushing to extend the law, known as Section 702 of FISA, through 2029 without major changes in the lame-duck session."
+    },
+    {
+     "quelle": "NYT World",
+     "titel": "Russian Court Sentences American to 10½ Years in Prison on Drug Charge",
+     "url": "https://www.nytimes.com/2026/12/09/world/europe/russia-american-ramos-drug-charge-prison.html",
+     "vorschau": "The court identified the man as Henry Joseph Ramos and said that he had been detained at a Moscow airport in March."
+    },
+    {
+     "quelle": "Politico Europe",
+     "titel": "Mark Carney",
+     "url": "https://www.politico.eu/list/politico-28-class-of-2027/mark-carney/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+     "vorschau": "Canada"
+    }
+   ]
+  },
+  {
+   "name": "💰 Wirtschaft",
+   "punkte": [
+    "• Die US-Notenbank Fed signalisiert eine weitere Zinsanhebung, um die Inflation länger zu bekämpfen ‹‹SRC|WSJ Markets|https://www.wsj.com/politics/policy/fed-signals-a-longer-inflation-fight-with-another-rate-hike-cfb29070?mod=rss_markets_main››.",
+    "• Der japanische Mischkonzern Mitsui kündigt an, seine Aktivitäten stärker auf die Bewältigung globaler Engpässe in Lebensmittel‑ und Energieversorgung zu konzentrieren ‹‹SRC|FT World|https://www.ft.com/content/47b8021a-c71f-4108-bf00-c2b22c3c457f?syn-25a6b1a6=1››."
+   ],
+   "links": [
+    {
+     "quelle": "CNBC Economy",
+     "titel": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+     "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+     "vorschau": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%."
+    },
+    {
+     "quelle": "Wirtschaftswoche",
+     "titel": "Fed-Sitzung: Rückgrat im Kampf gegen die Inflation beweisen? Das wäre ihre Chance gewesen",
+     "url": "https://www.wiwo.de/politik/ausland/fed-sitzung-rueckgrat-im-kampf-gegen-die-inflation-beweisen-das-waere-ihre-chance-gewesen/100275739.html",
+     "vorschau": "Die US-Notenbank hätte die Leitzinsen stärker anheben müssen. Gerade jetzt wäre die Gelegenheit günstig, die Finanzmärkte aufzurütteln. Ein Kommentar."
+    },
+    {
+     "quelle": "WSJ Markets",
+     "titel": "Fed Signals a Longer Inflation Fight With Another Rate Hike",
+     "url": "https://www.wsj.com/politics/policy/fed-signals-a-longer-inflation-fight-with-another-rate-hike-cfb29070?mod=rss_markets_main",
+     "vorschau": "Plus, the American Bar Association is stripped of authority to accredit law schools and home sales plunged to their lowest level since 2010."
+    },
+    {
+     "quelle": "FT World",
+     "titel": "Berkshire-backed Mitsui gears up for new age of food and energy scarcity",
+     "url": "https://www.ft.com/content/47b8021a-c71f-4108-bf00-c2b22c3c457f?syn-25a6b1a6=1",
+     "vorschau": "Japanese conglomerate plans to sharpen focus on responding to rise in global supply chain chokepoints"
+    },
+    {
+     "quelle": "Deutsche Welle",
+     "titel": "India boasts growth in 2026 report card, but who benefits?",
+     "url": "https://www.dw.com/en/india-boasts-growth-in-2026-report-card-but-who-benefits/a-80179871?maca=en-rss-en-all-1573-rdf",
+     "vorschau": "The government's year-end review highlighted strong economic growth and advances in green energy, but critics said progress on paper still does not trickle down to many households."
+    }
+   ],
+   "weitere": [
+    {
+     "quelle": "Euractiv",
+     "titel": "INTERVIEW: Várhelyi doubts mirror clauses will spark trade wars",
+     "url": "https://www.rapporteur.com/news/interview-varhelyi-doubts-mirror-clauses-will-spark-trade-wars/",
+     "vorschau": "The commissioner says trading partners already set their own import conditions and argues the EU can do the same"
+    },
+    {
+     "quelle": "Wirtschaftswoche",
+     "titel": "Geldanlage: Ist die Aktie von Berkshire Hathaway noch eine gute Basisanlage?",
+     "url": "https://www.wiwo.de/finanzen/geldanlage/berkshire-hathaway-aktie-eignet-sich-der-titel-als-basisanlage/100273762.html",
+     "vorschau": "Das Unternehmen des verstorbenen Starinvestors Warren Buffett galt lange als Investmentklassiker. Doch wie attraktiv ist die Aktie heute noch?"
+    }
+   ]
+  },
+  {
+   "name": "📊 Finanzen & Märkte",
+   "punkte": [
+    "• Die US-Notenbank Fed erhöht den Leitzins um 0,25 Prozentpunkte, weil die Inflation hartnäckig über dem Zielbereich bleibt ‹‹SRC|Wirtschaftswoche|https://www.wiwo.de/politik/deutschland/fed-zinsentscheid-usnotenbank-erhoeht-leitzins-um-025-prozent/100276137.html››.",
+    "• Asiatische Aktien steigen am Donnerstag, weil Investoren die Fed‑Zinsanhebung akzeptieren und KI‑bezogene Aktien besonders profitieren ‹‹SRC|WSJ Markets|https://www.wsj.com/finance/stocks/asian-stock-markets-rise-post-fed-as-ai-gains-cff3033f?mod=rss_markets_main››."
+   ],
+   "links": [
+    {
+     "quelle": "Wirtschaftswoche",
+     "titel": "Fed-Zinsentscheid: US‑Notenbank erhöht Leitzins um 0,25 Prozent",
+     "url": "https://www.wiwo.de/politik/deutschland/fed-zinsentscheid-usnotenbank-erhoeht-leitzins-um-025-prozent/100276137.html",
+     "vorschau": "Die Fed sieht von einem höheren Zinsschritt ab. In den USA hält sich die Inflation weiterhin hartnäckig über dem Zielbereich – und soll sogar noch höher als bislang gedacht bleiben."
+    },
+    {
+     "quelle": "FT US",
+     "titel": "Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections",
+     "url": "https://www.ft.com/content/9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a?syn-25a6b1a6=1",
+     "vorschau": "Fed increases borrowing costs for second time in 2026 despite president’s demands for deep cuts"
+    },
+    {
+     "quelle": "WSJ Markets",
+     "titel": "Asian Stock Markets Rise Post-Fed as AI Gains",
+     "url": "https://www.wsj.com/finance/stocks/asian-stock-markets-rise-post-fed-as-ai-gains-cff3033f?mod=rss_markets_main",
+     "vorschau": "Equities rose Thursday in Asia as investors took the Federal Reserve’s interest-rate hike in stride, and artificial intelligence-related stocks gained."
+    },
+    {
+     "quelle": "WSJ Markets",
+     "titel": "Major U.S. Stock Indexes Fall; Fed’s Warsh Defends Rate Increase",
+     "url": "https://www.wsj.com/finance/stocks/stock-futures-slide-with-nvidia-filing-fed-in-focus-d9903b71?mod=rss_markets_main",
+     "vorschau": "Stocks slipped as investors turned their attention to what the Federal Reserve will do after today’s rate hike as the central bank continues its fight against persistent inflation."
+    },
+    {
+     "quelle": "CNBC Finance",
+     "titel": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+     "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+     "vorschau": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase"
+    }
+   ],
+   "weitere": [
+    {
+     "quelle": "Zeit Online",
+     "titel": "Der US-Überblick am Morgen: US-Notenbank erhöht Leitzins, Shutdown noch nicht abgewendet",
+     "url": "https://www.zeit.de/politik/ausland/2026-12/usa-fed-leitzins-donald-trump-shutdown-fbi-ueberblick",
+     "vorschau": "Wegen der Inflation erhöht die Fed den Leitzins um 0,25 Prozentpunkte – zum Ärger Donald Trumps. Im US-Kongress steht eine Einigung zum Übergangshaushalt aus. Die Nacht"
+    },
+    {
+     "quelle": "NYT Economy",
+     "titel": "The recent stock market slide complicates the Fed’s interest rate plan.",
+     "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan",
+     "vorschau": ""
+    },
+    {
+     "quelle": "FT World",
+     "titel": "FirstFT: Federal Reserve raises rates and signals more increases in 2027",
+     "url": "https://www.ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2?syn-25a6b1a6=1",
+     "vorschau": "Also in today’s newsletter: Nvidia files delayed quarterly financials and Hong Kong passes ‘game-changing’ tax cuts"
+    },
+    {
+     "quelle": "Tagesschau",
+     "titel": "Kampf gegen Inflation: Fed hebt Leitzins an",
+     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/fed-zinserhoehung-100.html",
+     "vorschau": "Ein Abschwächen der Teuerungsrate ist in den USA nicht in Sicht. Die US-Notenbank versucht gegenzusteuern - und hebt den Leitzins zum zweiten Mal in diesem Jahr an. US-Präsident Trump hatte dagegen zuvor erneut eine Zinssenkung gefordert."
+    },
+    {
+     "quelle": "Tagesschau",
+     "titel": "Marktbericht: DAX auf Klettertour",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-fed-100.html",
+     "vorschau": "Der DAX hat sich zur Wochenmitte robust gezeigt und zugelegt. Dies trotz der Aussicht auf eine weitere Zinserhöhung in den USA sowie einer weiteren Gewinnwarnung von Volkswagen."
+    },
+    {
+     "quelle": "Wirtschaftswoche",
+     "titel": "Umbau bei S-Dax-Konzern: Der US-Chef von HelloFresh muss nach sieben Monaten schon wieder gehen",
+     "url": "https://www.wiwo.de/unternehmen/handel/umbau-bei-s-dax-konzern-der-us-chef-von-hellofresh-muss-nach-sieben-monaten-schon-wieder-gehen/100276494.html",
+     "vorschau": "Erneut muss eine Führungskraft von Hellofresh gehen. Intern soll Nordamerika-Chef Assaf Ronen wenige Anhänger gehabt haben."
+    },
+    {
+     "quelle": "Wirtschaftswoche",
+     "titel": "Hypothekenzinsen in den USA: Hiobsbotschaft vor Fed-Zinsentscheid – Geschäft mit Bestandshäusern bricht ein",
+     "url": "https://www.wiwo.de/finanzen/immobilien/hypothekenzinsen-in-den-usa-hiobsbotschaft-vor-fed-zinsentscheid-geschaeft-mit-bestandshaeusern-bricht-ein/100276482.html",
+     "vorschau": "Die Inflation hält sich hartnäckig hoch. Nun veröffentlicht der US-Maklerverband NAR neue Zahlen für das Geschäft mit Bestandsimmobilien."
+    },
+    {
+     "quelle": "Euractiv",
+     "titel": "ECB’s Lagarde urges ‘threat-proof’ central bank against encryption threats",
+     "url": "https://www.rapporteur.com/news/ecbs-lagarde-urges-threat-proof-central-bank-against-encryption-threats/",
+     "vorschau": "Rapid advancements in artificial intelligence and the anticipated arrival of ultra-powerful quantum computers are fuelling concerns"
+    },
+    {
+     "quelle": "FT US",
+     "titel": "US stocks set to fall as forecasts show more rate rises to come",
+     "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+     "vorschau": "Futures point to Nasdaq 100 and S&P 500 opening lower following hawkish interest rate projections"
+    },
+    {
+     "quelle": "Zeit Online",
+     "titel": "Digitales Bezahlen: EU einigt sich auf Gesetze für die Einführung des digitalen Euro",
+     "url": "https://www.zeit.de/wirtschaft/2026-12/digitaler-euro-ezb-eu-bargeld-zahlungen-wallet",
+     "vorschau": "Der digitale Euro soll Bargeld ergänzen und Europa unabhängiger von US-Zahlungsdienstleistern machen. Nun steht der rechtliche Rahmen. Die EZB plant den Start für 2029."
+    },
+    {
+     "quelle": "FT US",
+     "titel": "PKF accounting firms in US and UK in advanced talks to merge",
+     "url": "https://www.ft.com/content/1c1a266e-b087-4d2f-8f2a-b3aae820f065?syn-25a6b1a6=1",
+     "vorschau": "Expected deal involving PKF O’Connor Davies and PKF Littlejohn highlights how private equity is reshaping the industry"
+    },
+    {
+     "quelle": "WSJ Markets",
+     "titel": "U.S. Stocks Flat After Fed Hikes Rates, Hints at More ‘27 Increases",
+     "url": "https://www.wsj.com/finance/investing/u-s-stocks-little-changed-after-fed-hikes-rates-hints-at-more-increases-c5af6992?mod=rss_markets_main",
+     "vorschau": "U.S. stocks finished more or less flat as the Federal Reserve raised interest rates for the second time in Chairman Kevin Warsh’s term and signaled more hikes were ahead."
+    }
+   ]
+  },
+  {
+   "name": "💻 Tech & KI",
+   "punkte": [
+    "• Microsoft aktiviert Anthropic‑Modell Claude in Copilot für EU‑Unternehmen und informiert Nutzer nun über Datenschutz‑ und Kostenaspekte ‹‹SRC|Wirtschaftswoche|https://www.wiwo.de/technologie/digitale-welt/claude-in-microsoft-copilot-das-aendert-sich-fuer-unternehmen/100276366.html››.",
+    "• Nvidia reduziert Jensen Huangs Grundgehalt auf einen Dollar bis 2028, verzichtet auf Boni und Aktienpakete und listet zahlreiche Rechtsstreitigkeiten auf ‹‹SRC|WSJ US|https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?mod=rss_Technology››."
+   ],
+   "links": [
+    {
+     "quelle": "Wirtschaftswoche",
+     "titel": "Anthropic Claude: Microsoft holt Anthropic in die eigene Software",
+     "url": "https://www.wiwo.de/technologie/digitale-welt/claude-in-microsoft-copilot-das-aendert-sich-fuer-unternehmen/100276366.html",
+     "vorschau": "Microsoft schaltet nach ChatGPT nun auch Claude in Copilot für EU-Unternehmen frei. Was sich für Nutzer ändert und was Firmen zu Datenschutz und Kosten wissen müssen."
+    },
+    {
+     "quelle": "Handelsblatt Technik",
+     "titel": "Künstliche Intelligenz: Nvidia legt Quartalsbericht vor – Huangs Grundgehalt sinkt auf einen Dollar",
+     "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-nvidia-legt-quartalsbericht-vor-huangs-grundgehalt-sinkt-auf-einen-dollar/100276553.html",
+     "vorschau": "Nvidia hat die verzögerten Quartalsdaten noch fristgerecht nachgereicht. Der Konzern warnt vor „erheblichen Strafen“ wegen Taiwan-Lieferungen und plant, Huangs Gehalt auf einen Dollar zu kürzen."
+    },
+    {
+     "quelle": "WSJ US",
+     "titel": "Nvidia Cuts Jensen Huang’s Pay to $1 and Discloses New Legal Challenges",
+     "url": "https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?mod=rss_Technology",
+     "vorschau": "The chip maker detailed a list of investigations, lawsuits and risk factors connected to the CEO’s conduct and other governance issues."
+    },
+    {
+     "quelle": "FT US",
+     "titel": "Apollo chief warns Nvidia turmoil could undermine AI investment boom",
+     "url": "https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93?syn-25a6b1a6=1",
+     "vorschau": "Marc Rowan highlights risks of Silicon Valley’s dependence on the chipmaker for capital as well as computing power"
+    },
+    {
+     "quelle": "FT US",
+     "titel": "Nscale halts construction of $45bn Anthropic data centre",
+     "url": "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1",
+     "vorschau": "Pause comes as UK start-up races to secure financing for flagship project"
+    }
+   ],
+   "weitere": [
+    {
+     "quelle": "Zeit Online",
+     "titel": "US-Chiphersteller: Nvidia kürzt Jensen Huangs Jahresgehalt auf einen Dollar",
+     "url": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/nvidia-jensen-huang-gehalt-ein-dollar-spionage-megaspeed-china",
+     "vorschau": "Der in eine Spionageaffäre verwickelte Nvidia-Chef willigt ein, bis 2028 nur ein Grundgehalt zu beziehen. Auf Boni und Aktienpakete will der Milliardär verzichten."
+    },
+    {
+     "quelle": "Handelsblatt Technik",
+     "titel": "Deep Read: Beging Anthropic „einen der größten und dreistesten Diebstähle der Geschichte“?",
+     "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-musikverlage-fordern-milliarden-von-anthropic/100273930.html",
+     "vorschau": "US-Buchautoren bekommen nun Geld von Anthropic – das KI-Modell Claude wurde mit Raubkopien gefüttert. Ähnliche Klagen der Musikindustrie bedrohen nun das Geschäftsmodell der ganzen Branche."
+    },
+    {
+     "quelle": "WSJ US",
+     "titel": "Meta Faces U.K. Antitrust Scrutiny Over AI Agents",
+     "url": "https://www.wsj.com/tech/meta-faces-u-k-antitrust-investigation-over-ai-agents-52d854a1?mod=rss_Technology",
+     "vorschau": "U.K. antitrust officials launched an investigation into Meta Platforms, saying the company behind the Muse artificial-intelligence agent might be stifling competition."
+    },
+    {
+     "quelle": "Handelsblatt Technik",
+     "titel": "Künstliche Intelligenz: Broadcom übertrifft Erwartungen – KI‑Boom treibt Geschäft an",
+     "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-broadcom-uebertrifft-erwartungen-kiboom-treibt-geschaeft-an/100276550.html",
+     "vorschau": "Vor allem die Nachfrage nach maßgeschneiderten KI-Chips treibt das Geschäft beim Chiphersteller Broadcom an. Konzernchef Hock Tan rechnet allein in diesem Bereich mit Erlösen von 26 Milliarden Dollar."
+    },
+    {
+     "quelle": "WSJ World",
+     "titel": "Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls",
+     "url": "https://www.wsj.com/tech/chinese-tech-is-trying-to-access-nvidia-chips-in-america-to-skirt-export-controls-35d8e404?mod=rss_worldnews",
+     "vorschau": "Chinese tech-company executive Lydia Zhang said she spent a week in Silicon Valley in late November trying to figure out whether the idea would work."
+    },
+    {
+     "quelle": "FT US",
+     "titel": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
+     "url": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
+     "vorschau": "Chip giant missed 10-Q filing deadline after flagging ‘material weaknesses’ following revelations of its CEO’s affairs"
+    },
+    {
+     "quelle": "WSJ World",
+     "titel": "Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China",
+     "url": "https://www.wsj.com/tech/megaspeed-denies-authorizing-chinese-executive-to-divert-nvidia-chips-to-china-6f3945ba?mod=rss_worldnews",
+     "vorschau": "The denial from Alice Huang’s former company comes a day after federal officials charged Shuwei Shao with contravening U.S. export-control laws."
+    },
+    {
+     "quelle": "Guardian World",
+     "titel": "Australia cyber-attack live news: Woolworths, AusPost hack; 4WD Supacentre data breach; ; NAB online banking services return after outage – latest updates",
+     "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
+     "vorschau": "Woolworths’ website and apps remain offline due to a major security breach, a day after NAB also suffered an online banking outage. Follow live updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Federal crisis management group to meet again today The National Coordination Mechanism (NCM) will meet again this afternoon in response to the wave of cyber-attacks across the country, as "
+    },
+    {
+     "quelle": "Guardian World",
+     "titel": "At least 11 Australian companies caught up in ‘new era’ of cyber-attacks as Woolworths outage continues",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+     "vorschau": "Growing number of businesses report data breaches as cybersecurity minister says businesses need to provide ‘security over service’ LIVE: Australia cyber-attacks –latest news and updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast At least 11 Australian companies have now reported being affected by cyber-attacks that have resulted in millions of customers’ data being accessed, with "
+    },
+    {
+     "quelle": "NYT Politics",
+     "titel": "Inside the Freakout Over Encryption",
+     "url": "https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html",
+     "vorschau": "Recent discoveries by Anthropic and OpenAI in a common encryption standard on the internet have incited alarm."
+    },
+    {
+     "quelle": "Euractiv",
+     "titel": "UK antitrust watchdog probes if Meta favoured Muse on WhatsApp",
+     "url": "https://www.rapporteur.com/news/uk-antitrust-watchdog-probes-if-meta-favoured-muse-on-whatsapp/",
+     "vorschau": "Investigation comes just weeks after Meta launched its new AI assistant in Britain"
+    },
+    {
+     "quelle": "WSJ US",
+     "titel": "Yes, a Smart Home Can Be Worth the Grief",
+     "url": "https://www.wsj.com/tech/personal-tech/yes-a-smart-home-can-be-worth-the-grief-c01bf771?mod=rss_Technology",
+     "vorschau": "Three scenarios where smart devices make sense. Plus, new notetaking earbuds, Oura’s revamped Readiness score, and how to check if you’re part of the DoorDash data breach."
+    },
+    {
+     "quelle": "WSJ Markets",
+     "titel": "Fed Hikes Rates",
+     "url": "https://www.wsj.com/finance/investing/fed-hikes-rates-6afa9e35?mod=rss_markets_main",
+     "vorschau": "Plus, investors await Nvidia’s delayed quarterly filing and stocks have a mixed day."
+    }
+   ]
+  }
+ ],
+ "alle_artikel": {
+  "🏛️ Innenpolitik": [
+   {
+    "quelle": "Wirtschaftswoche",
+    "titel": "Regierungsbefragung: Tumulte bei Befragung von Merz im Bundestag",
+    "url": "https://www.wiwo.de/politik/deutschland/regierungsbefragung-tumulte-bei-befragung-von-merz-im-bundestag/100276447.html",
+    "vorschau": "Die Schockwelle nach der Wahl eines AfD-Ministerpräsidenten erreicht den Bundestag. Die Befragung des Kanzlers nutzt die Linke zu scharfen Attacken gegen die CDU. Merz hält dagegen."
+   },
+   {
+    "quelle": "Tagesspiegel",
+    "titel": "Kanzlerberater Roland Koch (CDU): „Die SPD ist für AfD-Wahlerfolge mitverantwortlich“",
+    "url": "https://www.tagesspiegel.de/politik/kanzlerberater-roland-koch-cdu-die-spd-ist-fur-afd-wahlerfolge-mitverantwortlich-16386747.html",
+    "vorschau": "Hessens Ex-Ministerpräsident Roland Koch hält die Debatte über die Stimmen für Ulrich Siegmund (AfD) für „überflüssig“. Er wirft der SPD vor, Vereinbarungen verzögern und verwässern zu wollen."
+   },
+   {
+    "quelle": "Wirtschaftswoche",
+    "titel": "Ökostromförderung: Merz und Reiche segnen Energiekompromiss der Fraktionen ab",
+    "url": "https://www.wiwo.de/politik/deutschland/eeg-und-netzpaket-merz-und-reiche-segnen-energiekompromiss-der-fraktionen-ab/100275706.html",
+    "vorschau": "Nach langem Ringen könnten die Energiereformen nun doch noch in dieser Woche vom Bundestag verabschiedet werden. Das Kabinett will die deutlichen Änderungen der Fraktionen mittragen."
+   },
+   {
+    "quelle": "Tagesschau",
+    "titel": "Nach Siegmund-Wahl in Sachsen-Anhalt: Tumulte im Bundestag",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html",
+    "vorschau": "Die Ministerpräsidentenwahl in Sachsen-Anhalt hat auch den Bundestag beschäftigt. Die Befragung von Bundeskanzler Merz nutzte die Linke zu scharfen Attacken gegen die CDU. Merz hielt dagegen und nannte die Vorwürfe \"infam\"."
+   },
+   {
+    "quelle": "Tagesschau",
+    "titel": "Nach Siegmund-Wahl in Sachsen-Anhalt: Der geschwächte Kanzler",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/merz-nach-wahl-sachsen-anhalt-100.html",
+    "vorschau": "Der Kanzler ist nach der Wahl von Siegmund zum Ministerpräsidenten in Sachsen-Anhalt unter Druck: Er versucht es im Bundestag mit Vehemenz. Doch folgt ihm seine Partei noch? Merz steht eine unangenehmen Debatte bevor. Von K. Palzer."
+   },
+   {
+    "quelle": "Deutsche Welle",
+    "titel": "Germany: Merz vows to protect rights of everyone, including minorities",
+    "url": "https://www.dw.com/en/germany-merz-vows-to-protect-rights-of-everyone-including-minorities/live-80174550?maca=en-rss-en-all-1573-rdf",
+    "vorschau": "Chancellor Friedrich Merz promised to protect the rights of everyone in Germany after the AfD's Ulrich Siegmund settled into his seat as premier of Saxony-Anhalt."
+   },
+   {
+    "quelle": "Politico Europe",
+    "titel": "Hat die CDU ein AfD-Problem?",
+    "url": "https://www.politico.eu/podcast/berlin-playbook-podcast/hat-die-cdu-ein-afd-problem/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "vorschau": "Eisige Stimmung oder Business as usual? Zum ersten Mal nimmt mit Ulrich Siegmund ein AfD-Ministerpräsident an der Ministerpräsidentenkonferenz teil. Rasmus Buchsteiner analysiert, wie die anderen Länderchefs reagieren und ob das vertrauliche Format der Runde nun vor dem Aus steht. Mitten in diese Lage platzt die Ankündigung von Manuela Schwesig, auch als direkte Antwort auf den […]"
+   },
+   {
+    "quelle": "Tagesschau",
+    "titel": "Schwesig zur Kandidatur für SPD-Vorsitz: \"Wir müssen die Partei sein, die Haltung zeigt\"",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/schwesig-tagesthemen-100.html",
+    "vorschau": "Im tagesthemen-Interview hat die SPD-Politikerin Schwesig ihre Kandidatur für den Parteivorsitz begründet. Sie wolle, dass die SPD wieder Orientierung gebe und Haltung zeige. Der \"Vormarsch der AfD\" müsse aufgehalten werden."
+   },
+   {
+    "quelle": "Tagesschau",
+    "titel": "Das Fachwissen sitzt im Kabinett Siegmund in der zweiten Reihe",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/kabinett-siegmund-sachsen-anhalt-100.html",
+    "vorschau": "Erstmals stellt die AfD in Sachsen-Anhalt eine Regierung. Acht Minister sollen das Parteiprogramm schnell umsetzen. Doch sie bringen wenig Erfahrung mit. Die Fachleute sitzen in der zweiten Reihe. Von Lars Frohmüller."
+   },
+   {
+    "quelle": "Deutschlandfunk",
+    "titel": "AfD an der Macht - Quantensprung für die Normalisierung",
+    "url": "https://www.deutschlandfunk.de/normalisierung-der-afd-100.html",
+    "vorschau": "Der neue AfD-Ministerpräsident bildet im Eiltempo sein Kabinett und startet die Regierungsarbeit. Die Bundes-AfD sieht darin den Auftakt auf dem Weg ins Kanzleramt. Welche Strategie verfolgt sie und wie können politische Gegner darauf reagieren? Zerback, Sarah"
+   },
+   {
+    "quelle": "Zeit Online",
+    "titel": "Reaktionen auf AfD-Landesregierung: Weimer ruft zu Schutz von Kulturstätten in Sachsen-Anhalt vor AfD auf",
+    "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-ulrich-siegmund-ministerpraesident-sachsen-anhalt-kultur-justiz",
+    "vorschau": "Staatsminister Wolfram Weimer will Kultureinrichtungen in Sachsen-Anhalt vor der AfD-Landesregierung schützen. Der Richterbund fordert Änderungen zur Stärkung der Justiz."
+   },
+   {
+    "quelle": "Tagesspiegel",
+    "titel": "Erster AfD-Ministerpräsident: Umfrage: Jeder Dritte findet Wahl von Siegmund gut",
+    "url": "https://www.tagesspiegel.de/politik/dpa-erster-afd-ministerprasident-umfrage-jeder-dritte-findet-wahl-von-siegmund-gut-16390212.html",
+    "vorschau": "Sachsen-Anhalt hat den ersten AfD-Ministerpräsidenten Deutschlands. Viele halten ihn einer Umfrage zufolge für nicht geeignet für das Amt. Aber er hat auch einige Unterstützer - nicht nur im Osten."
+   },
+   {
+    "quelle": "Deutsche Welle",
+    "titel": "AfD government in Saxony-Anhalt: How far-right is it?",
+    "url": "https://www.dw.com/en/afd-government-in-saxony-anhalt-how-far-right-is-it/a-80183494?maca=en-rss-en-all-1573-rdf",
+    "vorschau": "The AfD has appointed an all-male cabinet for Saxony-Anhalt. Several of the new state ministers have neo-Nazi backgrounds or stand accused of having had ties to far-right extremist groups in the past."
+   },
+   {
+    "quelle": "Tagesschau",
+    "titel": "Schwesig will für SPD-Parteivorsitz kandidieren",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/spd-schwesig-kandidatur-100.html",
+    "vorschau": "Mitte Januar wird auf einem Bundesparteitag die komplette Führung der SPD neu gewählt. Nach Ex-Arbeitsminister Heil hat nun auch die Ministerpräsidentin von Mecklenburg-Vorpommern, Schwesig, ihre Kandidatur bekanntgegeben."
+   },
+   {
+    "quelle": "Tagesschau",
+    "titel": "Liveblog Sachsen-Anhalt: + AfD-Regierung will Rundfunkstaatsverträge kündigen +",
+    "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
+    "vorschau": "Sachsen-Anhalts neue AfD-Landesregierung plant offenbar, sämtliche Rundfunkstaatsverträge zu kündigen. Ex-Kanzlerin Merkel bezeichnet die Wahl Siegmunds zum Ministerpräsidenten als \"Einschnitt in die Geschichte\"."
+   },
+   {
+    "quelle": "Wirtschaftswoche",
+    "titel": "Machtkampf in der SPD: Schwesig kandidiert für SPD-Parteivorstand",
+    "url": "https://www.wiwo.de/politik/deutschland/machtkampf-in-der-spd-schwesig-kandidiert-fuer-spd-parteivorstand/100276523.html",
+    "vorschau": "Jetzt sind zwei im Rennen um den SPD-Vorsitz. Die Wunschkandidatin vieler erklärt ihre Kandidatur. Doch mit wem will sie die Partei führen?"
+   },
+   {
+    "quelle": "NYT World",
+    "titel": "The Far Right AfD’s Win in Germany Rattles Europe",
+    "url": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html",
+    "vorschau": "A system built to prevent a rerun of Nazism worked for decades to marginalize parties deemed extreme. That’s over now, and Europe is rattled."
+   },
+   {
+    "quelle": "FT World",
+    "titel": "An alarming watershed in Germany",
+    "url": "https://www.ft.com/content/1990e45e-a255-4166-ad4c-6e8e1f53a167?syn-25a6b1a6=1",
+    "vorschau": "The AfD’s ascent to power in Saxony-Anhalt is a test for postwar democracy"
+   },
+   {
+    "quelle": "Tagesschau",
+    "titel": "Die erste Ministerpräsidentenkonferenz mit Siegmund",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/ministerpraesidentenkonferenz-siegmund-100.html",
+    "vorschau": "Kurz nach seiner Vereidigung in Sachsen-Anhalt nimmt mit Siegmund heute erstmals ein AfD-Politiker an der Konferenz der Regierungschefs der Bundesländer teil. Für die anderen Teilnehmer wird es ein Spagat. Von Chris Berdrow."
+   },
+   {
+    "quelle": "Deutschlandfunk",
+    "titel": "Sachsen-Anhalt: Eine Wahl und ihre Folgen",
+    "url": "https://www.deutschlandfunk.de/afd-ministerpraesident-die-folgen-der-wahl-von-ulrich-siegmund-in-sachsen-anhalt-100.html",
+    "vorschau": "Nach der Wahl des ersten AfD-Ministerpräsidenten in der Geschichte Deutschlands blickt die Bundesrepublik auf Sachsen-Anhalt: Wie geht es nun weiter? Was bedeutet diese Wahl - für das Bundesland, die Menschen dort und die Bundespolitik? Peetz, Katharina"
+   },
+   {
+    "quelle": "Deutschlandfunk",
+    "titel": "Verfassungsrechtlerin: Demokratie wird nicht abgeschafft, aber beschädigt",
+    "url": "https://www.deutschlandfunk.de/interview-prof-sophie-schoenberger-verfassungsrechtlerin-zu-sachsen-anhalt-100.html",
+    "vorschau": "Die AfD regiert in Sachsen-Anhalt ohne eigene Mehrheit. Doch viele politische Weichen kann sie auch allein stellen, erklärt Verfassungsrechtlerin Sophie Schönberger. Jetzt seien demokratische Kontrollmechanismen und die Zivilgesellschaft gefragt. Heinlein, Stefan"
+   },
+   {
+    "quelle": "Euractiv",
+    "titel": "Midterms misery for Socialists",
+    "url": "https://www.rapporteur.com/news/midterms-misery-for-socialists/",
+    "vorschau": "Also, in tonight’s edition: EU trade defence, Germany mulls AfD ban, right to disconnect"
+   }
+  ],
+  "🌍 Außenpolitik": [
+   {
+    "quelle": "Guardian World",
+    "titel": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
+    "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
+    "vorschau": "First major update in two decades focuses on Ottawa’s ‘cornerstone’ relations with Europe, and underlines importance of China and India Canada says it will no longer be “overly reliant on any one partner” in its first new foreign policy plan in two decades, which outlines a pivot away from the country’s longstanding dependence on the US after a series of threats and aggressions from its southern ally. In the major foreign policy update, released on Wednesday, Canada said its “North Star” plan pu"
+   },
+   {
+    "quelle": "WSJ World",
+    "titel": "Ukraine’s Radical Idea for Arming Its Military: Let Soldiers Buy Their Own Weapons",
+    "url": "https://www.wsj.com/world/ukraines-radical-idea-for-arming-its-military-let-soldiers-buy-their-own-weapons-d85d48a4?mod=rss_worldnews",
+    "vorschau": "Kyiv developed a decentralized system out of necessity, but critics say it is open to abuse."
+   },
+   {
+    "quelle": "Euractiv",
+    "titel": "Kubilius seeks Europe-wide NATO targets to boost joint procurement",
+    "url": "https://www.rapporteur.com/news/kubilius-seeks-europe-wide-nato-targets-to-boost-joint-procurement/",
+    "vorschau": "Joint purchases accounted for just 24% of EU countries’ defence procurement last year"
+   },
+   {
+    "quelle": "WSJ World",
+    "titel": "She’s a Top Contender to Lead the U.N., but Is Dogged by Sudan Allegations",
+    "url": "https://www.wsj.com/world/middle-east/shes-a-top-contender-to-lead-the-u-n-but-is-dogged-by-sudan-allegations-348a7372?mod=rss_worldnews",
+    "vorschau": "Lana Nusseibeh, a senior U.A.E. diplomat, denied a United Nations report concluding that her country sent weapons that fueled Sudan’s civil war."
+   },
+   {
+    "quelle": "WSJ US",
+    "titel": "The AI Backlash Builds",
+    "url": "https://www.wsj.com/cio-journal/the-ai-backlash-builds-3831754a?mod=rss_Technology",
+    "vorschau": "Plus, more highlights from the CEO Council Summit"
+   }
+  ],
+  "🌐 Großmächte & Geopolitik": [
+   {
+    "quelle": "NYT World",
+    "titel": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
+    "url": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
+    "vorschau": "European leaders are eager to end Russia’s war against Ukraine, but not on Moscow’s terms, so despite President Trump’s assurances, they are making plans for continued fighting."
+   },
+   {
+    "quelle": "NYT US",
+    "titel": "Columns Begin to Go Up at President Trump’s White House Ballroom",
+    "url": "https://www.nytimes.com/2026/12/09/us/politics/columns-trump-white-house-ballroom.html",
+    "vorschau": "The site has largely been a pit of mud and rebar. But in recent months, a soaring concrete skeleton has emerged, with columns as one of the latest additions."
+   },
+   {
+    "quelle": "WSJ World",
+    "titel": "Five Takeaways From Marco Rubio’s Marathon End-of-Year Briefing",
+    "url": "https://www.wsj.com/politics/national-security/five-takeaways-from-marco-rubios-marathon-end-of-year-briefing-1f98a766?mod=rss_worldnews",
+    "vorschau": "The secretary of state spoke on topics ranging from Iran, Venezuela and the war in Ukraine, but was mum on his own 2028 ambitions."
+   },
+   {
+    "quelle": "Deutsche Welle",
+    "titel": "Ukraine: Rubio calls Zelenskyy's remarks 'ungrateful' to US",
+    "url": "https://www.dw.com/en/ukraine-rubio-calls-zelenskyy-s-remarks-ungrateful-to-us/a-80186003?maca=en-rss-en-all-1573-rdf",
+    "vorschau": "Washington's top diplomat has told Kyiv to show more gratitude for US aid. Marco Rubio also warned that an end to Russia's war may be a long way off, even as other US negotiators point to progress in talks."
+   },
+   {
+    "quelle": "NYT Politics",
+    "titel": "Pelosi Departs Seeing ‘Darkness’ of Trump and Hope in a New Congress",
+    "url": "https://www.nytimes.com/2026/12/09/us/politics/nancy-pelosi-farewell-congress-trump.html",
+    "vorschau": "Making her farewell rounds on Capitol Hill, the former speaker said Congress had failed to serve as a check on President Trump but could renew its role as Democrats assume power next month."
+   },
+   {
+    "quelle": "NYT US",
+    "titel": "Before Iran War, Top Commander Pushed for More Planning in Secret Message",
+    "url": "https://www.nytimes.com/2026/12/09/us/politics/iran-war-memo.html",
+    "vorschau": "The leader of U.S. forces in the Middle East laid out the risks of attacking Iran without clearer goals for what would come afterward. “Otherwise, we risk being left in a position that could be ugly,” he wrote."
+   },
+   {
+    "quelle": "NYT US",
+    "titel": "Trump Officials Broke Law by Campaigning Against Mamdani, Watchdog Says",
+    "url": "https://www.nytimes.com/2026/12/09/us/politics/trump-officials-mamdani-hatch-act.html",
+    "vorschau": "The federal government’s Office of Special Counsel found that Howard Lutnick, Scott Bessent and Kristi Noem violated the Hatch Act. The White House defended cabinet secretaries’ actions as nothing out of the ordinary."
+   },
+   {
+    "quelle": "Guardian World",
+    "titel": "US seismologist was put on ‘secret’ trial in China because he is American, wife says",
+    "url": "https://www.theguardian.com/world/2026/dec/10/american-citizen-youlin-chen-secret-trial-china-nuclear-research-trump-xi-jinping-meeting",
+    "vorschau": "Trump and Xi have discussed Youlin Chen, who has studied underground nuclear tests, twice this year with the US leader expected to raise his case again at the G20 China has put an American seismologist on trial despite US efforts to secure his release, his family confirmed, a move that comes before President Donald Trump is expected to meet Chinese leader Xi Jinping next week. Youlin Chen , who has researched how to detect underground nuclear tests using seismological data, “had a one-day secret"
+   },
+   {
+    "quelle": "WSJ World",
+    "titel": "Saudi Arabia’s Powerful Prince Stays in Shadows as Houthi Attacks Escalate",
+    "url": "https://www.wsj.com/world/middle-east/saudi-arabias-powerful-prince-stays-in-shadows-as-houthi-attacks-escalate-6b5c98c7?mod=rss_worldnews",
+    "vorschau": "Crown Prince Mohammed bin Salman, the frontman of the kingdom’s face-lift over the past decade, hasn’t addressed his nation over the strikes."
+   },
+   {
+    "quelle": "FT US",
+    "titel": "Rubio calls Zelenskyy ‘ungrateful’ as he downplays peace deal",
+    "url": "https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb?syn-25a6b1a6=1",
+    "vorschau": "US secretary of state casts doubt on quick end to Russia’s war in Ukraine days after FBI director visits Moscow"
+   },
+   {
+    "quelle": "WSJ World",
+    "titel": "The Houthis Are Destabilizing the Middle East. Who Are They?",
+    "url": "https://www.wsj.com/world/middle-east/the-houthis-are-destabilizing-the-middle-east-who-are-they-a54b57eb?mod=rss_worldnews",
+    "vorschau": "Increasingly bold attacks on Saudi Arabia are complicating the U.S. fight with Iran."
+   },
+   {
+    "quelle": "CNBC Finance",
+    "titel": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+    "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+    "vorschau": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable."
+   },
+   {
+    "quelle": "NYT US",
+    "titel": "Rubio Says U.S. Agencies Have Differences Over Nvidia Scandal and Chip Exports",
+    "url": "https://www.nytimes.com/2026/12/09/us/politics/rubio-chip-exports-nvidia-scandal.html",
+    "vorschau": "Secretary of State Marco Rubio said the State Department and the National Security Council had different priorities than the Commerce Department, which promotes business."
+   },
+   {
+    "quelle": "FT US",
+    "titel": "US government shutdown looms as Senate holds out for sweeping funding deal",
+    "url": "https://www.ft.com/content/f16b0234-29bb-4843-ba09-9f56c5de5822?syn-25a6b1a6=1",
+    "vorschau": "House of Representatives has passed a narrow bill to keep the government funded until March"
+   },
+   {
+    "quelle": "NYT Economy",
+    "titel": "Trump Wants Lower Interest Rates. Here’s What’s Driving Them Higher.",
+    "url": "https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html",
+    "vorschau": "Few economists agreed with President Trump’s argument that high interest rates were stifling growth and threatening a fiscal “disaster.”"
+   },
+   {
+    "quelle": "NYT US",
+    "titel": "Trump’s Attorney General Pushes New York to Accept Federal Agents to Combat Subway Crime",
+    "url": "https://www.nytimes.com/2026/12/09/us/politics/new-york-subway-attack-blanche-mamdani.html",
+    "vorschau": "“The only path forward” was a surge of federal law enforcement, the U.S. attorney general said in a letter to Mayor Zohran Mamdani, echoing an offer President Trump made to the mayor."
+   },
+   {
+    "quelle": "NYT US",
+    "titel": "Trump Orders Review of Pardon Industry He Helped Create",
+    "url": "https://www.nytimes.com/2026/12/09/us/politics/trump-pardons-clemency.html",
+    "vorschau": "The president tasked his White House lawyers with determining whether clemency seekers paid for assistance."
+   },
+   {
+    "quelle": "NYT Politics",
+    "titel": "Justices Will Weigh Whether Trump Policy Violates Anti-Torture Laws",
+    "url": "https://www.nytimes.com/2026/12/09/us/politics/justices-will-weigh-whether-trump-policy-violates-anti-torture-laws.html",
+    "vorschau": "A treaty, as codified into U.S. law by Congress, prohibits the government from deporting people to countries where it is “more likely than not” that they will face torture or persecution."
+   },
+   {
+    "quelle": "NYT World",
+    "titel": "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss",
+    "url": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
+    "vorschau": "Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say."
+   },
+   {
+    "quelle": "Guardian World",
+    "titel": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
+    "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might",
+    "vorschau": "Showcase of military prowess suggests Beijing is making significant technological advances despite spending much less than the US From submarine-hunting helicopters, uncrewed fighter jets and drones of all sizes to combat humanoid robots: a formidable array of hardware from across China’s armed forces is on display this week at the country’s most important airshow. The event in the southern city of Zhuhai has become a biennial showcase of the People’s Liberation Army (PLA)’s growing modernisatio"
+   },
+   {
+    "quelle": "Tagesspiegel",
+    "titel": "Ende einer politischen Ära?: Israel vor möglichem Machtwechsel: Was jetzt wichtig ist",
+    "url": "https://www.tagesspiegel.de/internationales/dpa-ende-einer-politischen-ara-israel-vor-moglichem-machtwechsel-was-jetzt-wichtig-ist-16390208.html",
+    "vorschau": "Nach Jahren an der Macht könnte für Benjamin Netanjahu heute der letzte Tag als israelischer Ministerpräsident anbrechen. Doch die von Gadi Eisenkot angestrebte Machtübernahme ist noch nicht sicher."
+   },
+   {
+    "quelle": "Tagesschau",
+    "titel": "Abstimmung in der Knesset: Kommt es zum Machtwechsel in Israel?",
+    "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-machtwechsel-abstimmung-100.html",
+    "vorschau": "Netanjahu könnte heute nach Jahren an der Macht in Israel abgelöst werden. Vor der entscheidenden Abstimmung konnte Oppositionschef Eisenkot seine Koalition erweitern. Doch eine Minderheitsregierung stünde vor schwierigen Kompromissen. Von B. Meier."
+   },
+   {
+    "quelle": "Zeit Online",
+    "titel": "USA und Russland: US-Justizministerium bestätigt Russlandreise von FBI-Chef Kash Patel",
+    "url": "https://www.zeit.de/politik/ausland/2026-12/kash-patel-fbi-russland-reise-todd-blanche",
+    "vorschau": "Erstmals seit über einem Jahrzehnt ist ein Direktor der US-Bundespolizei nach Moskau gereist. Kash Patel habe Gespräche über Cyberkriminalität und Terrorismus geführt."
+   },
+   {
+    "quelle": "Tagesspiegel",
+    "titel": "Tallinns Verteidigungsminister Marin Herem: „Russland spielt wie so oft die Opferrolle. Dabei haben sie angefangen“",
+    "url": "https://www.tagesspiegel.de/internationales/tallinns-verteidigungsminister-marin-herem-russland-spielt-wie-so-oft-die-opferrolle-dabei-haben-sie-angefangen-nicht-auf-russlands-aggression-zu-reagieren-hatte-viel-schlimmere-folgen-ich-versichere-ihnen-die-grenzschliessung-war-nur-der-16373001.html",
+    "vorschau": "Anfang Dezember ließ Estland seine Grenze zu Russland schließen. Der Verteidigungsminister rechnet mit größeren Angriffen aus Moskau. Er warnt: Sein Land sei darauf nicht ausreichend vorbereitet."
+   },
+   {
+    "quelle": "WSJ World",
+    "titel": "FBI Director Patel Makes Unannounced Trip to Russia",
+    "url": "https://www.wsj.com/us-news/law/fbi-director-patel-makes-unannounced-trip-to-russia-5e635299?mod=rss_worldnews",
+    "vorschau": "Speculation had swirled after online trackers spotted a U.S. government plane land in Moscow."
+   },
+   {
+    "quelle": "Guardian World",
+    "titel": "Kash Patel makes unannounced Moscow trip, first by an FBI director since 2013",
+    "url": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow",
+    "vorschau": "Axios reported Patel met with Russia’s Federal Security Service director Alexander Bortnikov, according to sources The FBI director, Kash Patel, made an unannounced visit to Moscow on Sunday, becoming the first head of the US agency to travel to Russia in over a decade. Patel, whose visit was first reported on Wednesday by Axios, met with Russian officials. Continue reading..."
+   },
+   {
+    "quelle": "Zeit Online",
+    "titel": "Chip-Konzern: Nvidia fürchtet erhebliche Strafen wegen Taiwan-Lieferungen",
+    "url": "https://www.zeit.de/news/2026-12/10/jahresgehalt-von-nvidia-chef-huang-sinkt-auf-einen-dollar",
+    "vorschau": ""
+   },
+   {
+    "quelle": "FT US",
+    "titel": "Fed defies Trump with interest rate rise and ‘hawkish’ projections",
+    "url": "https://www.ft.com/content/15c39cff-b87a-4f08-8e9f-67baf2901f96?syn-25a6b1a6=1",
+    "vorschau": "Central bank increases borrowing costs for second time in 2026 despite president’s demands for deep cuts"
+   },
+   {
+    "quelle": "FT US",
+    "titel": "Supreme Court questions Trump’s 24-hour deportations to third countries",
+    "url": "https://www.ft.com/content/fe9d6b12-2ce1-49b2-86c6-b351903a84f6?syn-25a6b1a6=1",
+    "vorschau": "Justices heard the first of three major cases on the president’s aggressive immigration policies"
+   },
+   {
+    "quelle": "Deutsche Welle",
+    "titel": "Trump lashes out at Fed after US interest rate hike",
+    "url": "https://www.dw.com/en/trump-lashes-out-at-fed-after-us-interest-rate-hike/a-80185881?maca=en-rss-en-all-1573-rdf",
+    "vorschau": "Trump says the Fed had the jitters and overreacted by raising rates that he wants to see being cut. The US central bank is signaling two more increases in 2027, which could keep mortgages and other loans expensive."
+   },
+   {
+    "quelle": "Deutsche Welle",
+    "titel": "Former ICC judge Pillay to collect Nobel Peace Prize in Oslo",
+    "url": "https://www.dw.com/en/former-icc-judge-pillay-to-collect-nobel-peace-prize-in-oslo/a-80184204?maca=en-rss-en-all-1573-rdf",
+    "vorschau": "South African jurist Navi Pillay will receive the prize for her work as an advocate for global justice. She said her compatriots see the award as a victory over US President Trump, though she says that is not the point."
+   },
+   {
+    "quelle": "CNBC Economy",
+    "titel": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+    "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+    "vorschau": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates."
+   },
+   {
+    "quelle": "CNBC Economy",
+    "titel": "Liesman: Amid renewed pressure, Warsh is set to defy Trump on rates…again",
+    "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
+    "vorschau": "Respondents in the latest CNBC Fed Survey give Fed Chair Kevin Warsh a C+ for his overall monetary policy. But it's getting harder to dispute his independence."
+   },
+   {
+    "quelle": "Tagesschau",
+    "titel": "Quartalsbericht: Nvidia befürchtet Strafen wegen Taiwan-Lieferungen",
+    "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-quartalsbericht-100.html",
+    "vorschau": "Wenn Nvidia-Chef Huang heute vor US-Abgeordneten erscheint, dürfte es auch um einen Kunden in Taiwan gehen. Um wen es geht, ist noch unklar - doch der Chipkonzern hält hohe Strafen für möglich. Zudem streicht Nvidia seinem Chef die Vergütung."
+   },
+   {
+    "quelle": "NYT US",
+    "titel": "Trump Administration Strips American Bar Association’s Ability to Accredit Law Schools",
+    "url": "https://www.nytimes.com/2026/12/09/us/american-bar-association-accreditation.html",
+    "vorschau": "The move is a blow to the nation’s largest legal organization and another example of the Trump administration’s efforts to reshape higher education."
+   },
+   {
+    "quelle": "NYT US",
+    "titel": "Trump Nominee Won’t Say if Women Can Be Fired for Getting Pregnant",
+    "url": "https://www.nytimes.com/2026/12/09/us/politics/trump-women-pregnant.html",
+    "vorschau": "Matthew Zandi, who would enforce workplace discrimination laws, declined to say it is illegal to fire workers for becoming pregnant — even though that is explicitly stated in a 1978 law."
+   },
+   {
+    "quelle": "NYT Politics",
+    "titel": "Not Fit to Print: What Steven Cheung’s Attack-Dog Style Revealed About the White House",
+    "url": "https://www.nytimes.com/2026/12/09/us/politics/steven-cheung-trump-white-house.html",
+    "vorschau": "Mr. Cheung never spoke from behind the White House lectern, but with his poisonous posts online, he made his voice heard."
+   },
+   {
+    "quelle": "NYT Politics",
+    "titel": "Trump’s Immigration Agenda Dominates the Supreme Court’s Term",
+    "url": "https://www.nytimes.com/2026/12/09/us/politics/trumps-immigration-agenda-supreme-court.html",
+    "vorschau": "The justices will hear at least three cases related to immigration this term, on deportations, detentions and asylum claims."
+   },
+   {
+    "quelle": "NYT World",
+    "titel": "Pakistan and Afghanistan Trade Strikes After Attack on Mining Project",
+    "url": "https://www.nytimes.com/2026/12/09/world/asia/pakistan-afghanistan-attack-mine.html",
+    "vorschau": "An insurgent attack on Pakistan’s most ambitious mining project inflamed tensions between the two countries, expanding their ‘open war’ to a new region."
+   },
+   {
+    "quelle": "WSJ World",
+    "titel": "Opinion | It’s True: Canada Needs to Beef Up Its Military",
+    "url": "https://www.wsj.com/opinion/its-true-canada-needs-to-beef-up-its-military-681e4b1f?mod=rss_worldnews",
+    "vorschau": "Donald Trump isn’t the first president to complain that Ottawa isn’t doing enough to defend North America."
+   },
+   {
+    "quelle": "WSJ World",
+    "titel": "Opinion | Will Gazans Reject Hamas?",
+    "url": "https://www.wsj.com/opinion/will-gazans-reject-hamas-c8d4bbea?mod=rss_worldnews",
+    "vorschau": "International leaders can talk all they want about rebuilding Gaza, but it won’t work until enough Gazans oppose the terrorist organization."
+   },
+   {
+    "quelle": "NYT World",
+    "titel": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
+    "url": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+    "vorschau": "Gadi Eisenkot’s agreement with an ultra-Orthodox Jewish party sets the stage for a vote in Parliament on the coalition on Thursday."
+   },
+   {
+    "quelle": "Zeit Online",
+    "titel": "Autoindustrie: US-Repräsentantenhaus genehmigt Stopp von Autoimporten aus China",
+    "url": "https://www.zeit.de/politik/ausland/2026-12/connected-vehicle-security-act-usa-chinesische-autos-gesetz",
+    "vorschau": "US-Abgeordnete sehen chinesische Autos als Bedrohung für die heimische Industrie und wollen deren Import verhindern. Der Senat muss dem Gesetzentwurf noch zustimmen."
+   },
+   {
+    "quelle": "WSJ World",
+    "titel": "China’s Censors Tackle Billionaire Romance and Other ‘Vulgar’ Microdrama Tropes",
+    "url": "https://www.wsj.com/world/china/chinas-censors-tackle-billionaire-romance-and-other-vulgar-microdrama-tropes-4c460036?mod=rss_worldnews",
+    "vorschau": "The Communist Party, on a mission to purify popular culture, is taking a stand against addictive, “low-quality” entertainment."
+   },
+   {
+    "quelle": "WSJ World",
+    "titel": "Opinion | Iran’s Regime Isn’t Dead, but Neither Is It ‘Resilient’",
+    "url": "https://www.wsj.com/opinion/irans-regime-isnt-dead-but-neither-is-it-resilient-91d20351?mod=rss_worldnews",
+    "vorschau": "It clings to power and makes the people it rules miserable. But the war has weakened it considerably."
+   },
+   {
+    "quelle": "Deutsche Welle",
+    "titel": "Israel: Eisenkot strikes deal with ultra-Orthodox party",
+    "url": "https://www.dw.com/en/israel-eisenkot-strikes-deal-with-ultra-orthodox-party/a-80184874?maca=en-rss-en-all-1573-rdf",
+    "vorschau": "Gadi Eisenkot's chances of forming a minority government received a boost on Wednesday when he reached a deal with United Torah Judaism. But reported compromises on military service exemptions could upset supporters."
+   },
+   {
+    "quelle": "Tagesschau",
+    "titel": "Israel: Eisenkot schließt Koalitionsvereinbarung mit Ultraorthodoxen",
+    "url": "https://www.tagesschau.de/ausland/europa/eisenkot-israel-koalition-100.html",
+    "vorschau": "Israels Oppositionsführer Eisenkot hat sich mit den Ultraorthodoxen auf eine Regierungsbeteiligung geeinigt. Am Donnerstag soll das Parlament über die Koalition abstimmen. Doch Eisenkots Mehrheit ist dünn - und auch im eigenen Lager gibt es Zweifel."
+   },
+   {
+    "quelle": "NYT US",
+    "titel": "FBI Director Kash Patel Stops in Russia for a Mystery Visit",
+    "url": "https://www.nytimes.com/2026/12/09/us/politics/kash-patel-fbi-russia-visit.html",
+    "vorschau": "The trip’s purpose remains unclear, but it was the first such trip by the director of the F.B.I. since Robert S. Mueller III visited in 2013."
+   },
+   {
+    "quelle": "NYT Economy",
+    "titel": "Fed Raises Rates as Officials Signal More Increases Ahead",
+    "url": "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html",
+    "vorschau": "The Federal Reserve on Wednesday made clear that it had more work to do to tame elevated inflation, despite President Trump’s calls for rate cuts."
+   },
+   {
+    "quelle": "WSJ US",
+    "titel": "Elizabeth Warren’s Next Target: AI Companies",
+    "url": "https://www.wsj.com/politics/policy/elizabeth-warrens-next-target-ai-companies-e7e9ce4f?mod=rss_Technology",
+    "vorschau": "The incoming chair of the Senate Banking Committee, which oversees chip exports, laid out her most detailed AI policies to date."
+   },
+   {
+    "quelle": "NYT US",
+    "titel": "House Passes Bill Limiting Stock Trades Across the Government",
+    "url": "https://www.nytimes.com/2026/12/09/us/politics/house-stock-trading-government-officials.html",
+    "vorschau": "The measure, which would apply to Congress, the president and the Supreme Court justices, has drawn broad support amid a public rebuke of corruption."
+   },
+   {
+    "quelle": "NYT Politics",
+    "titel": "House Votes to Ban Sales of Chinese Cars in the U.S.",
+    "url": "https://www.nytimes.com/2026/12/09/business/congress-china-car-ban.html",
+    "vorschau": "Critics warn that the protectionist legislation, which now moves to the Senate, could hinder American automakers’ ability to compete internationally."
+   },
+   {
+    "quelle": "NYT Politics",
+    "titel": "House Passes Bill to Avert Government Shutdown, but a Deal Is Elusive",
+    "url": "https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html",
+    "vorschau": "The House approved a measure to fund the government through March, but the Senate was still hoping to move a different one including a big year-end policy package."
+   },
+   {
+    "quelle": "FT US",
+    "titel": "US pleads with shipowners to take more risk to get oil through Strait of Hormuz",
+    "url": "https://www.ft.com/content/bee86882-cb78-49b4-8955-45af0e9ea78f?syn-25a6b1a6=1",
+    "vorschau": "American officials ask companies to transport larger volumes of crude through the strategic waterway despite attacks by Iran"
+   },
+   {
+    "quelle": "NYT US",
+    "titel": "Officials Say Wiretap Law Must Be Revived Now. Its Text Allows More Time.",
+    "url": "https://www.nytimes.com/2026/12/09/us/fisa-section-702-surveillance-law.html",
+    "vorschau": "Republican leaders are pushing to extend the law, known as Section 702 of FISA, through 2029 without major changes in the lame-duck session."
+   },
+   {
+    "quelle": "NYT World",
+    "titel": "Russian Court Sentences American to 10½ Years in Prison on Drug Charge",
+    "url": "https://www.nytimes.com/2026/12/09/world/europe/russia-american-ramos-drug-charge-prison.html",
+    "vorschau": "The court identified the man as Henry Joseph Ramos and said that he had been detained at a Moscow airport in March."
+   },
+   {
+    "quelle": "Politico Europe",
+    "titel": "Mark Carney",
+    "url": "https://www.politico.eu/list/politico-28-class-of-2027/mark-carney/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "vorschau": "Canada"
+   }
+  ],
+  "💰 Wirtschaft": [
+   {
+    "quelle": "Euractiv",
+    "titel": "INTERVIEW: Várhelyi doubts mirror clauses will spark trade wars",
+    "url": "https://www.rapporteur.com/news/interview-varhelyi-doubts-mirror-clauses-will-spark-trade-wars/",
+    "vorschau": "The commissioner says trading partners already set their own import conditions and argues the EU can do the same"
+   },
+   {
+    "quelle": "CNBC Economy",
+    "titel": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+    "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+    "vorschau": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%."
+   },
+   {
+    "quelle": "Wirtschaftswoche",
+    "titel": "Fed-Sitzung: Rückgrat im Kampf gegen die Inflation beweisen? Das wäre ihre Chance gewesen",
+    "url": "https://www.wiwo.de/politik/ausland/fed-sitzung-rueckgrat-im-kampf-gegen-die-inflation-beweisen-das-waere-ihre-chance-gewesen/100275739.html",
+    "vorschau": "Die US-Notenbank hätte die Leitzinsen stärker anheben müssen. Gerade jetzt wäre die Gelegenheit günstig, die Finanzmärkte aufzurütteln. Ein Kommentar."
+   },
+   {
+    "quelle": "WSJ Markets",
+    "titel": "Fed Signals a Longer Inflation Fight With Another Rate Hike",
+    "url": "https://www.wsj.com/politics/policy/fed-signals-a-longer-inflation-fight-with-another-rate-hike-cfb29070?mod=rss_markets_main",
+    "vorschau": "Plus, the American Bar Association is stripped of authority to accredit law schools and home sales plunged to their lowest level since 2010."
+   },
+   {
+    "quelle": "FT World",
+    "titel": "Berkshire-backed Mitsui gears up for new age of food and energy scarcity",
+    "url": "https://www.ft.com/content/47b8021a-c71f-4108-bf00-c2b22c3c457f?syn-25a6b1a6=1",
+    "vorschau": "Japanese conglomerate plans to sharpen focus on responding to rise in global supply chain chokepoints"
+   },
+   {
+    "quelle": "Deutsche Welle",
+    "titel": "India boasts growth in 2026 report card, but who benefits?",
+    "url": "https://www.dw.com/en/india-boasts-growth-in-2026-report-card-but-who-benefits/a-80179871?maca=en-rss-en-all-1573-rdf",
+    "vorschau": "The government's year-end review highlighted strong economic growth and advances in green energy, but critics said progress on paper still does not trickle down to many households."
+   },
+   {
+    "quelle": "Wirtschaftswoche",
+    "titel": "Geldanlage: Ist die Aktie von Berkshire Hathaway noch eine gute Basisanlage?",
+    "url": "https://www.wiwo.de/finanzen/geldanlage/berkshire-hathaway-aktie-eignet-sich-der-titel-als-basisanlage/100273762.html",
+    "vorschau": "Das Unternehmen des verstorbenen Starinvestors Warren Buffett galt lange als Investmentklassiker. Doch wie attraktiv ist die Aktie heute noch?"
+   }
+  ],
+  "📊 Finanzen & Märkte": [
+   {
+    "quelle": "Wirtschaftswoche",
+    "titel": "Fed-Zinsentscheid: US‑Notenbank erhöht Leitzins um 0,25 Prozent",
+    "url": "https://www.wiwo.de/politik/deutschland/fed-zinsentscheid-usnotenbank-erhoeht-leitzins-um-025-prozent/100276137.html",
+    "vorschau": "Die Fed sieht von einem höheren Zinsschritt ab. In den USA hält sich die Inflation weiterhin hartnäckig über dem Zielbereich – und soll sogar noch höher als bislang gedacht bleiben."
+   },
+   {
+    "quelle": "FT US",
+    "titel": "Federal Reserve decision as it happened: Central bank lifts interest rates, Policymakers defy Trump with hawkish projections",
+    "url": "https://www.ft.com/content/9e89dbbc-e6db-44ba-81f9-fdd5bbde9e6a?syn-25a6b1a6=1",
+    "vorschau": "Fed increases borrowing costs for second time in 2026 despite president’s demands for deep cuts"
+   },
+   {
+    "quelle": "WSJ Markets",
+    "titel": "Asian Stock Markets Rise Post-Fed as AI Gains",
+    "url": "https://www.wsj.com/finance/stocks/asian-stock-markets-rise-post-fed-as-ai-gains-cff3033f?mod=rss_markets_main",
+    "vorschau": "Equities rose Thursday in Asia as investors took the Federal Reserve’s interest-rate hike in stride, and artificial intelligence-related stocks gained."
+   },
+   {
+    "quelle": "Zeit Online",
+    "titel": "Der US-Überblick am Morgen: US-Notenbank erhöht Leitzins, Shutdown noch nicht abgewendet",
+    "url": "https://www.zeit.de/politik/ausland/2026-12/usa-fed-leitzins-donald-trump-shutdown-fbi-ueberblick",
+    "vorschau": "Wegen der Inflation erhöht die Fed den Leitzins um 0,25 Prozentpunkte – zum Ärger Donald Trumps. Im US-Kongress steht eine Einigung zum Übergangshaushalt aus. Die Nacht"
+   },
+   {
+    "quelle": "NYT Economy",
+    "titel": "The recent stock market slide complicates the Fed’s interest rate plan.",
+    "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan",
+    "vorschau": ""
+   },
+   {
+    "quelle": "FT World",
+    "titel": "FirstFT: Federal Reserve raises rates and signals more increases in 2027",
+    "url": "https://www.ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2?syn-25a6b1a6=1",
+    "vorschau": "Also in today’s newsletter: Nvidia files delayed quarterly financials and Hong Kong passes ‘game-changing’ tax cuts"
+   },
+   {
+    "quelle": "Tagesschau",
+    "titel": "Kampf gegen Inflation: Fed hebt Leitzins an",
+    "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/fed-zinserhoehung-100.html",
+    "vorschau": "Ein Abschwächen der Teuerungsrate ist in den USA nicht in Sicht. Die US-Notenbank versucht gegenzusteuern - und hebt den Leitzins zum zweiten Mal in diesem Jahr an. US-Präsident Trump hatte dagegen zuvor erneut eine Zinssenkung gefordert."
+   },
+   {
+    "quelle": "Tagesschau",
+    "titel": "Marktbericht: DAX auf Klettertour",
+    "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-fed-100.html",
+    "vorschau": "Der DAX hat sich zur Wochenmitte robust gezeigt und zugelegt. Dies trotz der Aussicht auf eine weitere Zinserhöhung in den USA sowie einer weiteren Gewinnwarnung von Volkswagen."
+   },
+   {
+    "quelle": "Wirtschaftswoche",
+    "titel": "Umbau bei S-Dax-Konzern: Der US-Chef von HelloFresh muss nach sieben Monaten schon wieder gehen",
+    "url": "https://www.wiwo.de/unternehmen/handel/umbau-bei-s-dax-konzern-der-us-chef-von-hellofresh-muss-nach-sieben-monaten-schon-wieder-gehen/100276494.html",
+    "vorschau": "Erneut muss eine Führungskraft von Hellofresh gehen. Intern soll Nordamerika-Chef Assaf Ronen wenige Anhänger gehabt haben."
+   },
+   {
+    "quelle": "Wirtschaftswoche",
+    "titel": "Hypothekenzinsen in den USA: Hiobsbotschaft vor Fed-Zinsentscheid – Geschäft mit Bestandshäusern bricht ein",
+    "url": "https://www.wiwo.de/finanzen/immobilien/hypothekenzinsen-in-den-usa-hiobsbotschaft-vor-fed-zinsentscheid-geschaeft-mit-bestandshaeusern-bricht-ein/100276482.html",
+    "vorschau": "Die Inflation hält sich hartnäckig hoch. Nun veröffentlicht der US-Maklerverband NAR neue Zahlen für das Geschäft mit Bestandsimmobilien."
+   },
+   {
+    "quelle": "Euractiv",
+    "titel": "ECB’s Lagarde urges ‘threat-proof’ central bank against encryption threats",
+    "url": "https://www.rapporteur.com/news/ecbs-lagarde-urges-threat-proof-central-bank-against-encryption-threats/",
+    "vorschau": "Rapid advancements in artificial intelligence and the anticipated arrival of ultra-powerful quantum computers are fuelling concerns"
+   },
+   {
+    "quelle": "FT US",
+    "titel": "US stocks set to fall as forecasts show more rate rises to come",
+    "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1",
+    "vorschau": "Futures point to Nasdaq 100 and S&P 500 opening lower following hawkish interest rate projections"
+   },
+   {
+    "quelle": "WSJ Markets",
+    "titel": "Major U.S. Stock Indexes Fall; Fed’s Warsh Defends Rate Increase",
+    "url": "https://www.wsj.com/finance/stocks/stock-futures-slide-with-nvidia-filing-fed-in-focus-d9903b71?mod=rss_markets_main",
+    "vorschau": "Stocks slipped as investors turned their attention to what the Federal Reserve will do after today’s rate hike as the central bank continues its fight against persistent inflation."
+   },
+   {
+    "quelle": "Zeit Online",
+    "titel": "Digitales Bezahlen: EU einigt sich auf Gesetze für die Einführung des digitalen Euro",
+    "url": "https://www.zeit.de/wirtschaft/2026-12/digitaler-euro-ezb-eu-bargeld-zahlungen-wallet",
+    "vorschau": "Der digitale Euro soll Bargeld ergänzen und Europa unabhängiger von US-Zahlungsdienstleistern machen. Nun steht der rechtliche Rahmen. Die EZB plant den Start für 2029."
+   },
+   {
+    "quelle": "FT US",
+    "titel": "PKF accounting firms in US and UK in advanced talks to merge",
+    "url": "https://www.ft.com/content/1c1a266e-b087-4d2f-8f2a-b3aae820f065?syn-25a6b1a6=1",
+    "vorschau": "Expected deal involving PKF O’Connor Davies and PKF Littlejohn highlights how private equity is reshaping the industry"
+   },
+   {
+    "quelle": "CNBC Finance",
+    "titel": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+    "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+    "vorschau": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase"
+   },
+   {
+    "quelle": "WSJ Markets",
+    "titel": "U.S. Stocks Flat After Fed Hikes Rates, Hints at More ‘27 Increases",
+    "url": "https://www.wsj.com/finance/investing/u-s-stocks-little-changed-after-fed-hikes-rates-hints-at-more-increases-c5af6992?mod=rss_markets_main",
+    "vorschau": "U.S. stocks finished more or less flat as the Federal Reserve raised interest rates for the second time in Chairman Kevin Warsh’s term and signaled more hikes were ahead."
+   }
+  ],
+  "💻 Tech & KI": [
+   {
+    "quelle": "Wirtschaftswoche",
+    "titel": "Anthropic Claude: Microsoft holt Anthropic in die eigene Software",
+    "url": "https://www.wiwo.de/technologie/digitale-welt/claude-in-microsoft-copilot-das-aendert-sich-fuer-unternehmen/100276366.html",
+    "vorschau": "Microsoft schaltet nach ChatGPT nun auch Claude in Copilot für EU-Unternehmen frei. Was sich für Nutzer ändert und was Firmen zu Datenschutz und Kosten wissen müssen."
+   },
+   {
+    "quelle": "Handelsblatt Technik",
+    "titel": "Künstliche Intelligenz: Nvidia legt Quartalsbericht vor – Huangs Grundgehalt sinkt auf einen Dollar",
+    "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-nvidia-legt-quartalsbericht-vor-huangs-grundgehalt-sinkt-auf-einen-dollar/100276553.html",
+    "vorschau": "Nvidia hat die verzögerten Quartalsdaten noch fristgerecht nachgereicht. Der Konzern warnt vor „erheblichen Strafen“ wegen Taiwan-Lieferungen und plant, Huangs Gehalt auf einen Dollar zu kürzen."
+   },
+   {
+    "quelle": "Zeit Online",
+    "titel": "US-Chiphersteller: Nvidia kürzt Jensen Huangs Jahresgehalt auf einen Dollar",
+    "url": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/nvidia-jensen-huang-gehalt-ein-dollar-spionage-megaspeed-china",
+    "vorschau": "Der in eine Spionageaffäre verwickelte Nvidia-Chef willigt ein, bis 2028 nur ein Grundgehalt zu beziehen. Auf Boni und Aktienpakete will der Milliardär verzichten."
+   },
+   {
+    "quelle": "Handelsblatt Technik",
+    "titel": "Deep Read: Beging Anthropic „einen der größten und dreistesten Diebstähle der Geschichte“?",
+    "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-musikverlage-fordern-milliarden-von-anthropic/100273930.html",
+    "vorschau": "US-Buchautoren bekommen nun Geld von Anthropic – das KI-Modell Claude wurde mit Raubkopien gefüttert. Ähnliche Klagen der Musikindustrie bedrohen nun das Geschäftsmodell der ganzen Branche."
+   },
+   {
+    "quelle": "WSJ US",
+    "titel": "Meta Faces U.K. Antitrust Scrutiny Over AI Agents",
+    "url": "https://www.wsj.com/tech/meta-faces-u-k-antitrust-investigation-over-ai-agents-52d854a1?mod=rss_Technology",
+    "vorschau": "U.K. antitrust officials launched an investigation into Meta Platforms, saying the company behind the Muse artificial-intelligence agent might be stifling competition."
+   },
+   {
+    "quelle": "Handelsblatt Technik",
+    "titel": "Künstliche Intelligenz: Broadcom übertrifft Erwartungen – KI‑Boom treibt Geschäft an",
+    "url": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-broadcom-uebertrifft-erwartungen-kiboom-treibt-geschaeft-an/100276550.html",
+    "vorschau": "Vor allem die Nachfrage nach maßgeschneiderten KI-Chips treibt das Geschäft beim Chiphersteller Broadcom an. Konzernchef Hock Tan rechnet allein in diesem Bereich mit Erlösen von 26 Milliarden Dollar."
+   },
+   {
+    "quelle": "FT US",
+    "titel": "Apollo chief warns Nvidia turmoil could undermine AI investment boom",
+    "url": "https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93?syn-25a6b1a6=1",
+    "vorschau": "Marc Rowan highlights risks of Silicon Valley’s dependence on the chipmaker for capital as well as computing power"
+   },
+   {
+    "quelle": "WSJ World",
+    "titel": "Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls",
+    "url": "https://www.wsj.com/tech/chinese-tech-is-trying-to-access-nvidia-chips-in-america-to-skirt-export-controls-35d8e404?mod=rss_worldnews",
+    "vorschau": "Chinese tech-company executive Lydia Zhang said she spent a week in Silicon Valley in late November trying to figure out whether the idea would work."
+   },
+   {
+    "quelle": "FT US",
+    "titel": "Nscale halts construction of $45bn Anthropic data centre",
+    "url": "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1",
+    "vorschau": "Pause comes as UK start-up races to secure financing for flagship project"
+   },
+   {
+    "quelle": "FT US",
+    "titel": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
+    "url": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
+    "vorschau": "Chip giant missed 10-Q filing deadline after flagging ‘material weaknesses’ following revelations of its CEO’s affairs"
+   },
+   {
+    "quelle": "WSJ World",
+    "titel": "Megaspeed Denies Authorizing Chinese Executive to Divert Nvidia Chips to China",
+    "url": "https://www.wsj.com/tech/megaspeed-denies-authorizing-chinese-executive-to-divert-nvidia-chips-to-china-6f3945ba?mod=rss_worldnews",
+    "vorschau": "The denial from Alice Huang’s former company comes a day after federal officials charged Shuwei Shao with contravening U.S. export-control laws."
+   },
+   {
+    "quelle": "WSJ US",
+    "titel": "Nvidia Cuts Jensen Huang’s Pay to $1 and Discloses New Legal Challenges",
+    "url": "https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?mod=rss_Technology",
+    "vorschau": "The chip maker detailed a list of investigations, lawsuits and risk factors connected to the CEO’s conduct and other governance issues."
+   },
+   {
+    "quelle": "Guardian World",
+    "titel": "Australia cyber-attack live news: Woolworths, AusPost hack; 4WD Supacentre data breach; ; NAB online banking services return after outage – latest updates",
+    "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
+    "vorschau": "Woolworths’ website and apps remain offline due to a major security breach, a day after NAB also suffered an online banking outage. Follow live updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast Federal crisis management group to meet again today The National Coordination Mechanism (NCM) will meet again this afternoon in response to the wave of cyber-attacks across the country, as "
+   },
+   {
+    "quelle": "Guardian World",
+    "titel": "At least 11 Australian companies caught up in ‘new era’ of cyber-attacks as Woolworths outage continues",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
+    "vorschau": "Growing number of businesses report data breaches as cybersecurity minister says businesses need to provide ‘security over service’ LIVE: Australia cyber-attacks –latest news and updates Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Get our breaking news email , free app or daily news podcast At least 11 Australian companies have now reported being affected by cyber-attacks that have resulted in millions of customers’ data being accessed, with "
+   },
+   {
+    "quelle": "NYT Politics",
+    "titel": "Inside the Freakout Over Encryption",
+    "url": "https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html",
+    "vorschau": "Recent discoveries by Anthropic and OpenAI in a common encryption standard on the internet have incited alarm."
+   },
+   {
+    "quelle": "Euractiv",
+    "titel": "UK antitrust watchdog probes if Meta favoured Muse on WhatsApp",
+    "url": "https://www.rapporteur.com/news/uk-antitrust-watchdog-probes-if-meta-favoured-muse-on-whatsapp/",
+    "vorschau": "Investigation comes just weeks after Meta launched its new AI assistant in Britain"
+   },
+   {
+    "quelle": "WSJ US",
+    "titel": "Yes, a Smart Home Can Be Worth the Grief",
+    "url": "https://www.wsj.com/tech/personal-tech/yes-a-smart-home-can-be-worth-the-grief-c01bf771?mod=rss_Technology",
+    "vorschau": "Three scenarios where smart devices make sense. Plus, new notetaking earbuds, Oura’s revamped Readiness score, and how to check if you’re part of the DoorDash data breach."
+   },
+   {
+    "quelle": "WSJ Markets",
+    "titel": "Fed Hikes Rates",
+    "url": "https://www.wsj.com/finance/investing/fed-hikes-rates-6afa9e35?mod=rss_markets_main",
+    "vorschau": "Plus, investors await Nvidia’s delayed quarterly filing and stocks have a mixed day."
+   }
+  ],
+  "⚡ Energie & Klima": [
+   {
+    "quelle": "Politico Europe",
+    "titel": "Global warming breaches 2C for first time in monthly record",
+    "url": "https://www.politico.eu/article/global-warming-breaches-2c-for-first-time-in-monthly-record/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "vorschau": "Last month was the hottest November by a wide margin, EU scientists found."
+   },
+   {
+    "quelle": "Euractiv",
+    "titel": "Capitals fail to agree on car CO2 limits, made-in-Europe rules",
+    "url": "https://www.rapporteur.com/news/capitals-fail-to-agree-on-car-co2-limits-made-in-europe-rules/",
+    "vorschau": "Ireland, chairing talks, plans one more bid to broker a deal next week"
+   }
+  ],
+  "🏥 Gesundheit": [
+   {
+    "quelle": "Guardian World",
+    "titel": "NSW firefighter dies after ‘driving car full of accelerants’ into Gold Coast unit block in domestic violence attack",
+    "url": "https://www.theguardian.com/society/2026/dec/10/firefighter-dead-car-domestic-violence-fire-gold-coast-tugun-ntwnfb",
+    "vorschau": "Christopher Sherring targeted building that had two women and children known to him inside, police say Get our breaking news email , free app or daily news podcast A firefighter has died after driving a car full of accelerants into an apartment complex in what police say was an act of domestic violence. Christopher Sherring, 37, was taken to hospital with serious injuries after the crash at 4am on Wednesday in the Gold Coast suburb of Tugun. He died later that day. Continue reading..."
+   },
+   {
+    "quelle": "FT US",
+    "titel": "Bristol Myers Squibb nears $2bn deal for blood cancer biotech",
+    "url": "https://www.ft.com/content/01f8637e-e2c2-489d-b184-bc0f3f7af974?syn-25a6b1a6=1",
+    "vorschau": "US pharmaceutical group closes in on purchase of Halia Therapeutics as it seeks to replenish drug pipeline"
+   },
+   {
+    "quelle": "Euractiv",
+    "titel": "Global health cuts leave Europe exposed, researchers warn",
+    "url": "https://www.rapporteur.com/news/global-health-cuts-leave-europe-exposed-researchers-warn/",
+    "vorschau": "Europe remains at risk of imported polio cases as long as the virus circulates elsewhere"
+   }
+  ],
+  "🔬 Wissenschaft": [
+   {
+    "quelle": "Tagesspiegel",
+    "titel": "Milliardär zahlte das Ticket ins All: Ist die Privatisierung der Raumfahrt ein Problem, Rabea Rogge?",
+    "url": "https://www.tagesspiegel.de/berlin/milliardar-zahlte-das-ticket-ins-all-ist-die-privatisierung-der-raumfahrt-ein-problem-rabea-rogge-16380998.html",
+    "vorschau": "Die deutsche Forscherin Rabea Rogge wurde 2025 mit einer SpaceX-Rakete ins All befördert. Über die Demokratisierung der Raumfahrt und eine Liebe zur Erde, für die sie diese nicht hätte verlassen müssen."
+   },
+   {
+    "quelle": "Zeit Online",
+    "titel": "Nobelpreis-Verleihung: Große Nobel-Gala: Preise für Deutsche und Menschenrechtlerin",
+    "url": "https://www.zeit.de/news/2026-12/10/grosse-nobel-gala-preise-fuer-deutsche-und-menschenrechtlerin",
+    "vorschau": ""
+   },
+   {
+    "quelle": "WSJ US",
+    "titel": "Tech, Media & Telecom Roundup: Market Talk",
+    "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-168191db?mod=rss_Technology",
+    "vorschau": "Find insight on Verizon, SpaceX, AI agents and more in the latest Market Talks covering Technology, Media and Telecom."
+   }
+  ],
+  "⚖️ Recht & Justiz": [
+   {
+    "quelle": "NYT Politics",
+    "titel": "Lawsuit Challenges Extra Testing Time for Disabled Students in Law School",
+    "url": "https://www.nytimes.com/2026/12/09/us/politics/disabled-students-exam-time-trump-lawsuit.html",
+    "vorschau": "The suit against the federal government was filed by Defending Education, a group that has helped fuel the Trump administration’s bid to force cultural change in K-12 schools and college."
+   },
+   {
+    "quelle": "NYT Politics",
+    "titel": "VHS-Era Law May Protect Internet Privacy, Supreme Court Rules",
+    "url": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-privacy-video-streaming.html",
+    "vorschau": "In a unanimous decision, the justices cleared a path for a newsletter subscriber’s suit against a website covering college sports."
+   }
+  ],
+  "🛡️ Sicherheit & Verteidigung": [
+   {
+    "quelle": "Deutsche Welle",
+    "titel": "Colombia president says he was targeted by drone strike",
+    "url": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-all-1573-rdf",
+    "vorschau": "Colombian President Abelardo De La Espriella called the incident in Pasto a \"terrorist attack,\" with US Secretary of State Marco Rubio expressing his concern. One person was killed and another injured."
+   },
+   {
+    "quelle": "Tagesschau",
+    "titel": "Pistorius stellt neue Bundeswehr-Struktur vor",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/pistorius-bundeswehrstruktur-100.html",
+    "vorschau": "Neue Standorte, mehr militärische Posten, moderne Waffensysteme: In Berlin hat Verteidigungsminister Pistorius die künftige Struktur der Bundeswehr vorgestellt. Ein ambitionierter Plan, der nicht alle überzeugt. Von C. Nagel."
+   },
+   {
+    "quelle": "Tagesschau",
+    "titel": "V-Leute in Sachsen-Anhalt - Operation Quellenschutz",
+    "url": "https://www.tagesschau.de/investigativ/ndr-wdr/sachsen-anhalt-afd-verfassungsschutz-100.html",
+    "vorschau": "Das Bundesamt für Verfassungsschutz hat nach Recherchen von WDR und NDR bereits vor Wochen V-Leute aus der rechtsextremen Szene Sachsen-Anhalts übernommen - um sie vor einer möglichen Enttarnung durch die neue AfD-Landesregierung zu schützen."
+   },
+   {
+    "quelle": "Euractiv",
+    "titel": "Germany’s armed forces to expand by 150 units by 2029",
+    "url": "https://www.rapporteur.com/news/germanys-armed-forces-to-expand-by-150-units-by-2029/",
+    "vorschau": "Such changes haven't been seen since the Bundeswehr was created, Boris Pistorius says"
+   },
+   {
+    "quelle": "Guardian World",
+    "titel": "Colombia president says his helicopter targeted in drone attack",
+    "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
+    "vorschau": "One woman killed in incident that Abelardo de la Espriella called a ‘terrorist attack’ in the city of Pasto Colombia’s president, Abelardo de la Espriella, claimed on Wednesday that his helicopter had been the target of a drone attack that left one person dead and another seriously injured. In a video posted on the presidency’s social media accounts, De la Espriella said a “terrorist attack” had targeted his helicopter in Pasto, the capital of Nariño, a department bordering Ecuador where crimina"
+   }
+  ],
+  "🚗 Mobilität & Verkehr": [
+   {
+    "quelle": "WSJ US",
+    "titel": "See How Musk Could Hit His $1 Trillion Tesla Pay Target",
+    "url": "https://www.wsj.com/business/autos/see-how-musk-could-hit-his-1-trillion-tesla-pay-target-37fcb168?mod=rss_Technology",
+    "vorschau": "Elon Musk’s unprecedented pay package rests on delivering huge value to Tesla shareholders—and lots of robots."
+   },
+   {
+    "quelle": "Wirtschaftswoche",
+    "titel": "Autoindustrie: 7 Milliarden Euro für Deutschland – wie Mercedes jetzt investieren könnte",
+    "url": "https://www.wiwo.de/unternehmen/auto/mercedes-investitionen-7-milliarden-euro-fuer-deutsche-werke/100276394.html",
+    "vorschau": "Bis Donnerstag müssen die Mercedes-Mitarbeiter unbezahlter Mehrarbeit zustimmen. Jetzt sickern erste Zusagen durch, die sie dafür erhalten."
+   },
+   {
+    "quelle": "WSJ Markets",
+    "titel": "Auto & Transport Roundup: Market Talk",
+    "url": "https://www.wsj.com/business/auto-transport-roundup-market-talk-e53f8d57?mod=rss_markets_main",
+    "vorschau": "Find insight on Tesla, Volkswagen and more in the latest Market Talks covering Auto and Transport."
+   }
+  ],
+  "🏗️ Immobilien & Bauen": [
+   {
+    "quelle": "FT World",
+    "titel": "Fall in UK house prices is most widespread since 2023",
+    "url": "https://www.ft.com/content/300e35bc-0bfa-4aab-8737-960aaed589d4?syn-25a6b1a6=1",
+    "vorschau": "Latest surveyors’ data shows high mortgage rates are hitting demand"
+   },
+   {
+    "quelle": "FT US",
+    "titel": "US existing home sales hit 16-year low in sign of housing market stress",
+    "url": "https://www.ft.com/content/4d028654-23fb-4eee-8fb0-606d9ec30b73?syn-25a6b1a6=1",
+    "vorschau": "Annual pace of transactions involving previously built properties falls to lowest level since 2010 amid high borrowing costs"
+   },
+   {
+    "quelle": "NYT Economy",
+    "titel": "November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
+    "url": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html",
+    "vorschau": "Buyers sat on the sidelines as elevated inflation and high mortgage rates ate away at their purchasing power."
+   }
+  ],
+  "🇪🇺 Europa & EU": [
+   {
+    "quelle": "Euractiv",
+    "titel": "Brussels denied more sway over electricity taxes and grid fees",
+    "url": "https://www.rapporteur.com/news/brussels-denied-more-sway-over-electricity-taxes-and-grid-fees/",
+    "vorschau": "Proposed 'future-proof bills' law is about to get a haircut from energy ministers"
+   },
+   {
+    "quelle": "Deutsche Welle",
+    "titel": "EU announces economic protection measures",
+    "url": "https://www.dw.com/en/eu-announces-economic-protection-measures/a-80183068?maca=en-rss-en-all-1573-rdf",
+    "vorschau": "Although not mentioned by name, China appears to be the target of a package of European Union economic protection proposals. The EU insists that it is \"not seeking revenge\" on anybody and is merely looking to diversify."
+   },
+   {
+    "quelle": "Politico Europe",
+    "titel": "Deposit protection: ​C​​​ustomer confidence is crucial",
+    "url": "https://www.politico.eu/sponsored-content/deposit-protection-customer-confidence-is-crucial/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "vorschau": "The European Commission is making a fresh push for a common European system of deposit protection. The aim is to offer more protection, but customers would be no better off. ​That is why the Savings Banks Finance Group opposes the plans.​"
+   },
+   {
+    "quelle": "Euractiv",
+    "titel": "MEP majority bloc digs in on EU digital tax",
+    "url": "https://www.rapporteur.com/news/mep-majority-bloc-digs-in-on-eu-digital-tax/",
+    "vorschau": "The European Parliament's pro-EU centrist groups have threatened to veto the budget unless the tax stays"
+   },
+   {
+    "quelle": "Euractiv",
+    "titel": "Countries push for inclusion of insulin, antibiotics in EU critical medicines list",
+    "url": "https://www.rapporteur.com/news/countries-push-for-inclusion-of-insulin-antibiotics-in-eu-critical-medicines-list/",
+    "vorschau": "19 countries called on Brussels to focus on long-term production capability"
+   },
+   {
+    "quelle": "Euractiv",
+    "titel": "Commission’s poultry welfare plan falls short for meat chickens",
+    "url": "https://www.rapporteur.com/news/commissions-poultry-welfare-plan-falls-short-for-meat-chickens/",
+    "vorschau": "Brussels proposes phasing out cages for laying hens, with few changes for broilers"
+   }
+  ],
+  "🗳️ Wahlen & Parteien": [
+   {
+    "quelle": "Deutsche Welle",
+    "titel": "Turkish Cypriot election result boosts federal camp ahead of UN talks",
+    "url": "https://www.dw.com/en/turkish-cypriot-election-result-boosts-federal-camp-ahead-of-un-talks/a-80181485?maca=en-rss-en-all-1573-rdf",
+    "vorschau": "What does Sunday's election victory for the Turkish Cypriot left mean for talks at the UN in New York on Thursday that seek to resume negotiations aimed at resolving the Cyprus issue and ending the island's division?"
+   },
+   {
+    "quelle": "Deutsche Welle",
+    "titel": "Nigeria: Can technology deliver credible 2027 elections?",
+    "url": "https://www.dw.com/en/nigeria-can-technology-deliver-credible-2027-elections/a-80182649?maca=en-rss-en-all-1573-rdf",
+    "vorschau": "As Nigeria prepares for general elections, new digital tools promise greater transparency and independent oversight. But can they help to rebuild public trust in an electoral process plagued by questions of credibility?"
+   }
+  ],
+  "📱 Medien & Kultur": [
+   {
+    "quelle": "NYT US",
+    "titel": "Promise Keepers, an Evangelical Men’s Group, Fires Its Leader for Adultery",
+    "url": "https://www.nytimes.com/2026/12/09/us/promise-keepers-leader-fired-adultery.html",
+    "vorschau": "Shane Winnings wrote on social media that he was “saddened and ashamed” to confess he had been unfaithful to his wife and had used pornography."
+   },
+   {
+    "quelle": "Guardian World",
+    "titel": "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement",
+    "url": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
+    "vorschau": "Bojana Coulibaly’s activities championing Rwanda-backed M23, which is accused of war crimes in the Democratic Republic of the Congo, drew concerns for years. Harvard said she has left the university This story was supported by the Pulitzer Center . Harvard University has for years been warned by experts that one of its managers has used social media and other outlets to champion a sanctioned rebel movement that is backed by Rwanda and accused of war crimes in the eastern Democratic Republic of t"
+   }
+  ],
+  "⚽ Sport": [
+   {
+    "quelle": "Zeit Online",
+    "titel": "Champions League: Matthäus nach Bayern-Desaster: «Schon ein Armutszeugnis»",
+    "url": "https://www.zeit.de/news/2026-12/10/matthaeus-nach-bayern-desaster-schon-ein-armutszeugnis",
+    "vorschau": ""
+   },
+   {
+    "quelle": "Tagesspiegel",
+    "titel": "Handball: Gegnercheck: Pflichtaufgaben und Härtetests in EM-Hauptrunde",
+    "url": "https://www.tagesspiegel.de/sport/dpa-handball-gegnercheck-pflichtaufgaben-und-hartetests-in-em-hauptrunde-16390215.html",
+    "vorschau": "Vier Gegner, zwei vermeintlich leichte Hürden und zwei Duelle mit der Weltklasse: Für Deutschlands Handballerinnen beginnt die heiße Phase der EM. Wer steht dem Halbfinaleinzug im Weg?"
+   },
+   {
+    "quelle": "Deutschlandfunk",
+    "titel": "Die politische Mitte und der Aufstieg der Rechten",
+    "url": "https://www.deutschlandfunk.de/politische-mitte-bedeutung-demokratie-aufstieg-afd-100.html",
+    "vorschau": "Die politische Mitte war über Jahrzehnte der Grundstein für stabile Verhältnisse in Deutschland. Inzwischen steht sie stark unter Druck – woher kommt der Vertrauensverlust?"
+   },
+   {
+    "quelle": "Deutsche Welle",
+    "titel": "Bayern Munich reeling as problems pile up",
+    "url": "https://www.dw.com/en/bayern-munich-reeling-as-problems-pile-up/a-80180411?maca=en-rss-en-all-1573-rdf",
+    "vorschau": "Bayern Munich are used to breaking records but a shock Champions League defeat saw them rack up a number of unwanted milestones. That is far from the only concern for the serial German champions."
+   }
+  ],
+  "🔥 Sonstiges": [
+   {
+    "quelle": "Zeit Online",
+    "titel": "Bahnverkehr: Fahrplanwechsel bei der Bahn: Mehr Züge, aber auch Umwege",
+    "url": "https://www.zeit.de/news/2026-12/10/fahrplanwechsel-bei-der-bahn-mehr-zuege-aber-auch-umwege",
+    "vorschau": ""
+   },
+   {
+    "quelle": "Zeit Online",
+    "titel": "Austernzucht vor Sylt: Zum Schutz vor Eis - Sylter Austern kommen ins Winterlager",
+    "url": "https://www.zeit.de/news/2026-12/10/zum-schutz-vor-eis-sylter-austern-kommen-ins-winterlager",
+    "vorschau": ""
+   },
+   {
+    "quelle": "Zeit Online",
+    "titel": "Feiertage: Verband warnt vor gefälschten Tickets im Weihnachtsgeschäft",
+    "url": "https://www.zeit.de/news/2026-12/10/verband-warnt-vor-gefaelschten-tickets-im-weihnachtsgeschaeft",
+    "vorschau": ""
+   },
+   {
+    "quelle": "Zeit Online",
+    "titel": "Statistik: Bevölkerung in Mecklenburg-Vorpommern schwindet weiter",
+    "url": "https://www.zeit.de/news/2026-12/10/bevoelkerung-in-mecklenburg-vorpommern-schwindet-weiter",
+    "vorschau": ""
+   },
+   {
+    "quelle": "Zeit Online",
+    "titel": "Cybersicherheit: KI-Programm Artex: Das Tool, das die Welt hackt",
+    "url": "https://www.zeit.de/news/2026-12/10/ki-programm-artex-das-tool-das-die-welt-hackt",
+    "vorschau": ""
+   },
+   {
+    "quelle": "Zeit Online",
+    "titel": "Drohender Shutdown: US-Repräsentantenhaus billigt Übergangsbudget",
+    "url": "https://www.zeit.de/politik/ausland/2026-12/us-haushaltsstreit-uebergangsbudget-shutdown-repraesentantenhaus",
+    "vorschau": "Das US-Repräsentantenhaus hat mehrheitlich für einen Übergangshaushalt votiert. Im Senat scheiterte ein alternatives Gesetzespaket. Nun droht ein Shutdown."
+   },
+   {
+    "quelle": "Tagesspiegel",
+    "titel": "Alpiner Weltcup: Neureuther vor Hirscher-Comeback: „Roten Teppich ausrollen“",
+    "url": "https://www.tagesspiegel.de/sport/dpa-alpiner-weltcup-neureuther-vor-hirscher-comeback-roten-teppich-ausrollen-16390230.html",
+    "vorschau": "Fast ein Jahrzehnt dominiert Marcel Hirscher den Ski-Weltcup. Nun wagt er ein zweites Comeback. Sein Ex-Rivale Neureuther hat eine klare Meinung zu der spektakulären Rückkehr."
+   },
+   {
+    "quelle": "Tagesspiegel",
+    "titel": "Ergänzung zum Bargeld: EU macht Weg frei für digitalen Euro",
+    "url": "https://www.tagesspiegel.de/wirtschaft/dpa-erganzung-zum-bargeld-eu-macht-weg-frei-fur-digitalen-euro-16390189.html",
+    "vorschau": "Der digitale Euro rückt nach jahrelangen Vorbereitungen näher: EU-Parlament und Mitgliedstaaten haben sich auf einen Rechtsrahmen geeinigt."
+   },
+   {
+    "quelle": "Tagesspiegel",
+    "titel": "„Selten ist die Sache so klar wie hier“: Anwalt hält Abriss des Hitler-Bunkers in Berlin-Mitte für rechtswidrig",
+    "url": "https://www.tagesspiegel.de/berlin/bezirke/mitte/selten-ist-die-sache-so-klar-wie-hier-berliner-anwalt-halt-abriss-des-hitler-bunkers-fur-rechtswidrig-16388254.html",
+    "vorschau": "Der Berliner Senat will einen historischen NS-Bunker für „dringend benötigten Wohnraum“ abreißen lassen. Einem neuen Rechtsgutachten zufolge spricht einiges dagegen."
+   },
+   {
+    "quelle": "Tagesspiegel",
+    "titel": "Wenn das Schulamt zweimal klingelt: Wie weit darf die Behörde bei der Anmeldung das Privatleben von Eltern ausforschen?",
+    "url": "https://www.tagesspiegel.de/berlin/schule/wenn-das-schulamt-zweimal-klingelt-wie-weit-darf-die-behorde-bei-der-anmeldung-das-privatleben-von-eltern-ausforschen-16352362.html",
+    "vorschau": "Gute Grundschulen sind in Berlin so umkämpft, dass sich manche Familien zum Schein in ihrem Einzugsbereich anmelden. Wie man sich verdächtig macht – und wie die Bezirksämter damit umgehen."
+   },
+   {
+    "quelle": "Tagesspiegel",
+    "titel": "Oktoberfest-Film: Filmdreh „Oktoberfest“ - Wiesn-Trubel im November",
+    "url": "https://www.tagesspiegel.de/gesellschaft/dpa-oktoberfest-film-filmdreh-oktoberfest-wiesn-trubel-im-november-16390219.html",
+    "vorschau": "Liebe und Romantik auf dem Oktoberfest? Das kann man kommendes Jahr bei Netflix erleben. Wie die Komödie von Simon Verhoeven gedreht wurde und warum die Wiesn-Party plötzlich verstummt."
+   },
+   {
+    "quelle": "Tagesspiegel",
+    "titel": "Explosion in Pasto: Kolumbiens Präsident spricht von Anschlagsversuch mit Drohne",
+    "url": "https://www.tagesspiegel.de/internationales/dpa-explosion-in-pasto-kolumbiens-prasident-spricht-von-anschlagsversuch-mit-drohne-16390068.html",
+    "vorschau": "Zunächst wird die Explosion für einen häuslichen Unfall gehalten. Dann spricht Kolumbiens Präsident von einem versuchten Attentat mit einem Flugroboter. Er hat auch schon jemanden in Verdacht."
+   },
+   {
+    "quelle": "Tagesspiegel",
+    "titel": "Mobilitätskosten: RWI: Ohne 12-Uhr-Regel bewirkt Spritpreisdeckel noch weniger",
+    "url": "https://www.tagesspiegel.de/wirtschaft/dpa-mobilitatskosten-rwi-ohne-12-uhr-regel-bewirkt-spritpreisdeckel-noch-weniger-16390210.html",
+    "vorschau": "Die Wirtschaftsforscher errechnen anhand historischer Preisdaten eine Entlastung von nur wenigen Euro pro Jahr."
+   },
+   {
+    "quelle": "Tagesspiegel",
+    "titel": "Weiterer Extremwert: Mehr als zwei Grad wärmer: November bricht alle Rekorde",
+    "url": "https://www.tagesspiegel.de/wissen/dpa-weiterer-extremwert-mehr-als-zwei-grad-warmer-november-bricht-alle-rekorde-16390206.html",
+    "vorschau": "In Deutschland war der November besonders kalt. Weltweit betrachtet aber überstieg der Monat bisherige Höchstwerte."
+   },
+   {
+    "quelle": "Tagesspiegel",
+    "titel": "„Only Murders In London“-Star: Steve Martin möchte kein junger Komiker sein",
+    "url": "https://www.tagesspiegel.de/gesellschaft/dpa-only-murders-in-london-star-steve-martin-mochte-kein-junger-komiker-sein-16390201.html",
+    "vorschau": "In den 1970er-Jahren war er ein Publikumsmagnet als Stand-up-Comedian. Heute hat Steve Martin Zweifel, ob er als Neuling noch einmal bestehen würde – und verrät, was er an Selena Gomez schätzt."
+   },
+   {
+    "quelle": "FT US",
+    "titel": "Gap years hit 20-year high as English students feel the pinch",
+    "url": "https://www.ft.com/content/262926c2-e428-4096-8bf4-b94c7a55b56f?syn-25a6b1a6=1",
+    "vorschau": "Figures reflect the growing financial squeeze from rising living and tuition costs"
+   },
+   {
+    "quelle": "FT US",
+    "titel": "Hawkish Fed unanimously raises rates and projects further rises in 2027",
+    "url": "https://www.ft.com/content/45eb604e-c2bd-4056-825e-d7d0903e2a2d",
+    "vorschau": "Further tightening ahead as Fed releases hawkish projections for next year"
+   },
+   {
+    "quelle": "NYT Economy",
+    "titel": "Takeaways from the Fed’s meeting and decision to raise rates.",
+    "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates",
+    "vorschau": ""
+   },
+   {
+    "quelle": "NYT Economy",
+    "titel": "Reading the Fed’s Projections Like a Pro.",
+    "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/how-to-read-the-feds-projections-like-a-pro",
+    "vorschau": ""
+   },
+   {
+    "quelle": "NYT Economy",
+    "titel": "What a Fed rate increase means for credit cards, mortgages and more.",
+    "url": "https://www.nytimes.com/2026/12/09/business/economy/fed-interest-rates-mortgages-credit-cards.html",
+    "vorschau": ""
+   },
+   {
+    "quelle": "FT World",
+    "titel": "Japan grapples with ‘omni-flation’ after decades of cheap living",
+    "url": "https://www.ft.com/content/e34be083-8e1f-4c0f-8140-684395cbef8f?syn-25a6b1a6=1",
+    "vorschau": "The deflationary era is over and costs are rising everywhere"
+   },
+   {
+    "quelle": "FT World",
+    "titel": "India’s gender wars will soon have economic consequences",
+    "url": "https://www.ft.com/content/768dab7a-85b6-4e42-b659-bc36bd4523e9?syn-25a6b1a6=1",
+    "vorschau": "As marriage falters, the country’s demographic dividend is at risk"
+   },
+   {
+    "quelle": "FT World",
+    "titel": "Colombian president claims to be target of ‘narco-terrorist’ drone attack",
+    "url": "https://www.ft.com/content/41608576-e635-452c-af15-b248725a7e26",
+    "vorschau": "Abelardo de la Espriella deploys 300 troops to southern city of Pasto in response"
+   },
+   {
+    "quelle": "FT World",
+    "titel": "Brompton slides to biggest-ever loss as bike industry hits the skids",
+    "url": "https://www.ft.com/content/467ef001-2d9e-4a0e-9b33-0b32ea8db3e8",
+    "vorschau": "Fold-up bike maker also forced to restate past accounts after finding accounting errors"
+   },
+   {
+    "quelle": "FT World",
+    "titel": "Is India’s bet on data centres too much?",
+    "url": "https://www.ft.com/content/ec4c23d4-c3ab-466c-b3cf-783be8b04a13?syn-25a6b1a6=1",
+    "vorschau": "While the sector dominates capex investment, it will do little to solve India’s jobs problem"
+   },
+   {
+    "quelle": "FT World",
+    "titel": "Weil’s London staff angered over pay deal U-turn",
+    "url": "https://www.ft.com/content/dac64018-3eb6-4517-9aa3-29b91fd46faa?syn-25a6b1a6=1",
+    "vorschau": "Junior lawyers at collapsed firm were initially offered upfront payment for their notice periods"
+   },
+   {
+    "quelle": "FT World",
+    "titel": "Reducing UK energy costs to EU levels may take 10 years, Healey says",
+    "url": "https://www.ft.com/content/9c7d918f-0baf-4896-b83e-b3d02567afce?syn-25a6b1a6=1",
+    "vorschau": "Chancellor says he cannot ‘remove entirely’ the pressures facing households"
+   },
+   {
+    "quelle": "CNBC Finance",
+    "titel": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+    "url": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
+    "vorschau": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path."
+   },
+   {
+    "quelle": "WSJ World",
+    "titel": "Opinion | Spain’s Tax Turnaround Opportunity",
+    "url": "https://www.wsj.com/opinion/spains-tax-turnaround-opportunity-50c8a4a5?mod=rss_worldnews",
+    "vorschau": "Madrid’s new ruling coalition can follow Greece’s pro-growth reform example."
+   },
+   {
+    "quelle": "WSJ World",
+    "titel": "Opinion | ‘Trust, but Verify’ Should Apply to Azerbaijan",
+    "url": "https://www.wsj.com/opinion/trust-but-verify-should-apply-to-azerbaijan-2d436804?mod=rss_worldnews",
+    "vorschau": "Don’t reward Baku with U.S. aid and defense cooperation until it verifies it has met clear conditions."
+   },
+   {
+    "quelle": "WSJ World",
+    "titel": "Europe Readies ‘Kill Switch’ to Counter Chinese Imports",
+    "url": "https://www.wsj.com/world/europe/europe-readies-kill-switch-to-counter-chinese-imports-60854304?mod=rss_worldnews",
+    "vorschau": "The proposed rules would let the EU swiftly impose tariffs and other trade barriers."
+   },
+   {
+    "quelle": "Deutsche Welle",
+    "titel": "Azerbaijan opposition leader Karimli sentenced to 17 years in prison",
+    "url": "https://www.dw.com/en/azerbaijan-opposition-leader-karimli-sentenced-to-17-years-in-prison/a-80036095?maca=en-rss-en-all-1573-rdf",
+    "vorschau": "Azerbaijani president Ilham Aliyev's political opponent Karimli has been behind bars for more than a year. Now, a court in Baku sentenced him to 17 years in prison."
+   },
+   {
+    "quelle": "Deutsche Welle",
+    "titel": "What disappears when US winters warm",
+    "url": "https://www.dw.com/en/what-disappears-when-us-winters-warm/a-80181495?maca=en-rss-en-all-1573-rdf",
+    "vorschau": "Winter is now the fastest-warming season across much of the US, and in most major cities it's getting shorter. As snow and ice give way, US-Americans are losing more than cold weather."
+   },
+   {
+    "quelle": "Deutsche Welle",
+    "titel": "Rohingya fear return to Myanmar as Malaysia ramps up deportations",
+    "url": "https://www.dw.com/en/rohingya-fear-return-to-myanmar-as-malaysia-ramps-up-deportations/a-80181444?maca=en-rss-en-all-1573-rdf",
+    "vorschau": "Even after an ICJ genocide ruling, Malaysia says it plans on sending nearly 6,800 refugees back to war-torn Myanmar. The persecuted Rohingya minority say they face danger if forced to return."
+   },
+   {
+    "quelle": "Handelsblatt Technik",
+    "titel": "Software: Adobe enttäuscht mit Ausblick – Aktie auf Talfahrt",
+    "url": "https://www.handelsblatt.com/technik/it-internet/software-adobe-enttaeuscht-mit-ausblick-aktie-auf-talfahrt/100276554.html",
+    "vorschau": "Bei den Abos für Kreativsoftware rechnet Adobe 2027 mit einer Stagnation. Im abgelaufenen Quartal lagen Umsatz und bereinigter Gewinn je Aktie noch leicht über den Analystenerwartungen."
+   },
+   {
+    "quelle": "CNBC Economy",
+    "titel": "Here is what changed in the new Fed statement",
+    "url": "https://www.cnbc.com/2026/12/09/fed-decision-redline.html",
+    "vorschau": "This is a comparison of Wednesday's Federal Open Market Committee statement with the one issued after the Fed's previous policymaking meeting in October."
+   },
+   {
+    "quelle": "WSJ US",
+    "titel": "Showdown Between Mamdani and Amazon Over Deliveries Coming to a Head",
+    "url": "https://www.wsj.com/us-news/showdown-between-mamdani-and-amazon-over-deliveries-coming-to-a-head-f1b339c0?mod=rss_Technology",
+    "vorschau": "The New York City mayor and America’s largest company are at odds over regulations for couriers that could spread to other progressive cities."
+   },
+   {
+    "quelle": "WSJ US",
+    "titel": "Spotify to Cut 5% of Workforce as Music Streaming Shifts Amid AI",
+    "url": "https://www.wsj.com/tech/ai/spotify-to-cut-5-of-workforce-as-music-streaming-shifts-amid-ai-71a1593b?mod=rss_Technology",
+    "vorschau": "Spotify Technology said it is laying off 400 employees, or about 5% of its workforce, citing a major shift in the music streaming industry."
+   },
+   {
+    "quelle": "WSJ US",
+    "titel": "Opinion | AI Will Help Your Doctor Sort His Faxes",
+    "url": "https://www.wsj.com/opinion/ai-will-help-your-doctor-sort-his-faxes-6ba0df50?mod=rss_Technology",
+    "vorschau": "A new technology can make an obsolescent one more efficient."
+   },
+   {
+    "quelle": "WSJ US",
+    "titel": "AI Has Put Tech on the Defensive",
+    "url": "https://www.wsj.com/cmo-today/ai-has-put-tech-on-the-defensive-dec1b766?mod=rss_Technology",
+    "vorschau": "Plus, Campbell’s brand investments and social push are starting to pay off."
+   },
+   {
+    "quelle": "Tagesschau",
+    "titel": "Großeinsatz: Kinder nach Schulbus-Unfall in Bayern teils schwer verletzt",
+    "url": "https://www.tagesschau.de/inland/regional/bayern/grosseinsatz-nach-schulbus-unfall-100.html",
+    "vorschau": "Bei einem Unfall mit einem Schulbus im niederbayerischen Obernzell sind 19 Kinder verletzt worden, einige von ihnen schwer. Laut Polizei kam der Bus von der Straße ab und kippte in einen Straßengraben. Die Unfallursache ist noch unklar."
+   },
+   {
+    "quelle": "Politico Europe",
+    "titel": "“Made with Europe” is a model for cancer innovation",
+    "url": "https://www.politico.eu/sponsored-content/made-with-europe-is-a-model-for-cancer-innovation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "vorschau": "Developing medicine is global and collaborative by nature, and Europe's ability to contribute to that innovation is key to bringing groundbreaking treatments to patients faster."
+   },
+   {
+    "quelle": "Politico Europe",
+    "titel": "António Costa",
+    "url": "https://www.politico.eu/list/politico-28-class-of-2027/antonio-costa/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "vorschau": "Portgual"
+   },
+   {
+    "quelle": "Politico Europe",
+    "titel": "Arthur Mensch",
+    "url": "https://www.politico.eu/list/politico-28-class-of-2027/arthur-mensch/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "vorschau": "France"
+   },
+   {
+    "quelle": "Politico Europe",
+    "titel": "Patrick Collison",
+    "url": "https://www.politico.eu/list/politico-28-class-of-2027/patrick-collison/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "vorschau": "Ireland"
+   },
+   {
+    "quelle": "Politico Europe",
+    "titel": "Pope Leo",
+    "url": "https://www.politico.eu/list/politico-28-class-of-2027/pope-leo/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "vorschau": "United States"
+   },
+   {
+    "quelle": "Politico Europe",
+    "titel": "Marine Le Pen",
+    "url": "https://www.politico.eu/list/politico-28-class-of-2027/marine-le-pen/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "vorschau": "France"
+   },
+   {
+    "quelle": "Wirtschaftswoche",
+    "titel": "Auf dem Weg zur Normalität: Sparkassen beenden Stützungsmaßnahmen für NordLB",
+    "url": "https://www.wiwo.de/unternehmen/banken/auf-dem-weg-zur-normalitaet-sparkassen-beenden-stuetzungsmassnahmen-fuer-nordlb/100276505.html",
+    "vorschau": "Die Norddeutsche Landesbank musste 2019 gerettet werden. Nun rücken sogar die ersten Dividenden seit einem Jahrzehnt in den Bereich des Möglichen."
+   },
+   {
+    "quelle": "Wirtschaftswoche",
+    "titel": "Autoindustrie: EU-Verhandlungsrunde zu Verbrenner gescheitert",
+    "url": "https://www.wiwo.de/politik/europa/autoindustrie-eu-verhandlungsrunde-zu-verbrenner-gescheitert/100276140.html",
+    "vorschau": "Wie viele Autos mit Verbrennungsmotor dürfen künftig noch neu zugelassen werden? Über das Ende des „Verbrenner-Aus“ wird seit Monaten verhandelt. Noch ohne Ergebnis."
+   },
+   {
+    "quelle": "Wirtschaftswoche",
+    "titel": "Fresenius Medical Care: Leerverkäufer Viceroy nimmt Dialysekonzern FMC ins Visier",
+    "url": "https://www.wiwo.de/unternehmen/dienstleister/fresenius-medical-care-leerverkaeufer-viceroy-nimmt-dialysekonzern-fmc-ins-visier/100276382.html",
+    "vorschau": "Ein Investor wirft Fresenius Medical Care justiziable Praktiken vor. Dabei geht es mit den USA um den größten Markt des Dialyseanbieters."
+   },
+   {
+    "quelle": "Wirtschaftswoche",
+    "titel": "Neue Flugzeugmodelle: „Die haben die Macht, nicht Airbus“",
+    "url": "https://www.wiwo.de/unternehmen/industrie/airbus-vor-entscheidung-triebwerkswahl-fuer-zukunftsflieger-entscheidend/100275161.html",
+    "vorschau": "Die Zukunftsprojekte der Luftfahrt hängen an den Herstellern der Triebwerke. Doch die hielten ihre Zusagen zuletzt fast nie ein."
+   },
+   {
+    "quelle": "Wirtschaftswoche",
+    "titel": "Jobabbau und Sparprogramme: „Wir haben schon schlimmere Zeiten erlebt“",
+    "url": "https://www.wiwo.de/erfolg/beruf/stellenabbau-in-deutschland-wo-es-trotz-krise-noch-jobs-gibt/100276092.html",
+    "vorschau": "Die Jobchancen im Land sinken. Arbeitsmarktforscher Enzo Weber verrät, wo es neue Stellen gibt, ob Berufsanfänger besonders betroffen sind – und welche Reformen es braucht."
+   },
+   {
+    "quelle": "Euractiv",
+    "titel": "Greek elections move close to EU presidency",
+    "url": "https://www.rapporteur.com/news/greek-elections-move-close-to-eu-presidency/",
+    "vorschau": "Elections and potential instability in Greece are coming too close for comfort"
+   },
+   {
+    "quelle": "Euractiv",
+    "titel": "EXCLUSIVE: EPP opposition to EU preference delays sovereign cloud vote",
+    "url": "https://www.rapporteur.com/news/exclusive-epp-opposition-to-eu-preference-delays-sovereign-cloud-vote/",
+    "vorschau": "Other groups were not arrayed against the compromise deal"
+   },
+   {
+    "quelle": "Euractiv",
+    "titel": "France’s presidential race comes to Christmas dinner",
+    "url": "https://www.rapporteur.com/news/frances-presidential-race-comes-to-christmas-dinner/",
+    "vorschau": "’Tis the season to be political as the presidential election looms over French festivities"
+   },
+   {
+    "quelle": "NYT US",
+    "titel": "Arkansas Used Faulty Data to Flag Lawyers in Bar Exam Scandal, Group Says",
+    "url": "https://www.nytimes.com/2026/12/09/us/arkansas-bar-exam-lawyers.html",
+    "vorschau": "Dozens of people are poised to lose their law licenses after the state began investigating bar exam tampering. A group that helps oversee the test is disputing the findings."
+   },
+   {
+    "quelle": "NYT US",
+    "titel": "Waymos Clog a Miami Street, Blocking Driveways and Annoying Neighbors",
+    "url": "https://www.nytimes.com/2026/12/09/us/waymo-cars-miami-invasion.html",
+    "vorschau": "Residents awoke early Monday to find about two dozen driverless taxis lined up in front of their homes as confused riders milled about. The company apologized for the “late-night disruption.”"
+   },
+   {
+    "quelle": "NYT US",
+    "titel": "Alarming Liberal Groups, a Left-Leaning Nonprofit Slides Toward Collapse",
+    "url": "https://www.nytimes.com/2026/12/09/us/politics/beyond-impact-democratic-nonprofit-collapse.html",
+    "vorschau": "Beyond Impact, which houses dozens of liberal nonprofits, told the organizations that it planned to “wind down,” setting off a quiet frenzy in the Democratic philanthropic world."
+   },
+   {
+    "quelle": "Guardian World",
+    "titel": "Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia",
+    "url": "https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar",
+    "vorschau": "Carved-up remains found with tooth marks from wild carnivores, suggesting humans competed for the carcass A 10-tonne elephant that died 2.6m years ago was carved up by early humans, researchers have discovered, in what they believe to be the oldest known case of elephant butchery. The remains of the elephant, discovered at a site in Ethiopia , showed both cut marks from stone tools as well as tooth marks from animals, revealing early humans competed with wild carnivores for the carcass, experts "
+   },
+   {
+    "quelle": "Guardian World",
+    "titel": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
+    "url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
+    "vorschau": "Abdalla Hamdok, ousted in 2021 coup, highlights risk of a state collapse, warning ‘all the world has experienced from terrorists before would be a drop in the ocean’ The former prime minister of Sudan has called for international leaders to focus attention on ending the war in their own national interests, warning that the country faces becoming a global security risk as a “failed state”. Abdalla Hamdok, who was ousted from office in a 2021 coup d’état , attacked all sides in the country’s war a"
+   },
+   {
+    "quelle": "Guardian World",
+    "titel": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
+    "url": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour",
+    "vorschau": "Rights activists warn that civilians are caught in crossfire amid heavy shooting and drone attacks in Carrefour Hundreds of people are fleeing the community of Carrefour on the outskirts of Haiti’s capital as local and foreign forces step up their attack against gangs that have long controlled the area, with human rights activists warning that civilians are being caught in the crossfire. Haitians on the run told the Associated Press on Wednesday that they walked for several days to flee heavy sh"
+   },
+   {
+    "quelle": "Guardian World",
+    "titel": "Fiji and Papua New Guinea droughts caused by El Niño, say scientists",
+    "url": "https://www.theguardian.com/environment/2026/dec/10/fiji-papua-new-guinea-droughts-el-nino-climate-change",
+    "vorschau": "Rainfall has fallen by more than a quarter leaving about 2 million people in need of humanitarian assistance The devastating droughts afflicting Fiji and Papua New Guinea are caused by this year’s record-breaking El Niño, which has reduced rainfall by more than a quarter, a team of international scientists has found. About 2 million people are in need of humanitarian assistance in Melanesia, a subregion of Oceania in the south Pacific, due to plunging water levels, which have affected drinking s"
+   },
+   {
+    "quelle": "Guardian World",
+    "titel": "Midwives attending homebirths win fight over insurance after government backdown",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/10/midwives-attending-homebirths-win-fight-over-insurance-after-government-backdown",
+    "vorschau": "Mark Butler has scrapped insurance plans that would have meant only about 5% of registered midwives could attend homebirths Get our breaking news email , free app or daily news podcast All private midwives attending homebirths will be covered by government insurance after a backdown by the health minister. On Thursday, Mark Butler announced the federal government would extend professional indemnity insurance for midwives, scrapping controversial plans that would have from 2027 limited insurance "
+   },
+   {
+    "quelle": "Guardian World",
+    "titel": "Media mogul Antony Catalano admits to falsely imprisoning wife",
+    "url": "https://www.theguardian.com/media/2026/dec/10/media-mogul-antony-catalano-pleads-guilty-falsely-imprisoning-wife-ntwnfb",
+    "vorschau": "In deal with prosecutors, Catalano pleads guilty to single charge of false imprisonment with all other charges withdrawn Get our breaking news email , free app or daily news podcast Media mogul Antony Catalano has admitted to falsely imprisoning his wife but has had several serious assault charges dropped after striking a plea deal. The former chief executive of property portal Domain, 59, entered a guilty plea to the single charge in Melbourne magistrates court on Thursday. Continue reading..."
+   },
+   {
+    "quelle": "WSJ Markets",
+    "titel": "A JPMorgan Veteran Who Clashed With Dimon Is Leaving With a $115 Million Bonus",
+    "url": "https://www.wsj.com/finance/banking/a-jpmorgan-veteran-who-clashed-with-dimon-is-leaving-with-a-115-million-bonus-e535137a?mod=rss_markets_main",
+    "vorschau": "Daniel Pinto stepped out of the C-suite nearly two years ago after disagreements with Jamie Dimon, but he’s leaving on good terms."
+   },
+   {
+    "quelle": "WSJ Markets",
+    "titel": "The WSJ Dollar Index Falls 0.10% to 99.33",
+    "url": "https://www.wsj.com/finance/currencies/dollar-gains-appear-limited-ahead-of-fed-21c2e5c4?mod=rss_markets_main",
+    "vorschau": "The WSJ Dollar Index declined, and was down two of the past three trading days."
+   },
+   {
+    "quelle": "WSJ Markets",
+    "titel": "Fed’s Hawkish Message Sends Stocks on Roller-Coaster Ride",
+    "url": "https://www.wsj.com/finance/stocks/feds-hawkish-message-sends-stocks-on-roller-coaster-ride-e19e5f9b?mod=rss_markets_main",
+    "vorschau": "Major indexes claw back initial declines after Fed signals more rate hikes."
+   },
+   {
+    "quelle": "WSJ Markets",
+    "titel": "Apollo Elevates John Zito in CEO Succession Plan",
+    "url": "https://www.wsj.com/finance/apollo-elevates-john-zito-in-ceo-succession-plan-31d955bc?mod=rss_markets_main",
+    "vorschau": "The private-capital giant shuffled its leadership ranks and unveiled new stock awards for top executives."
+   },
+   {
+    "quelle": "WSJ Markets",
+    "titel": "This Successful Index Is Due for Another Run",
+    "url": "https://www.wsj.com/finance/stocks/this-successful-index-is-due-for-another-run-1bdecd87?mod=rss_markets_main",
+    "vorschau": "Plus, get set for a halfhearted Fed hike"
+   },
+   {
+    "quelle": "WSJ Markets",
+    "titel": "Energy & Utilities Roundup: Market Talk",
+    "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-c640c8db?mod=rss_markets_main",
+    "vorschau": "Find insight on National Grid, Drax, Santos and more in the latest Market Talks covering Energy and Utilities."
+   },
+   {
+    "quelle": "WSJ Markets",
+    "titel": "Basic Materials Roundup: Market Talk",
+    "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-8c4e4899?mod=rss_markets_main",
+    "vorschau": "Find insight on Rio Tinto, Bathurst Resources and more in the latest Market Talks covering Basic Materials."
+   },
+   {
+    "quelle": "WSJ Markets",
+    "titel": "Nomura Sees Kospi at 7500-8000 by 1H 2027, Views 10000 as Bull Case",
+    "url": "https://www.wsj.com/finance/stocks/nikkei-rises-1-4-led-by-chip-stocks-d0c448b8?mod=rss_markets_main",
+    "vorschau": "Nomura now expects South Korea’s stock benchmark Kospi to reach 7500-8000 by 1H 2027 while viewing 10000 as a bull-case scenario."
+   },
+   {
+    "quelle": "NYT Politics",
+    "titel": "What Happens to Migrants After They’re Sent to ‘Third Countries’?",
+    "url": "https://www.nytimes.com/2026/12/09/us/politics/what-happens-to-deported-immigrants.html",
+    "vorschau": "The deals under which more than 30 nations have agreed to accept U.S. deportees have been shrouded in secrecy, as have the logistics and scale of the effort."
+   },
+   {
+    "quelle": "NYT Politics",
+    "titel": "The justices have already weighed in on third-country deportations in temporary rulings.",
+    "url": "https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country/the-justices-have-already-weighed-in-on-third-country-deportations-in-temporary-rulings",
+    "vorschau": ""
+   },
+   {
+    "quelle": "NYT Politics",
+    "titel": "Who is arguing the third-country deportations case?",
+    "url": "https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country/who-is-arguing-the-third-country-deportations-case",
+    "vorschau": "The justices will hear from two lawyers during the argument over the rights of people deported to countries other than their own."
+   },
+   {
+    "quelle": "NYT Politics",
+    "titel": "As Democrats Look to 2028, the Center Left Seems to Dominate Their Field",
+    "url": "https://www.nytimes.com/2026/12/09/us/politics/democrats-moderates-2028-presidential-race.html",
+    "vorschau": "Representative Alexandria Ocasio-Cortez’s decision not to run for president means that the party’s most prominent likely candidates all practice a more moderate brand of politics."
+   },
+   {
+    "quelle": "NYT Politics",
+    "titel": "Deportees claim they face abuse in South Sudan and elsewhere.",
+    "url": "https://www.nytimes.com/live/2026/12/09/us/supreme-court-deportation-3rd-country/deportees-claim-they-face-abuse-in-south-sudan-and-elsewhere",
+    "vorschau": ""
+   },
+   {
+    "quelle": "NYT Politics",
+    "titel": "Ocasio-Cortez Won’t Run for President in 2028. Which Women Will?",
+    "url": "https://www.nytimes.com/2026/12/09/us/politics/alexandria-ocasio-cortez-women-2028-president.html",
+    "vorschau": "Some of the Democratic Party’s most prominent female leaders have voiced skepticism about women’s electability."
+   }
+  ]
+ }
+}
