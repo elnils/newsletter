@@ -1,0 +1,2219 @@
+{
+ "datum": "2026-12-15",
+ "zeit": "morgen",
+ "erstellt": "15.12.2026 05:34",
+ "intro": "Der Bundeskanzlerkandidat Merz attackiert den russischen Außenminister Lawrow beim G20‑Gipfel in Florida ‹‹SRC|Tagesschau|https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html››. Der DAX stabilisiert sich am Nachmittag und erreicht die Gewinnzone ‹‹SRC|Google Finanzen DE|https://news.google.com/rss/articles/CBMiswFBVV95cUxNQlN6Sk9za0NyLThFOTdnY2ozSWZSSXlIV1ZHUzYxZUlwemN1ZEJGa3NndGVSanZqckppTXYxTzYteFd6WFQ2VVhYSnRKdlVianhWVWx6dEtqQ0JlYlRlOHdfMVJfblJPamtGWDBkdlJseGNQa2Z6cUxsYkRnSUpqVF9VNjRZLUVqYmtqVjJoSHZhcXJhZ01Wd0EtZkJyUnJKOGV5S0ZFZDRVcGxuNW8wN0pPcw?oc=5››.",
+ "wikipedia": {
+  "text": "",
+  "url": ""
+ },
+ "destatis": {
+  "text": "Tracking data on cyberattacks and security vulnerabilities",
+  "url": "https://ourworldindata.org/cyberattacks",
+  "quelle": "Our World in Data"
+ },
+ "wm": {},
+ "kategorien": [
+  {
+   "name": "🏛️ Innenpolitik",
+   "punkte": [
+    "• Die Koalition beschließt neue Regelungen für Kurzzeitmietverträge, darunter Möbelzuschlag, Indexmiete und strengere Kündigungsbedingungen, um Vermieter und Mieter stärker zu schützen ‹‹SRC|Wirtschaftswoche|https://www.wiwo.de/politik/deutschland/kurzzeitmietvertraege-koalition-vereinbart-neue-regeln-zu-kurzzeitmietvertraegen/100277713.html››.",
+    "• Der Landtag in Magdeburg bestätigt Siegmund als AfD‑Ministerpräsidenten, wobei der erste Schwerpunkt auf Haushalt und Medienstaatsverträgen liegt ‹‹SRC|FAZ|https://www.faz.net/aktuell/politik/inland/sachsen-anhalt-siegmund-muss-einen-ersten-rueckschlag-einstecken-accg-201773475.html››."
+   ],
+   "links": [
+    {
+     "quelle": "Wirtschaftswoche",
+     "titel": "Kurzzeitmietverträge: Koalition vereinbart neue Regeln zu Kurzzeitmietverträgen",
+     "url": "https://www.wiwo.de/politik/deutschland/kurzzeitmietvertraege-koalition-vereinbart-neue-regeln-zu-kurzzeitmietvertraegen/100277713.html",
+     "vorschau": "Möbelzuschlag, Indexmiete, Kündigung: Die Koalition will an mehreren Stellschrauben des Mietrechts drehen. Was Mieter künftig zahlen müssen – und wann ihnen der Rauswurf droht."
+    },
+    {
+     "quelle": "FAZ",
+     "titel": "AfD-Regierung: Siegmund muss einen ersten Rückschlag einstecken",
+     "url": "https://www.faz.net/aktuell/politik/inland/sachsen-anhalt-siegmund-muss-einen-ersten-rueckschlag-einstecken-accg-201773475.html",
+     "vorschau": "In Magdeburg nimmt der Landtag nach der Wahl Siegmunds zum AfD-Ministerpräsidenten seine Arbeit auf. Auf dem Programm stehen Haushalt und Medienstaatsverträge."
+    },
+    {
+     "quelle": "FAZ",
+     "titel": "Union und SPD: Merz, Schwesig und Söder im Bermudadreieck der Macht",
+     "url": "https://www.faz.net/aktuell/politik/inland/merz-schwesig-und-soeder-im-bermudadreieck-der-macht-201773564.html",
+     "vorschau": "Nun muss die Union also mit Manuela Schwesig zurechtkommen. CSU-Chef Markus Söder tut sich mit den SPD-Oberen bisweilen leichter als der CDU-Vorsitzende Friedrich Merz."
+    },
+    {
+     "quelle": "Deutsche Welle",
+     "titel": "Manuela Schwesig: Can she rebuild Germany's battered SPD?",
+     "url": "https://www.dw.com/en/manuela-schwesig-can-she-rebuild-germany-s-battered-spd/a-80222005?maca=en-rss-en-all-1573-rdf",
+     "vorschau": "Manuela Schwesig is expected to take over as leader of the center-left Social Democratic Party (SPD) in January. She could give the party new momentum and make life difficult for German Chancellor Friedrich Merz."
+    },
+    {
+     "quelle": "Zeit Online",
+     "titel": "G20-Gipfel: Die 8000 Kilometer Abstand zu Berlin scheinen dem Kanzler gut zu tun",
+     "url": "https://www.zeit.de/politik/ausland/2026-12/friedrich-merz-g20-gipfel-miami-donald-trump",
+     "vorschau": "Beim G20-Gipfel in Miami versucht Kanzler Friedrich Merz, seine Gesprächspartner zu mehr Druck auf Putin zu bewegen. Zugleich wächst zu Hause der Druck auf ihn selbst."
+    }
+   ],
+   "weitere": [
+    {
+     "quelle": "FAZ",
+     "titel": "USA unter Trump: Merz wendet sich an Lawrow: „Wir sind keine Nazis“",
+     "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trump-nennt-ukrainekrieg-laecherlich-faz-19444916.html",
+     "vorschau": "Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ"
+    },
+    {
+     "quelle": "FAZ",
+     "titel": "Kündigung der Verträge: So sieht der AfD-Plan zum ÖRR aus, die Wähler werden staunen",
+     "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/so-sieht-der-afd-plan-zu-oerr-aus-waehler-werden-sich-wundern-201771618.html",
+     "vorschau": "Mit der Kündigung aller Rundfunkstaatsverträge will die AfD die Länder zu Verhandlungen über einen drastischen Abbau des ÖRR zwingen. Sie lässt sich aber Zeit und – täuscht ihre Wähler. Das BSW macht mit. So sieht der Plan aus."
+    },
+    {
+     "quelle": "FAZ",
+     "titel": "SPD-Vorsitz: Warum muss es unbedingt eine Doppelspitze sein?",
+     "url": "https://www.faz.net/aktuell/politik/inland/spd-warum-muss-es-unbedingt-eine-doppelspitze-sein-201774627.html",
+     "vorschau": "Realpolitisch wird Manuela Schwesig sowieso die stärkste Figur in der SPD sein. Warum stellt sie sich dann nicht allein an die Spitze der Partei?"
+    }
+   ]
+  },
+  {
+   "name": "🌍 Außenpolitik",
+   "punkte": [
+    "• Kanzler Merz kritisierte den russischen Außenminister Lawrow scharf beim G20‑Gipfel in Florida, wo Präsident Putin per Video teilnahm ‹‹SRC|Tagesschau|https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html››; die USA luden die Ukraine nicht ein ‹‹SRC|NYT Politics|https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.html››.",
+    "• Die EU verhängte Sanktionen, die russischen Mannschaften das Tragen von Flagge und Nationalhymne bei Sportveranstaltungen verbieten ‹‹SRC|Deutsche Welle|https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-rdf››; zugleich sanktionierte die EU iranische Einheit und drei Personen wegen Cyberangriffen auf französische Supermärkte ‹‹SRC|Deutsche Welle|https://www.dw.com/en/eu-targets-iranian-unit-over-french-supermarket-hacks/a-80220810?maca=en-rss-en-all-1573-rdf››."
+   ],
+   "links": [
+    {
+     "quelle": "Tagesschau",
+     "titel": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
+     "url": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
+     "vorschau": "Eigentlich wollte US-Präsident Trump gar nicht so viel über den Krieg in der Ukraine sprechen. Doch beim G20-Gipfel zeigte sich deutlich, wie isoliert Moskau ist. Kanzler Merz griff den russischen Außenminister Lawrow scharf an."
+    },
+    {
+     "quelle": "NYT Politics",
+     "titel": "Trump Administration Didn’t Invite Zelensky, Ukraine’s President, to G20 Summit",
+     "url": "https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.html",
+     "vorschau": "President Vladimir V. Putin of Russia is expected to take part in this year’s summit by video link, but the United States, as the host, did not include Ukraine."
+    },
+    {
+     "quelle": "Deutsche Welle",
+     "titel": "EU sanctions bar Russia's flag and anthem at sports events",
+     "url": "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-rdf",
+     "vorschau": "​​​​​​New EU sanctions don't rule out Russia's participation in the Men’s Ice Hockey Championship in Germany. But a Russian team couldn't compete under its flag or other national symbols."
+    },
+    {
+     "quelle": "Deutsche Welle",
+     "titel": "EU targets Iranian unit over French supermarket hacks",
+     "url": "https://www.dw.com/en/eu-targets-iranian-unit-over-french-supermarket-hacks/a-80220810?maca=en-rss-en-all-1573-rdf",
+     "vorschau": "French supermarkets had to throw away perishable food after cyberattacks sent fridge and freezer temperatures rising. The EU says an Iranian unit was behind the attacks and has imposed sanctions on it and three officials"
+    },
+    {
+     "quelle": "Guardian World",
+     "titel": "UK has new plans to defend itself and Nato from Russian attack, defence chief says",
+     "url": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says",
+     "vorschau": "Sir Rich Knighton reveals ‘war-fighting readiness’ plans as it emerges Kremlin hackers had tried to attack British electricity network Britain’s military has developed fresh war plans to defend the country and Nato from a Russian attack, the head of the armed forces has said, as it emerged Kremlin hackers had targeted the UK’s electricity network last summer. Sir Rich Knighton said the “price of peace is increasing” and argued that the UK could only deter a future conflict by showing leadership "
+    }
+   ],
+   "weitere": [
+    {
+     "quelle": "BBC News",
+     "titel": "Diplomacy and Trump branding collide at G20 summit",
+     "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+     "vorschau": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami."
+    },
+    {
+     "quelle": "Tagesschau",
+     "titel": "G20-Gipfel in Miami: Opulenter Auftakt, umstrittene Tagesordnung",
+     "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-miami-auftakt-100.html",
+     "vorschau": "Eine Gold-Statue und US-Kampfjets: US-Präsident Trump fährt beim G20-Treffen groß auf. Im Mittelpunkt steht vor allem China. Der Ukraine-Krieg ist nur am Rande Thema. Kanzler Merz findet dennoch deutliche Worte für Putin. Von S. Jackisch."
+    },
+    {
+     "quelle": "Deutschlandfunk",
+     "titel": "G20 Gipfel - Treffen unter Palmen",
+     "url": "https://www.deutschlandfunk.de/g20-gipfel-treffen-serbien-100.html",
+     "vorschau": "Donald Trump empfängt die G20 in seinem Golfresort. Doch wie viel Raum bleibt für internationale Zusammenarbeit, wenn Trump auf America First setzt und Europa um Einfluss ringt? Und: Wie Serbien mit den Folgen der verheerenden Explosion umgeht. Schmidt-Mattern, Barbara"
+    },
+    {
+     "quelle": "Zeit Online",
+     "titel": "Gipfel in Miami: Trumps Prunk-Dinner - und was am zweiten G20-Tag ansteht",
+     "url": "https://www.zeit.de/news/2026-12/15/trump-hat-oval-office-fuer-g20-gipfel-nachahmen-lassen",
+     "vorschau": ""
+    },
+    {
+     "quelle": "FAZ",
+     "titel": "G-20-Gipfel: Don Colossus oder: Wie Trump die Welt sieht",
+     "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/g-20-gipfel-in-miami-wie-trump-die-welt-sieht-accg-201776190.html",
+     "vorschau": "Der G-20-Gipfel in Miami wird, wie erwartet, zur Trump-Show. Nur in der Ukraine-Frage überlassen die Europäer dem Gastgeber nicht die Regie."
+    },
+    {
+     "quelle": "NYT US",
+     "titel": "As G20 Takes Place in Doral, Residents Fear Increased ICE Presence",
+     "url": "https://www.nytimes.com/2026/12/14/us/g20-ice-immigration-doral-miami.html",
+     "vorschau": "Residents of Doral, which has the nation’s largest Venezuelan population, have worried about the potential for ramped-up immigration enforcement during the summit."
+    },
+    {
+     "quelle": "FT Economics",
+     "titel": "In praise of pointless diplomacy",
+     "url": "https://www.ft.com/content/89664f1a-4c2b-4f86-afa9-efd787585ddb",
+     "vorschau": "‘Nothing burger’ summits can help to build trust — and four US-China leader-level meetings in a year is unprecedented"
+    },
+    {
+     "quelle": "Guardian World",
+     "titel": "Morocco appoints first ambassador to Israel to deepen ties",
+     "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+     "vorschau": "Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries just days after Israel swore in a new government. “This is an exciting ⁠event for all citizens of Israel, particularly for those with roots in Morocco,” said Israeli prime mi"
+    },
+    {
+     "quelle": "WSJ World",
+     "titel": "Five Takeaways From the First Day of the G-20 Summit",
+     "url": "https://www.wsj.com/politics/policy/five-takeaways-from-the-first-day-of-the-g-20-summit-f9bd59e0?mod=rss_worldnews",
+     "vorschau": "Hosting on home turf at one of his golf clubs in Florida, President Trump brought personal touches to the global forum."
+    },
+    {
+     "quelle": "Deutsche Welle",
+     "titel": "Nigeria records over 15,000 conflict deaths, only Ukraine more",
+     "url": "https://www.dw.com/en/nigeria-records-over-15-000-conflict-deaths-only-ukraine-more/a-80218668?maca=en-rss-en-all-1573-rdf",
+     "vorschau": "From Islamist insurgencies to mass kidnappings, Nigeria faces several security crises at once, and has seen over 15,000 deaths from conflict this last year."
+    },
+    {
+     "quelle": "FAZ",
+     "titel": "EU-Sanktionen: Ein Gebot der Selbstachtung",
+     "url": "https://www.faz.net/aktuell/politik/ukraine/kommentar-zu-eu-sanktionen-ein-gebot-der-selbstachtung-201774969.html",
+     "vorschau": "Die EU tut gut daran, russische Mannschaften von Sportwettbewerben in Europa auszuschließen. Auch Charakterlosigkeit à la Schröder schiebt Brüssel einen Riegel vor."
+    },
+    {
+     "quelle": "NYT Politics",
+     "titel": "What Is the G20?",
+     "url": "https://www.nytimes.com/2026/12/14/us/politics/what-is-g20-summit.html",
+     "vorschau": "Formed in 1999 after a series of debt crises, the Group of 20 aims to foster cooperation among the leaders of nations that represent about 85 percent of the world’s economic output."
+    },
+    {
+     "quelle": "WSJ World",
+     "titel": "Colombia Severs Diplomatic Ties with Cuba and Nicaragua",
+     "url": "https://www.wsj.com/world/americas/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua-caa1f09a?mod=rss_worldnews",
+     "vorschau": "President Abelardo de la Espriella said his country wouldn’t host authoritarian governments."
+    }
+   ]
+  },
+  {
+   "name": "🌐 Großmächte & Geopolitik",
+   "punkte": [
+    "• Putin kündigt über Weihnachten und den Jahreswechsel eine dreimalige Feuerpause im Ukraine‑Krieg an, gekoppelt an klare zeitliche Grenze ‹‹SRC|Wirtschaftswoche|https://www.wiwo.de/politik/ausland/die-lage-im-ueberblick-ukraine-krieg-feuerpausen-ueber-die-feiertage/100277237.html››.",
+    "• Der US‑Präsident sagt, Ankara wird nach Treffen mit Recep Tayyip Erdoğan S‑400‑Raketen abgeben, weil USA F‑35‑Jets an die Türkei verkaufen wollen ‹‹SRC|FT World|https://www.ft.com/content/83ff11d8-be45-4821-b7db-2ee32900dd04?syn-25a6b1a6=1››."
+   ],
+   "links": [
+    {
+     "quelle": "Wirtschaftswoche",
+     "titel": "Ukraine-Krieg: Putin kündigt Feuerpause über Weihnachten an",
+     "url": "https://www.wiwo.de/politik/ausland/die-lage-im-ueberblick-ukraine-krieg-feuerpausen-ueber-die-feiertage/100277237.html",
+     "vorschau": "Über Weihnachten und den Jahreswechsel sollen im Ukraine-Krieg dreimal kurz die Waffen schweigen. Moskau knüpft das an eine Bedingung – und zieht eine klare zeitliche Grenze."
+    },
+    {
+     "quelle": "FT World",
+     "titel": "US in talks to sell F-35 jets to Turkey after Russia missile pledge, Trump says",
+     "url": "https://www.ft.com/content/83ff11d8-be45-4821-b7db-2ee32900dd04?syn-25a6b1a6=1",
+     "vorschau": "US president says Ankara will give up S-400 missiles after meeting with Recep Tayyip Erdoğan at G20 summit"
+    },
+    {
+     "quelle": "NYT World",
+     "titel": "G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit",
+     "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
+     "vorschau": "President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam."
+    },
+    {
+     "quelle": "Deutsche Welle",
+     "titel": "G20 Summit: Germany's Merz calls out Russia over Ukraine war",
+     "url": "https://www.dw.com/en/g20-summit-germany-s-merz-calls-out-russia-over-ukraine-war/live-80214236?maca=en-rss-en-all-1573-rdf",
+     "vorschau": "European leaders, including Germany's Friedrich Merz, called out Russia's Vladimir Putin for his war on Ukraine. Russia's Vladimir Putin, appearing by video, denied invading Ukraine."
+    },
+    {
+     "quelle": "BBC News",
+     "titel": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+     "vorschau": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event."
+    }
+   ],
+   "weitere": [
+    {
+     "quelle": "FT World",
+     "titel": "Putin’s appearance at G20 overshadows Trump’s Miami summit",
+     "url": "https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c?syn-25a6b1a6=1",
+     "vorschau": "Russian president’s hardline comments condemned by European leaders"
+    },
+    {
+     "quelle": "NYT Politics",
+     "titel": "As G20 Opens, Rubio and Vance Offer a Preview of a Possible 2028 Rivalry",
+     "url": "https://www.nytimes.com/2026/12/14/us/politics/rubio-vance-trump-g20-summit.html",
+     "vorschau": "Vice President JD Vance warned executives about socialism, while Secretary of State Marco Rubio’s office posted a video that seemed to hint at his ambitions."
+    },
+    {
+     "quelle": "NYT US",
+     "titel": "UK Leader Burnham Says He Would Call Out Putin Over Ukraine at G20",
+     "url": "https://www.nytimes.com/2026/12/14/us/politics/burnham-putin-g20-uk-ukraine-russia.html",
+     "vorschau": "Prime Minister Andy Burnham vowed to speak out if President Vladimir V. Putin of Russia appeared virtually at the gathering of world leaders in Florida."
+    },
+    {
+     "quelle": "NYT Politics",
+     "titel": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+     "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
+     "vorschau": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s board, people with knowledge of the conversations said."
+    },
+    {
+     "quelle": "NYT Politics",
+     "titel": "Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.",
+     "url": "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html",
+     "vorschau": "Rarely have the divisions of the Western alliance been on display quite as vividly as they were at the Group of 20 summit, hosted by President Trump."
+    },
+    {
+     "quelle": "NYT Politics",
+     "titel": "Golden Trump Statue Greets G20 Dignitaries",
+     "url": "https://www.nytimes.com/2026/12/14/us/politics/trump-gold-statue-g20.html",
+     "vorschau": "The glittering likeness of President Trump was placed at the entrance to his Doral golf club earlier this year."
+    },
+    {
+     "quelle": "NYT Politics",
+     "titel": "A G20 Snub? Trump Leaves South Africa Off the Invite List",
+     "url": "https://www.nytimes.com/2026/12/14/us/politics/g20-trump-south-africa.html",
+     "vorschau": "President Trump excluded the only African country that is a member of the group of the world’s leading economic powers. He has feuded with South Africa’s leaders in his second term."
+    },
+    {
+     "quelle": "FT Economics",
+     "titel": "FirstFT: European leaders and Vladimir Putin trade barbs at G20",
+     "url": "https://www.ft.com/content/19ee0877-5519-4e18-8754-fd62da70e088?syn-25a6b1a6=1",
+     "vorschau": "Also in today’s newsletter: Japan’s Sanae Takaichi pushes through food tax cut and key Nvidia China partner cuts financing for chip purchases"
+    },
+    {
+     "quelle": "NYT Business",
+     "titel": "What to Expect From Trump and Xi’s Next Meeting",
+     "url": "https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html",
+     "vorschau": "President Trump and Xi Jinping are scheduled to meet at the Group of 20 gathering in Florida. But even the White House is dialing down expectations."
+    },
+    {
+     "quelle": "NYT Business",
+     "titel": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20",
+     "url": "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html",
+     "vorschau": "The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union."
+    },
+    {
+     "quelle": "FT World",
+     "titel": "The defence show open to the US, North Korea and Iran",
+     "url": "https://www.ft.com/content/f8742877-de1a-4b1b-a0e3-11a919e729c4?syn-25a6b1a6=1",
+     "vorschau": "Event in Vietnam highlights ruling Communist Party’s deft balancing act as global geopolitical rivalries intensify"
+    },
+    {
+     "quelle": "FT World",
+     "titel": "Trump hosts G20 leaders at Mar-a-Lago banquet",
+     "url": "https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1",
+     "vorschau": "UK PM warns world ‘possibly weeks away’ from dangerous AI incident"
+    },
+    {
+     "quelle": "Wirtschaftswoche",
+     "titel": "G20-Gipfel: „Er hört nicht zu, er redet“ – scharfe Kritik von Merz an Putin",
+     "url": "https://www.wiwo.de/politik/ausland/g20-gipfel-friedrich-merz-greift-putin-an-er-hoert-nicht-zu-er-redet/100277740.html",
+     "vorschau": "Den Auftritt per Videoschalte beim G20-Gipfel hat Russlands Präsident Putin für neue Angriffe gegen die Europäer genutzt. Kanzler Merz reagierte mit deutlichen Worten."
+    },
+    {
+     "quelle": "NYT Politics",
+     "titel": "Jensen Huang, Nvidia’s C.E.O., Won’t Be Among the Billionaires at the G20 Dinner Hosted by Trump",
+     "url": "https://www.nytimes.com/2026/12/14/us/politics/g20-summit-dinner-jensen-huang-trump.html",
+     "vorschau": "The chief executive Jensen Huang is not expected to join the festivities, which will have heads of state and other tech executives in attendance."
+    },
+    {
+     "quelle": "NYT Politics",
+     "titel": "On G20 Sidelines, Melania Trump Adopts New Cause: Nuclear Technology Education",
+     "url": "https://www.nytimes.com/2026/12/14/us/politics/melania-trump-g20-nuclear-technology.html",
+     "vorschau": "The first lady said she was joining forces with Rafael Grossi, director of the U.N.’s nuclear watchdog agency, at a time when both public figures are raising their international profiles."
+    },
+    {
+     "quelle": "Deutsche Welle",
+     "titel": "Russia confirms three Christmas and New Year ceasefires in Ukraine",
+     "url": "https://www.dw.com/en/russia-confirms-three-christmas-and-new-year-ceasefires-in-ukraine/a-80222328?maca=en-rss-en-all-1573-rdf",
+     "vorschau": "Russia's military has said it will pause its invasion of Ukraine during the Christmas and New Year holidays. Moscow's campaign is approaching its fifth year, with no end in sight as it flounders on the battlefield."
+    },
+    {
+     "quelle": "NYT World",
+     "titel": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
+     "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+     "vorschau": "Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office."
+    },
+    {
+     "quelle": "WSJ World",
+     "titel": "Israel’s New Government Moves Quickly to Break With Netanyahu",
+     "url": "https://www.wsj.com/world/middle-east/israels-new-government-moves-quickly-to-break-with-netanyahu-9b05576c?mod=rss_worldnews",
+     "vorschau": "Prime Minister Gadi Eisenkot is seeking to repair the country’s international standing and internal fissures inflamed by Benjamin Netanyahu’s far-right administration."
+    },
+    {
+     "quelle": "NYT US",
+     "titel": "Carney Won’t Get a Trade Deal at the G20, but He Will Want to Get Close",
+     "url": "https://www.nytimes.com/2026/12/14/us/politics/carney-canada-trade-deal-trump.html",
+     "vorschau": "The Canadian prime minister is still hoping to put an end to the trade war President Trump started nearly two years ago."
+    },
+    {
+     "quelle": "NYT US",
+     "titel": "What to Know About the G20 Meeting of World Leaders",
+     "url": "https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html",
+     "vorschau": "The world’s major leaders will arrive on Monday for the annual Group of 20 meeting as President Trump enters his lame-duck era."
+    },
+    {
+     "quelle": "NYT Business",
+     "titel": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company",
+     "url": "https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html",
+     "vorschau": "President Trump’s company is merging with TAE Technologies at a time of financial strain for Trump Media, the parent of Truth Social."
+    },
+    {
+     "quelle": "NYT Business",
+     "titel": "Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing",
+     "url": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
+     "vorschau": "A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire over unproven accusations of mortgage fraud."
+    },
+    {
+     "quelle": "Guardian World",
+     "titel": "Did Russia really try to hack the UK’s energy network, and how do we know?",
+     "url": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
+     "vorschau": "Attributing a cyber-attack is highly complex, and one expert said deciding to do so was about ‘geopolitical posturing’ En route to the G20, Andy Burnham said it was almost certain that Russia’s FSB security agency had attempted a cyber-attack against UK energy infrastructure in the summer – the “first known offensive cyber-attack against Britain” by the Russian state. The revelation comes amid a growing drumbeat of cyber-attacks across Europe carried out by various actors, including Iran and Rus"
+    },
+    {
+     "quelle": "NYT US",
+     "titel": "Trump Uses Misleading Arguments to Push His D.C. Construction Projects",
+     "url": "https://www.nytimes.com/2026/12/14/us/trump-ballroom-arch-construction-fact-check.html",
+     "vorschau": "President Trump’s building spree across the capital has drawn increasing scrutiny, as lawsuits to halt construction accelerate and details emerge about the projects’ funding."
+    },
+    {
+     "quelle": "Tagesschau",
+     "titel": "Untersuchungskommission zu Hamas-Überfall: Eisenkot will \"aus Fehlern lernen\"",
+     "url": "https://www.tagesschau.de/ausland/asien/untersuchungskommission-israel-ueberfall-hamas-100.html",
+     "vorschau": "Israels neuer Premier Eisenkot setzt um, wogegen sich die Netanjahu-Regierung sträubte: eine Untersuchungskommission zu Hamas-Überfall und Gaza-Krieg. Ob die Spaltung im Land so überwunden wird, bleibt abzuwarten. Von Meret Reh."
+    },
+    {
+     "quelle": "NYT World",
+     "titel": "Xi Warns Europe Not to Try to Cut China Out",
+     "url": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
+     "vorschau": "China’s leader, Xi Jinping, played down Europe’s trade complaints as temporary difficulties, even as the region’s trade deficit tops $1 billion a day."
+    },
+    {
+     "quelle": "Zeit Online",
+     "titel": "Nahostkonflikt: Israel greift den Osten des Libanon an",
+     "url": "https://www.zeit.de/politik/ausland/2026-12/israel-libanon-angriffe-bekaa-ebene-hisbollah-gadi-eisenkot",
+     "vorschau": "Kurz nach dem Regierungswechsel hat Israel mehrere Orte im Libanon bombardiert. Das Militär gab an, dort befänden sich unterirdische Anlagen der Hisbollah-Miliz."
+    },
+    {
+     "quelle": "NYT Business",
+     "titel": "Will Congress Give Shelter Dogs and Cats a Treat for the Holidays?",
+     "url": "https://www.nytimes.com/2026/12/14/us/pet-food-donations-bark-act-congress.html",
+     "vorschau": "Big-box pet stores discard food rather than donating it because they fear being sued if an animal gets sick. A bill protecting them from liability is finally up for a vote."
+    },
+    {
+     "quelle": "Zeit Online",
+     "titel": "Atomwaffen: Nordkorea will Atomwaffenarsenal ausbauen",
+     "url": "https://www.zeit.de/politik/ausland/2026-12/atomwaffen-nordkorea-kim-jong-un-usa-suedkorea",
+     "vorschau": "Nordkoreas Führung will ihr Atomprogramm schneller vorantreiben. Ein Parteifunktionär begründet das mit einer angeblichen Bedrohung durch die USA, Südkorea und Japan."
+    },
+    {
+     "quelle": "Zeit Online",
+     "titel": "Trump Media & Technology: Aktionäre von Trump Media stimmen Zusammenschluss mit Energiefirma zu",
+     "url": "https://www.zeit.de/politik/ausland/2026-12/trump-media-technology-group-tae-technologies-fusion-fusionskraftwerk-donald-trump",
+     "vorschau": "Der Aktienkurs der Medienfirma, zu der Truth Social gehört, ist seit Trumps Amtsantritt um 90 Prozent eingebrochen. Nun setzt das Unternehmen auf Kernfusion."
+    },
+    {
+     "quelle": "NYT Politics",
+     "titel": "Amy Klobuchar, Minnesota’s Governor-Elect, on Leaving the Senate and 2028 Plans",
+     "url": "https://www.nytimes.com/2026/12/14/us/politics/amy-klobuchar-interview-minnesota-governor.html",
+     "vorschau": "She’s leaving the Senate just as Democrats claim a big majority."
+    },
+    {
+     "quelle": "NYT Politics",
+     "titel": "Congress Votes to Legalize Supersonic Flight Over U.S.",
+     "url": "https://www.nytimes.com/2026/12/14/us/politics/congress-domestic-supersonic-flight.html",
+     "vorschau": "The bill directs the F.A.A. to set new noise-based standards for civil cross-country flights that go faster than the speed of sound, but it could be years before passengers can enjoy them."
+    },
+    {
+     "quelle": "NYT Politics",
+     "titel": "Vietnam’s Leader Courts Trump to Try to Head Off Steep Tariffs",
+     "url": "https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html",
+     "vorschau": "Vietnamese officials have been trying to secure a trade deal that would preserve Vietnam’s edge over other manufacturing hubs in Southeast Asia."
+    },
+    {
+     "quelle": "NYT World",
+     "titel": "Japan’s Leader Seeks to Talk Defense With Trump",
+     "url": "https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html",
+     "vorschau": "Prime Minister Sanae Takaichi wants to highlight her plans to raise Japan’s military spending about 50 percent in the next five years."
+    },
+    {
+     "quelle": "NYT US",
+     "titel": "The Universities Coming Out Ahead Under Trump",
+     "url": "https://www.nytimes.com/2026/12/14/us/the-universities-coming-out-ahead-under-trump.html",
+     "vorschau": "The Trump administration has slashed research funding at a wide set of universities. But some others are raking in research dollars related to the president’s priorities."
+    },
+    {
+     "quelle": "NYT Business",
+     "titel": "China Wants to Encourage Spending, but Consumers Are Holding Back",
+     "url": "https://www.nytimes.com/2026/12/14/business/china-retail-sales-slump.html",
+     "vorschau": "The waning effects of government subsidies are exposing the depth of the country’s domestic economic troubles."
+    },
+    {
+     "quelle": "NYT Business",
+     "titel": "G.M. and Ford Race to Try to Catch Up to China on Batteries",
+     "url": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html",
+     "vorschau": "The automakers aim to survive a global shift to electric vehicles by making lower-cost batteries. But they still depend on Chinese suppliers."
+    },
+    {
+     "quelle": "Guardian World",
+     "titel": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+     "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+     "vorschau": "Dozens trapped under rubble after 5.4-magnitude quake in Gansu province A strong earthquake struck a rural area of north-west China early on Monday, toppling houses, killing at least 62 people and trapping dozens more under rubble in freezing temperatures. Footage from the state broadcaster CCTV showed rescue workers searching through collapsed buildings in snowy weather in mountainous rural areas of Gansu province. Continue reading..."
+    },
+    {
+     "quelle": "Deutsche Welle",
+     "titel": "Venezuela grants amnesty to more than 1,000 detainees",
+     "url": "https://www.dw.com/en/venezuela-grants-amnesty-to-more-than-1-000-detainees/a-80225744?maca=en-rss-en-all-1573-rdf",
+     "vorschau": "Venezuela's interim President Delcy Rodriguez pardoned more than 1,000 people prosecuted for or convicted of acts of political unrest."
+    },
+    {
+     "quelle": "CNBC Finance",
+     "titel": "China's economy shows continued weakness in November as key economic indicators disappoint",
+     "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+     "vorschau": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy."
+    },
+    {
+     "quelle": "FT World",
+     "titel": "China’s economic activity falters in November",
+     "url": "https://www.ft.com/content/a3722faf-93b0-4776-8f44-1104a675df3d?syn-25a6b1a6=1",
+     "vorschau": "Slowing industrial growth and worsening investment slump point to signs of strain in export-led model"
+    },
+    {
+     "quelle": "Tagesschau",
+     "titel": "Übergangspräsidentin begnadigt mehr als 1.000 Menschen in Venezuela",
+     "url": "https://www.tagesschau.de/ausland/amerika/venezuela-rodriguez-begnadigt-mehr-als-tausend-menschen-100.html",
+     "vorschau": "In Venezuela hat Übergangspräsidentin Rodríguez mehr als 1.000 Menschen begnadigt, darunter politische Gefangene. Es sei die \"größte Amnestie der Geschichte\". Sie führt das Land seit der umstrittenen Gefangennahme Maduros durch die USA."
+    },
+    {
+     "quelle": "NYT World",
+     "titel": "Earthquake in Northwest China Kills at Least 62",
+     "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
+     "vorschau": "Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, damaging thousands of homes."
+    },
+    {
+     "quelle": "NYT World",
+     "titel": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
+     "url": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
+     "vorschau": "As China bites into European industry, Brussels is racing to keep the continent in business."
+    },
+    {
+     "quelle": "WSJ World",
+     "titel": "China’s Economy Sputters Further, Leaving Exports as the Only Plus",
+     "url": "https://www.wsj.com/world/china/chinas-economy-sputters-further-leaving-exports-as-the-only-plus-eeb3710f?mod=rss_worldnews",
+     "vorschau": "An investment drought in property is worsening, while overseas demand is keeping factories healthy."
+    },
+    {
+     "quelle": "WSJ World",
+     "titel": "On the Edge of a Remote Desert, China Expands a Laboratory for Drone Warfare",
+     "url": "https://www.wsj.com/world/china/on-the-edge-of-a-remote-desert-china-expands-a-laboratory-for-drone-warfare-5c62871c?mod=rss_worldnews",
+     "vorschau": "Satellite images of an air base reveal an array of uncrewed flying machines, including one nicknamed the Monster of Malan."
+    },
+    {
+     "quelle": "WSJ World",
+     "titel": "The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran",
+     "url": "https://www.wsj.com/world/middle-east/the-12-hours-of-terror-aboard-a-tanker-attacked-twice-by-iran-ee44d9a3?mod=rss_worldnews",
+     "vorschau": "Missile strikes on the Tara Gas lay bare the human cost of keeping oil and gas flowing from Gulf waters."
+    },
+    {
+     "quelle": "WSJ World",
+     "titel": "China’s Weary Underclass Turns Economic Bitterness Into Poetry",
+     "url": "https://www.wsj.com/world/china/chinas-weary-underclass-turns-economic-bitterness-into-poetry-5c5045ef?mod=rss_worldnews",
+     "vorschau": "Young people like rapper Xia Jie came of age as the country’s boom slowed; “I’ve had my fill of hardship.”"
+    },
+    {
+     "quelle": "NYT US",
+     "titel": "Judge Deals Blow to Justice Dept. Effort to Indict James Comey Over Classified Leaks",
+     "url": "https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html",
+     "vorschau": "By throwing out an unorthodox charging document, the judge crippled the department’s effort to pursue James B. Comey, one of President Trump’s most reviled political opponents."
+    },
+    {
+     "quelle": "WSJ Markets",
+     "titel": "Why Vance’s Call to Hand More Stock to Workers Divides CEOs and Investors",
+     "url": "https://www.wsj.com/finance/investing/why-vances-call-to-hand-more-stock-to-workers-divides-ceos-and-investors-36eeafdc?mod=rss_markets_main",
+     "vorschau": "The vice president floats using stock as a way to share in the nation’s vast wealth creation; some companies back the idea but the giveaway could dilute investor shares."
+    },
+    {
+     "quelle": "Tagesschau",
+     "titel": "USA schließen milliardenschwere Handelsabkommen mit Indien und Vietnam",
+     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/handelsabkommen-usa-indien-vietnam-100.html",
+     "vorschau": "Am Wochenende verkündeten Kanada und Indien überraschend ein Freihandelsabkommen. Nun ziehen die USA nach. Am Rande des G20-Gipfels verkündete US-Präsident Trump neue Abkommen - und davon gleich mehrere."
+    },
+    {
+     "quelle": "WSJ World",
+     "titel": "Opinion | The Man Who Saved Canada",
+     "url": "https://www.wsj.com/opinion/paul-martin-jr-dies-age-88-canada-finance-minister-24d30ecf?mod=rss_worldnews",
+     "vorschau": "Paul Martin was a conservative Liberal who reformed the Ottawa fisc."
+    },
+    {
+     "quelle": "Deutsche Welle",
+     "titel": "US midterms in charts: Democrats win, Republicans take last two seats",
+     "url": "https://www.dw.com/en/us-midterms-in-charts-democrats-win-republicans-take-last-two-seats/a-79841886?maca=en-rss-en-all-1573-rdf",
+     "vorschau": "Republicans have won the last two midterm races in Louisiana, where votes were still being counted. But Democrats won clear majorities in both the House and Senate. Check out DW's data analysis of the election results."
+    },
+    {
+     "quelle": "WSJ Markets",
+     "titel": "Real-Estate Investors Have Found a Neat New Way to Offset Tax: Buy a Carwash",
+     "url": "https://www.wsj.com/finance/investing/real-estate-investors-have-found-a-neat-new-way-to-offset-tax-buy-a-carwash-299b4e3c?mod=rss_markets_main",
+     "vorschau": "Property owners are buying carwash businesses because their favorable tax treatment under Trump’s tax law helps offset capital gains."
+    },
+    {
+     "quelle": "FT World",
+     "titel": "Judge throws out second case against James Comey",
+     "url": "https://www.ft.com/content/5d04c8ae-5ebe-4433-8257-1c1e774503b2?syn-25a6b1a6=1",
+     "vorschau": "Former FBI director has been pursued by the Department of Justice after clashing with Trump"
+    }
+   ]
+  },
+  {
+   "name": "💰 Wirtschaft",
+   "punkte": [
+    "• Das Ifo‑Institut senkt die Konjunkturprognose für Deutschland auf 0,9 % Wachstum 2027 und warnt vor anhaltend hoher Inflation ‹‹SRC|Google Wirtschaft DE|https://news.google.com/rss/articles/CBMiugFBVV95cUxNNzlqMlNIRDhKNHJYV004Tl96alprVGoxY3hUZWxKM2pKN1R4MHFza2dCcTRnSHJCeDNOUDdKWnhOTkVsVGhnVXNzN0FSSGNOUEFtNGQtMFlfcC1nOWhVTFpYcU4yUENIQlJCaDFfQVhsb2lpdVBrVTZIYWhrbUhZY2R5SlFjSVZVVHJsd2p3MG4zUVFEcXZHcXF2aUdaWmZIVDdsbUpORjRTOEJNYlRuZGVCT2pybEZJaXc?oc=5››.",
+    "• Gleichzeitig betont das Ifo‑Institut, dass ein KI‑Boom das Wirtschaftswachstum stützt und die Erholung intakt bleibt ‹‹SRC|Google Wirtschaft DE|https://news.google.com/rss/articles/CBMinwFBVV95cUxOYWVhR3VSOUNWU3pvcFM3b3Q2ZWcwR2FWdHQzNno1WmZDTUpaZGVsZGoySjZMWnVReG1XNV95dUkxLUNYb05FcU9HSC1hbTFnWmhObmc2WU1teTJTdFNkVVRhVnlUU09XLUR5ZzRjNzNoVjZld3Q2Tzg5MzYxY19zaWpxclBKUHdqbUxmWWZ1aWx4SDBrbjRMa01Ndlp5djQ?oc=5››."
+   ],
+   "links": [
+    {
+     "quelle": "Google Wirtschaft DE",
+     "titel": "Ifo-Institut senkt Konjunkturprognose für Deutschland – \"Die Erholung ist intakt\" - Wirtschaft - SZ.de - SZ.de",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNzlqMlNIRDhKNHJYV004Tl96alprVGoxY3hUZWxKM2pKN1R4MHFza2dCcTRnSHJCeDNOUDdKWnhOTkVsVGhnVXNzN0FSSGNOUEFtNGQtMFlfcC1nOWhVTFpYcU4yUENIQlJCaDFfQVhsb2lpdVBrVTZIYWhrbUhZY2R5SlFjSVZVVHJsd2p3MG4zUVFEcXZHcXF2aUdaWmZIVDdsbUpORjRTOEJNYlRuZGVCT2pybEZJaXc?oc=5",
+     "vorschau": "Ifo-Institut senkt Konjunkturprognose für Deutschland – \"Die Erholung ist intakt\" - Wirtschaft - SZ.de SZ.de"
+    },
+    {
+     "quelle": "Google Wirtschaft DE",
+     "titel": "ifo senkt Konjunkturprognose: KI-Boom stützt deutsche Wirtschaft - Startbase",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYWVhR3VSOUNWU3pvcFM3b3Q2ZWcwR2FWdHQzNno1WmZDTUpaZGVsZGoySjZMWnVReG1XNV95dUkxLUNYb05FcU9HSC1hbTFnWmhObmc2WU1teTJTdFNkVVRhVnlUU09XLUR5ZzRjNzNoVjZld3Q2Tzg5MzYxY19zaWpxclBKUHdqbUxmWWZ1aWx4SDBrbjRMa01Ndlp5djQ?oc=5",
+     "vorschau": "ifo senkt Konjunkturprognose: KI-Boom stützt deutsche Wirtschaft Startbase"
+    },
+    {
+     "quelle": "CNBC Finance",
+     "titel": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+     "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+     "vorschau": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation."
+    },
+    {
+     "quelle": "FT Economics",
+     "titel": "The trade disasters of 2026 that just didn’t happen",
+     "url": "https://www.ft.com/content/b05eadc0-83ec-4924-8587-a9a260306a46?syn-25a6b1a6=1",
+     "vorschau": "The constitutional crises, global food calamities and US-Canada trade wars notable by their absence this year"
+    },
+    {
+     "quelle": "Wirtschaftswoche",
+     "titel": "Automanager auf Jobsuche: Der harte Realitätscheck beim Gehalt",
+     "url": "https://www.wiwo.de/erfolg/jobsuche/automanager-auf-jobsuche-der-harte-realitaetscheck-beim-gehalt/100276074.html",
+     "vorschau": "Die Autobranche streicht viele Stellen. Sehr gut bezahlte. Das stellt Personalberater und Unternehmen vor ein Problem: Bewerber mit überzogenen Gehaltsforderungen."
+    }
+   ],
+   "weitere": [
+    {
+     "quelle": "Google Wirtschaft DE",
+     "titel": "Ifo: Schlechtere Aussichten für Wirtschaft und Inflation - Allgemeine Zeitung",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQd2daN2JtbWpFdlo2Ty05emR4R1I0ZDlzRUxpNkRqdWNkRjM2cEY2OTdzeWZfY1I1X1h2MTd6S0VhZkljZFBXOXM0ckc1eTJtWUs1Y0dJMjN6aThCRXZjbkhkSldPcjE3TmgxelVEZnhvRkV5U3ZiV3BMbHlKQ25oOTZlMi1XV0o3YmgxMTBGY0JaUW04aFVDTm4xVUV1TzFIRG9CVE9OWU5KSmVTSk5nVm15cG5WRjg1amdpVTZCVk9QdlZoUm9aSElUU0k?oc=5",
+     "vorschau": "Ifo: Schlechtere Aussichten für Wirtschaft und Inflation Allgemeine Zeitung"
+    },
+    {
+     "quelle": "Google Wirtschaft DE",
+     "titel": "Konjunktur: Der teure Scheinaufschwung der deutschen Wirtschaft - WELT",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLU9JelV1cW9jMXMzX0JIU05oczF0TENSRXdyT002bjhPdC1EVVFtRjlkal81ZkFqUGt2LW53WDBxekVoa3pHZGkxU3hJTFNzMnFDZV9QdU9TREdzWHBTNXNBR1YxYzVvTW5CX2tYdmpZeGtRLW1meVprSFJCSWtDTmV1dFZwU2E5M0xKODA2U0J4c3RUajQ5NFZpNnlUckYzcXU1dURVWmxFd3FNQTIxOU1YVE1waWpjNFJsMXlEdHBLUjJYbGc?oc=5",
+     "vorschau": "Konjunktur: Der teure Scheinaufschwung der deutschen Wirtschaft WELT"
+    },
+    {
+     "quelle": "NYT Business",
+     "titel": "How a Tiny Chip Became America’s Biggest Weapon",
+     "url": "https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html",
+     "vorschau": "China’s struggle to produce advanced computer chips may stem from building everything at home, while U.S. chipmakers rely on a global supply chain."
+    },
+    {
+     "quelle": "NYT World",
+     "titel": "From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban",
+     "url": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
+     "vorschau": "Illegal drug makers, cut off from some of the ingredients needed to produce their deadly wares, have come up with a solution: manufacturing their own."
+    }
+   ]
+  },
+  {
+   "name": "📊 Finanzen & Märkte",
+   "punkte": [
+    "• Die US-Notenbank Federal Reserve lässt die Rendite von US-Staatsanleihen sinken, weil anhaltende Inflation Investoren Sorgen über das Wachstum wegen möglicher weiterer Zinsanhebungen macht ‹‹SRC|WSJ Markets|https://www.wsj.com/economy/u-s-two-to-10-year-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-3e4b113f?mod=rss_markets_main››.",
+    "• Der Neocloud-Anbieter CoreWeave wird aus dem Nasdaq‑100 entfernt, was laut Analyse auf drei strukturelle Probleme in der KI‑Branche hinweist ‹‹SRC|WiWo Finanzen|https://www.wiwo.de/finanzen/boerse/coreweave-warum-dieser-fall-ein-menetekel-fuer-die-ki-branche-ist/100277551.html››."
+   ],
+   "links": [
+    {
+     "quelle": "WiWo Finanzen",
+     "titel": "Neocloud-Anbieter: Warum der Fall von CoreWeave ein Menetekel für die KI-Branche ist",
+     "url": "https://www.wiwo.de/finanzen/boerse/coreweave-warum-dieser-fall-ein-menetekel-fuer-die-ki-branche-ist/100277551.html",
+     "vorschau": "Der Neocloud-Anbieter galt als Shootingstar, nun fliegt er aus dem Nasdaq 100. Dahinter stecken drei Probleme – die jetzt nicht nur CoreWeave hat."
+    },
+    {
+     "quelle": "WSJ Markets",
+     "titel": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
+     "url": "https://www.wsj.com/economy/u-s-two-to-10-year-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-3e4b113f?mod=rss_markets_main",
+     "vorschau": "Treasury yields edged down as persistent inflation raised concerns among investors about the growth impact of anticipated further Federal Reserve interest-rate hikes."
+    },
+    {
+     "quelle": "FT World",
+     "titel": "Has Japan missed a chance to create a chip industry champion?",
+     "url": "https://www.ft.com/content/35190016-1800-4f0b-b388-87bffb34d23a?syn-25a6b1a6=1",
+     "vorschau": "Critics say JSR’s $11bn acquisition by Mitsui Chemicals risks squandering the country’s lead in next-generation semiconductor technology"
+    },
+    {
+     "quelle": "Wirtschaftswoche",
+     "titel": "Euro-Banknoten: Vögel zieren künftig die neuen Euro-Geldscheine",
+     "url": "https://www.wiwo.de/politik/europa/gemeinschaftswaehrung-eisvogel-oder-maria-callas-ezb-zeigt-neue-euro-banknoten/100277438.html",
+     "vorschau": "Eisvogel, Mauerläufer oder Weißstorch – der EZB-Rat hat sich für neue Motive für die Euro-Banknoten entschieden. Bis die Menschen damit bezahlen können, wird es aber noch einige Jahre dauern."
+    },
+    {
+     "quelle": "Guardian World",
+     "titel": "Storks and kingfishers to feature on redesigned euro banknotes",
+     "url": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes",
+     "vorschau": "Wildlife-themed design wins European Central Bank contest, with new notes expected by 2031 White storks, kingfishers and northern gannets soaring over European waterways will grace new euro banknotes expected to enter into circulation by 2031, after a wildlife-themed design won a contest organised by the European Central Bank. The design – which features birds and rivers on one side of the notes and the buildings of the EU’s main political, legal and financial institutions on the other – was the"
+    }
+   ],
+   "weitere": [
+    {
+     "quelle": "Google Finanzen DE",
+     "titel": "Börse: Dax stabilisiert sich, Bayer mit Kurssprung, Puma-Aktie bricht ein - Manager Magazin",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSjdKdEtPVkJiY2FsaEJxNE1ELW9tWFZWT3FENWt0NkE0ZUZmV3BwVnY3Y24tRVhUUDliZ05ORTgtN3lqbXhxZ2doTFhqc0RzX21QSE93NTdnVGhvZUNKRTh4Sk50YnFGbGduU3NqQnVvS0h4aTNrOGRxd21hcGc4dnJvUmtfM0FnT180OGtRemJSZzdJREZtMkxxa190aG5WMHFfTFlFZnlsY1NXM2s4UlpDYlMyaUU4SmxSM0dEaklXbzBjOHpCNTdlQmxrRnRiMzRFenZqV01tbHFidkRSMA?oc=5",
+     "vorschau": "Börse: Dax stabilisiert sich, Bayer mit Kurssprung, Puma-Aktie bricht ein Manager Magazin"
+    },
+    {
+     "quelle": "Google Finanzen DE",
+     "titel": "Börse Frankfurt in Grün: DAX nachmittags in der Gewinnzone - Finanzen.ch",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQlN6Sk9za0NyLThFOTdnY2ozSWZSSXlIV1ZHUzYxZUlwemN1ZEJGa3NndGVSanZqckppTXYxTzYteFd6WFQ2VVhYSnRKdlVianhWVWx6dEtqQ0JlYlRlOHdfMVJfblJPamtGWDBkdlJseGNQa2Z6cUxsYkRnSUpqVF9VNjRZLUVqYmtqVjJoSHZhcXJhZ01Wd0EtZkJyUnJKOGV5S0ZFZDRVcGxuNW8wN0pPcw?oc=5",
+     "vorschau": "Börse Frankfurt in Grün: DAX nachmittags in der Gewinnzone Finanzen.ch"
+    },
+    {
+     "quelle": "Google Finanzen DE",
+     "titel": "DAX-Aktie zieht an und erreicht entscheidende Marke: Geht es jetzt erst richtig los? - Börse Online",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeF9QQlBGTHhKTXBRNXJFSGl0dWZIZkN1S19FNHFpYnQ1U3dHSl9HUWl4OWlnRVd4SzBjVFc2TURfNkZnOGlVbDZtWUNRdHRVSHpQcFMxQUVlbENNeXNCR044YXM0a2JVVUN3bkNWclFPdHMxSklqTTNkMkU4N1JVZVc5djYxWVJfOWVvZUhCODRmWkx6SGlIZXVKWHpQRkxabklLU29Jc0I2QUplZVdkV0dINWZqQld1Z0RUQmNWQXhWUDk4V1d2S0h6cXpiU3Q3Qk0zc0tBM0l4elZK?oc=5",
+     "vorschau": "DAX-Aktie zieht an und erreicht entscheidende Marke: Geht es jetzt erst richtig los? Börse Online"
+    },
+    {
+     "quelle": "Google Finanzen DE",
+     "titel": "Börse Frankfurt: LUS-DAX im Plus - Finanzen.ch",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOblVybVRaV2Z0dmZ6RXhrZkVGYTlPblhkNk1VMVlQWnpFQmV1TG9IZzdQRnJSbFc2UHFjOUs2V2FCRmdkVmlfb0pNb0wyMnJhWFZwdjhtWVAxSmo0ZlJYVW9Ub0ZRZGpqU2lYOERVUHZiWFI0ZlVvdkxQUk0tejlZNGMyTUN3TExROTNpNFZlQQ?oc=5",
+     "vorschau": "Börse Frankfurt: LUS-DAX im Plus Finanzen.ch"
+    },
+    {
+     "quelle": "Tagesschau",
+     "titel": "Marktbericht: DAX macht ein paar Punkte gut",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-ezb-102.html",
+     "vorschau": "Der DAX ist leicht erholt in die neue Woche gestartet. Eine Weichenstellung ist das aber noch nicht. Die Märkte bleiben vor allem im Hinblick auf den KI-Boom nervös."
+    },
+    {
+     "quelle": "Google Finanzen DE",
+     "titel": "Krisenfest-Rangliste im DAX: An den zehn schwärzesten Börsentagen 2026 verlor der Index zusammen 21 Prozent – die Fresenius Medical Care Aktie nur 2 Prozent, die SAP Aktie 31 Prozent. Wer hielt stand, wer fiel am tiefsten? - AktienCheck.de",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNzFoN2g3MkM5ZzVaNElGcXF2Y3VVR01HZmh4dEtjZ1Y4QjNyYlE2VWhYRW93RlZmSEVWQjJNeEhIVG8yQlhoWkhVb0NPOEZVNnE2UnpwalZacE16U3Zma3pyZnB6NG8tSFNHQnUzTVExbkxXNldvdGtlcTRIZm5OYzFfeDN2Q3BnUjNxcjBxM2lTbFJhUW4ydWFUWjlWTXpKR19Z?oc=5",
+     "vorschau": "Krisenfest-Rangliste im DAX: An den zehn schwärzesten Börsentagen 2026 verlor der Index zusammen 21 Prozent – die Fresenius Medical Care Aktie nur 2 Prozent, die SAP Aktie 31 Prozent. Wer hielt stand, wer fiel am tiefsten? AktienCheck.de"
+    },
+    {
+     "quelle": "Google Finanzen DE",
+     "titel": "Deutsche Börse Aktie fällt unter SMA50 – Aktien News - XTB.com",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUkpzQmRvcGx5NFF0Sk9yTHdZaGd3NFljNDYwNXhlZThucHRaMVJTdWN1OExkMEdaQjl2VTlXSFhoaTFKYzRIeUpPR1NLNVBoc2s4NG5LeGxHQ0tnRlkzX2ZFTVJ3elR0eXdna2VfV01fLUxpdWNQSzEzelBvS2sxaEFwYloyS25jMUFiUTdrd1NlWjFuSlB1d2FBdlFPekFSUWdYUUJubWw?oc=5",
+     "vorschau": "Deutsche Börse Aktie fällt unter SMA50 – Aktien News XTB.com"
+    },
+    {
+     "quelle": "Google Finanzen DE",
+     "titel": "Aktien Frankfurt Schluss: Dax nur wenig erholt vor Zinsentscheidungen - T-Online",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbDJFNHZ0cURGaWFaOEV4TWVCZHl5N2M4SW03WE9UeHFBanpqVC0yTFRTY2d2RzZheFdLQ0gyS2NSSl84S3F4ZnhnRG9BMFdkWVd5aU9ZU3Qtdkc5SzlLdXJTV1JSQVRKQXlrNHcyM3lUWGdXeG82UkEyR1N5UVlpa0c3SldNZFFHOWVVTmRsMjc5VkFEcXV5MVVKc1NjbDVUWVBXOFZINEt4bWhkZjBrNjE0NW9uSENERVc1b2Y1Q2RrcXVjeDlTS2ZHRklPZw?oc=5",
+     "vorschau": "Aktien Frankfurt Schluss: Dax nur wenig erholt vor Zinsentscheidungen T-Online"
+    },
+    {
+     "quelle": "Google Finanzen DE",
+     "titel": "Beste DAX-Aktien 2026: Bayer vorn mit plus 51 Prozent - AktienCheck.de",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPWk4xbERnMnNpdlIyc0ExVEVCV19tOGNSQk45a0czajdpMTlOUlFuaFJfVnoyUV9rcWhjTDctaDJ4WERQdlozVGp2ek9pOFlkcnZ2MTR1Y2hYZ2t2dXR1LW53?oc=5",
+     "vorschau": "Beste DAX-Aktien 2026: Bayer vorn mit plus 51 Prozent AktienCheck.de"
+    },
+    {
+     "quelle": "Google Finanzen DE",
+     "titel": "DAX-Zeitreise ins Jahr 2016: Vier Konzerne von damals sind rausgeflogen, 14 kamen neu – und zehn der verbliebenen Aktien kosten heute weniger als vor zehn Jahren. Die Bilanz der Mitglieder von damals - AktienCheck.de",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZDZDczAtZm55Uk9PRW5zVlBIZTdOY19ZQnAzZ0lqQjVOVzIxdmZmdlVYc1EzbVg1aWh3eXA1ZFBsVXJreUptcXlNYnVJUnE2TEVrVGhmdFI1OV83eVBjMno4a0owOVNQaERtNkh0a3BrdTUyVlVIaGFJenVPU1MxSUlkM2kyLVhIbm9oX0N4MTFVN01vdEtuelVaRTRuREh3?oc=5",
+     "vorschau": "DAX-Zeitreise ins Jahr 2016: Vier Konzerne von damals sind rausgeflogen, 14 kamen neu – und zehn der verbliebenen Aktien kosten heute weniger als vor zehn Jahren. Die Bilanz der Mitglieder von damals AktienCheck.de"
+    },
+    {
+     "quelle": "Google Finanzen DE",
+     "titel": "Börsennachrichten & Aktienanalysen - Börse Online",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUTBtclZsSWczTmtFS3dhWTJaMkRvNEI2SU9GdmRrTGVTb3RsbnFpOFR4QzdRV1VkZTl3amdvOE5VTDU2ZWV6bTdHV0xEYjBvS2gyTGs2V1RNYjU5eDFMenEzbEFvSDNiYU52RndobW1SM2gyc0MtMVRRcUp3TmI0dTNKU3kzVlFmYUFXb3dtVFVIMWdqVVVwdVFSWkw0ZnFXdzhySDdRRXRCalRSOVZpdnVrQ1pwOV9scms4VUttekVVQQ?oc=5",
+     "vorschau": "Börsennachrichten & Aktienanalysen Börse Online"
+    },
+    {
+     "quelle": "Deutsche Welle",
+     "titel": "ECB presents new euro banknotes",
+     "url": "https://www.dw.com/en/ecb-presents-new-euro-banknotes/a-80224077?maca=en-rss-en-all-1573-rdf",
+     "vorschau": "The European Central Bank has unveiled the winning design for its future banknotes. The ECB says the new notes will be harder to counterfeit, more environmentally friendly and easier for the seeing impaired to recognize."
+    }
+   ]
+  }
+ ],
+ "alle_artikel": {
+  "🏛️ Innenpolitik": [
+   {
+    "quelle": "FAZ",
+    "titel": "Union und SPD: Merz, Schwesig und Söder im Bermudadreieck der Macht",
+    "url": "https://www.faz.net/aktuell/politik/inland/merz-schwesig-und-soeder-im-bermudadreieck-der-macht-201773564.html",
+    "vorschau": "Nun muss die Union also mit Manuela Schwesig zurechtkommen. CSU-Chef Markus Söder tut sich mit den SPD-Oberen bisweilen leichter als der CDU-Vorsitzende Friedrich Merz."
+   },
+   {
+    "quelle": "Deutsche Welle",
+    "titel": "Manuela Schwesig: Can she rebuild Germany's battered SPD?",
+    "url": "https://www.dw.com/en/manuela-schwesig-can-she-rebuild-germany-s-battered-spd/a-80222005?maca=en-rss-en-all-1573-rdf",
+    "vorschau": "Manuela Schwesig is expected to take over as leader of the center-left Social Democratic Party (SPD) in January. She could give the party new momentum and make life difficult for German Chancellor Friedrich Merz."
+   },
+   {
+    "quelle": "Zeit Online",
+    "titel": "G20-Gipfel: Die 8000 Kilometer Abstand zu Berlin scheinen dem Kanzler gut zu tun",
+    "url": "https://www.zeit.de/politik/ausland/2026-12/friedrich-merz-g20-gipfel-miami-donald-trump",
+    "vorschau": "Beim G20-Gipfel in Miami versucht Kanzler Friedrich Merz, seine Gesprächspartner zu mehr Druck auf Putin zu bewegen. Zugleich wächst zu Hause der Druck auf ihn selbst."
+   },
+   {
+    "quelle": "FAZ",
+    "titel": "USA unter Trump: Merz wendet sich an Lawrow: „Wir sind keine Nazis“",
+    "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trump-nennt-ukrainekrieg-laecherlich-faz-19444916.html",
+    "vorschau": "Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ"
+   },
+   {
+    "quelle": "FAZ",
+    "titel": "Kündigung der Verträge: So sieht der AfD-Plan zum ÖRR aus, die Wähler werden staunen",
+    "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/so-sieht-der-afd-plan-zu-oerr-aus-waehler-werden-sich-wundern-201771618.html",
+    "vorschau": "Mit der Kündigung aller Rundfunkstaatsverträge will die AfD die Länder zu Verhandlungen über einen drastischen Abbau des ÖRR zwingen. Sie lässt sich aber Zeit und – täuscht ihre Wähler. Das BSW macht mit. So sieht der Plan aus."
+   },
+   {
+    "quelle": "Wirtschaftswoche",
+    "titel": "Kurzzeitmietverträge: Koalition vereinbart neue Regeln zu Kurzzeitmietverträgen",
+    "url": "https://www.wiwo.de/politik/deutschland/kurzzeitmietvertraege-koalition-vereinbart-neue-regeln-zu-kurzzeitmietvertraegen/100277713.html",
+    "vorschau": "Möbelzuschlag, Indexmiete, Kündigung: Die Koalition will an mehreren Stellschrauben des Mietrechts drehen. Was Mieter künftig zahlen müssen – und wann ihnen der Rauswurf droht."
+   },
+   {
+    "quelle": "FAZ",
+    "titel": "AfD-Regierung: Siegmund muss einen ersten Rückschlag einstecken",
+    "url": "https://www.faz.net/aktuell/politik/inland/sachsen-anhalt-siegmund-muss-einen-ersten-rueckschlag-einstecken-accg-201773475.html",
+    "vorschau": "In Magdeburg nimmt der Landtag nach der Wahl Siegmunds zum AfD-Ministerpräsidenten seine Arbeit auf. Auf dem Programm stehen Haushalt und Medienstaatsverträge."
+   },
+   {
+    "quelle": "FAZ",
+    "titel": "SPD-Vorsitz: Warum muss es unbedingt eine Doppelspitze sein?",
+    "url": "https://www.faz.net/aktuell/politik/inland/spd-warum-muss-es-unbedingt-eine-doppelspitze-sein-201774627.html",
+    "vorschau": "Realpolitisch wird Manuela Schwesig sowieso die stärkste Figur in der SPD sein. Warum stellt sie sich dann nicht allein an die Spitze der Partei?"
+   }
+  ],
+  "🌍 Außenpolitik": [
+   {
+    "quelle": "NYT Politics",
+    "titel": "Trump Administration Didn’t Invite Zelensky, Ukraine’s President, to G20 Summit",
+    "url": "https://www.nytimes.com/2026/12/14/us/politics/trump-zelensky-not-invited-g20.html",
+    "vorschau": "President Vladimir V. Putin of Russia is expected to take part in this year’s summit by video link, but the United States, as the host, did not include Ukraine."
+   },
+   {
+    "quelle": "Tagesschau",
+    "titel": "Merz attackiert russischen Außenminister Lawrow bei G20-Gipfel in Florida",
+    "url": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html",
+    "vorschau": "Eigentlich wollte US-Präsident Trump gar nicht so viel über den Krieg in der Ukraine sprechen. Doch beim G20-Gipfel zeigte sich deutlich, wie isoliert Moskau ist. Kanzler Merz griff den russischen Außenminister Lawrow scharf an."
+   },
+   {
+    "quelle": "BBC News",
+    "titel": "Diplomacy and Trump branding collide at G20 summit",
+    "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+    "vorschau": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami."
+   },
+   {
+    "quelle": "Tagesschau",
+    "titel": "G20-Gipfel in Miami: Opulenter Auftakt, umstrittene Tagesordnung",
+    "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-miami-auftakt-100.html",
+    "vorschau": "Eine Gold-Statue und US-Kampfjets: US-Präsident Trump fährt beim G20-Treffen groß auf. Im Mittelpunkt steht vor allem China. Der Ukraine-Krieg ist nur am Rande Thema. Kanzler Merz findet dennoch deutliche Worte für Putin. Von S. Jackisch."
+   },
+   {
+    "quelle": "Deutschlandfunk",
+    "titel": "G20 Gipfel - Treffen unter Palmen",
+    "url": "https://www.deutschlandfunk.de/g20-gipfel-treffen-serbien-100.html",
+    "vorschau": "Donald Trump empfängt die G20 in seinem Golfresort. Doch wie viel Raum bleibt für internationale Zusammenarbeit, wenn Trump auf America First setzt und Europa um Einfluss ringt? Und: Wie Serbien mit den Folgen der verheerenden Explosion umgeht. Schmidt-Mattern, Barbara"
+   },
+   {
+    "quelle": "Zeit Online",
+    "titel": "Gipfel in Miami: Trumps Prunk-Dinner - und was am zweiten G20-Tag ansteht",
+    "url": "https://www.zeit.de/news/2026-12/15/trump-hat-oval-office-fuer-g20-gipfel-nachahmen-lassen",
+    "vorschau": ""
+   },
+   {
+    "quelle": "FAZ",
+    "titel": "G-20-Gipfel: Don Colossus oder: Wie Trump die Welt sieht",
+    "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/g-20-gipfel-in-miami-wie-trump-die-welt-sieht-accg-201776190.html",
+    "vorschau": "Der G-20-Gipfel in Miami wird, wie erwartet, zur Trump-Show. Nur in der Ukraine-Frage überlassen die Europäer dem Gastgeber nicht die Regie."
+   },
+   {
+    "quelle": "Guardian World",
+    "titel": "UK has new plans to defend itself and Nato from Russian attack, defence chief says",
+    "url": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says",
+    "vorschau": "Sir Rich Knighton reveals ‘war-fighting readiness’ plans as it emerges Kremlin hackers had tried to attack British electricity network Britain’s military has developed fresh war plans to defend the country and Nato from a Russian attack, the head of the armed forces has said, as it emerged Kremlin hackers had targeted the UK’s electricity network last summer. Sir Rich Knighton said the “price of peace is increasing” and argued that the UK could only deter a future conflict by showing leadership "
+   },
+   {
+    "quelle": "NYT US",
+    "titel": "As G20 Takes Place in Doral, Residents Fear Increased ICE Presence",
+    "url": "https://www.nytimes.com/2026/12/14/us/g20-ice-immigration-doral-miami.html",
+    "vorschau": "Residents of Doral, which has the nation’s largest Venezuelan population, have worried about the potential for ramped-up immigration enforcement during the summit."
+   },
+   {
+    "quelle": "FT Economics",
+    "titel": "In praise of pointless diplomacy",
+    "url": "https://www.ft.com/content/89664f1a-4c2b-4f86-afa9-efd787585ddb",
+    "vorschau": "‘Nothing burger’ summits can help to build trust — and four US-China leader-level meetings in a year is unprecedented"
+   },
+   {
+    "quelle": "Guardian World",
+    "titel": "Morocco appoints first ambassador to Israel to deepen ties",
+    "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+    "vorschau": "Zineb Bentahila’s new role marks a step toward closer ties between the two countries days after Israel swore in a new government Morocco’s King Mohammed VI appointed Zineb Bentahila ⁠as the country’s first ambassador to Israel on Monday, the royal palace said, marking ⁠another step toward closer ⁠ties ​between the countries just days after Israel swore in a new government. “This is an exciting ⁠event for all citizens of Israel, particularly for those with roots in Morocco,” said Israeli prime mi"
+   },
+   {
+    "quelle": "WSJ World",
+    "titel": "Five Takeaways From the First Day of the G-20 Summit",
+    "url": "https://www.wsj.com/politics/policy/five-takeaways-from-the-first-day-of-the-g-20-summit-f9bd59e0?mod=rss_worldnews",
+    "vorschau": "Hosting on home turf at one of his golf clubs in Florida, President Trump brought personal touches to the global forum."
+   },
+   {
+    "quelle": "Deutsche Welle",
+    "titel": "EU sanctions bar Russia's flag and anthem at sports events",
+    "url": "https://www.dw.com/en/eu-sanctions-bar-russia-s-flag-and-anthem-at-sports-events/a-80220089?maca=en-rss-en-all-1573-rdf",
+    "vorschau": "​​​​​​New EU sanctions don't rule out Russia's participation in the Men’s Ice Hockey Championship in Germany. But a Russian team couldn't compete under its flag or other national symbols."
+   },
+   {
+    "quelle": "Deutsche Welle",
+    "titel": "Nigeria records over 15,000 conflict deaths, only Ukraine more",
+    "url": "https://www.dw.com/en/nigeria-records-over-15-000-conflict-deaths-only-ukraine-more/a-80218668?maca=en-rss-en-all-1573-rdf",
+    "vorschau": "From Islamist insurgencies to mass kidnappings, Nigeria faces several security crises at once, and has seen over 15,000 deaths from conflict this last year."
+   },
+   {
+    "quelle": "FAZ",
+    "titel": "EU-Sanktionen: Ein Gebot der Selbstachtung",
+    "url": "https://www.faz.net/aktuell/politik/ukraine/kommentar-zu-eu-sanktionen-ein-gebot-der-selbstachtung-201774969.html",
+    "vorschau": "Die EU tut gut daran, russische Mannschaften von Sportwettbewerben in Europa auszuschließen. Auch Charakterlosigkeit à la Schröder schiebt Brüssel einen Riegel vor."
+   },
+   {
+    "quelle": "NYT Politics",
+    "titel": "What Is the G20?",
+    "url": "https://www.nytimes.com/2026/12/14/us/politics/what-is-g20-summit.html",
+    "vorschau": "Formed in 1999 after a series of debt crises, the Group of 20 aims to foster cooperation among the leaders of nations that represent about 85 percent of the world’s economic output."
+   },
+   {
+    "quelle": "WSJ World",
+    "titel": "Colombia Severs Diplomatic Ties with Cuba and Nicaragua",
+    "url": "https://www.wsj.com/world/americas/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua-caa1f09a?mod=rss_worldnews",
+    "vorschau": "President Abelardo de la Espriella said his country wouldn’t host authoritarian governments."
+   },
+   {
+    "quelle": "Deutsche Welle",
+    "titel": "EU targets Iranian unit over French supermarket hacks",
+    "url": "https://www.dw.com/en/eu-targets-iranian-unit-over-french-supermarket-hacks/a-80220810?maca=en-rss-en-all-1573-rdf",
+    "vorschau": "French supermarkets had to throw away perishable food after cyberattacks sent fridge and freezer temperatures rising. The EU says an Iranian unit was behind the attacks and has imposed sanctions on it and three officials"
+   }
+  ],
+  "🌐 Großmächte & Geopolitik": [
+   {
+    "quelle": "NYT World",
+    "titel": "G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit",
+    "url": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit",
+    "vorschau": "President Trump is holding the two-day meeting at his golf resort outside Miami. He is set to meet with China’s leader, Xi Jinping, and sign a trade agreement with Vietnam."
+   },
+   {
+    "quelle": "Deutsche Welle",
+    "titel": "G20 Summit: Germany's Merz calls out Russia over Ukraine war",
+    "url": "https://www.dw.com/en/g20-summit-germany-s-merz-calls-out-russia-over-ukraine-war/live-80214236?maca=en-rss-en-all-1573-rdf",
+    "vorschau": "European leaders, including Germany's Friedrich Merz, called out Russia's Vladimir Putin for his war on Ukraine. Russia's Vladimir Putin, appearing by video, denied invading Ukraine."
+   },
+   {
+    "quelle": "BBC News",
+    "titel": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+    "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+    "vorschau": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event."
+   },
+   {
+    "quelle": "FT World",
+    "titel": "Putin’s appearance at G20 overshadows Trump’s Miami summit",
+    "url": "https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c?syn-25a6b1a6=1",
+    "vorschau": "Russian president’s hardline comments condemned by European leaders"
+   },
+   {
+    "quelle": "NYT Politics",
+    "titel": "As G20 Opens, Rubio and Vance Offer a Preview of a Possible 2028 Rivalry",
+    "url": "https://www.nytimes.com/2026/12/14/us/politics/rubio-vance-trump-g20-summit.html",
+    "vorschau": "Vice President JD Vance warned executives about socialism, while Secretary of State Marco Rubio’s office posted a video that seemed to hint at his ambitions."
+   },
+   {
+    "quelle": "NYT US",
+    "titel": "UK Leader Burnham Says He Would Call Out Putin Over Ukraine at G20",
+    "url": "https://www.nytimes.com/2026/12/14/us/politics/burnham-putin-g20-uk-ukraine-russia.html",
+    "vorschau": "Prime Minister Andy Burnham vowed to speak out if President Vladimir V. Putin of Russia appeared virtually at the gathering of world leaders in Florida."
+   },
+   {
+    "quelle": "NYT Politics",
+    "titel": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+    "url": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
+    "vorschau": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s board, people with knowledge of the conversations said."
+   },
+   {
+    "quelle": "NYT Politics",
+    "titel": "Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.",
+    "url": "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html",
+    "vorschau": "Rarely have the divisions of the Western alliance been on display quite as vividly as they were at the Group of 20 summit, hosted by President Trump."
+   },
+   {
+    "quelle": "FT World",
+    "titel": "US in talks to sell F-35 jets to Turkey after Russia missile pledge, Trump says",
+    "url": "https://www.ft.com/content/83ff11d8-be45-4821-b7db-2ee32900dd04?syn-25a6b1a6=1",
+    "vorschau": "US president says Ankara will give up S-400 missiles after meeting with Recep Tayyip Erdoğan at G20 summit"
+   },
+   {
+    "quelle": "NYT Politics",
+    "titel": "Golden Trump Statue Greets G20 Dignitaries",
+    "url": "https://www.nytimes.com/2026/12/14/us/politics/trump-gold-statue-g20.html",
+    "vorschau": "The glittering likeness of President Trump was placed at the entrance to his Doral golf club earlier this year."
+   },
+   {
+    "quelle": "NYT Politics",
+    "titel": "A G20 Snub? Trump Leaves South Africa Off the Invite List",
+    "url": "https://www.nytimes.com/2026/12/14/us/politics/g20-trump-south-africa.html",
+    "vorschau": "President Trump excluded the only African country that is a member of the group of the world’s leading economic powers. He has feuded with South Africa’s leaders in his second term."
+   },
+   {
+    "quelle": "FT Economics",
+    "titel": "FirstFT: European leaders and Vladimir Putin trade barbs at G20",
+    "url": "https://www.ft.com/content/19ee0877-5519-4e18-8754-fd62da70e088?syn-25a6b1a6=1",
+    "vorschau": "Also in today’s newsletter: Japan’s Sanae Takaichi pushes through food tax cut and key Nvidia China partner cuts financing for chip purchases"
+   },
+   {
+    "quelle": "NYT Business",
+    "titel": "What to Expect From Trump and Xi’s Next Meeting",
+    "url": "https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html",
+    "vorschau": "President Trump and Xi Jinping are scheduled to meet at the Group of 20 gathering in Florida. But even the White House is dialing down expectations."
+   },
+   {
+    "quelle": "Wirtschaftswoche",
+    "titel": "Ukraine-Krieg: Putin kündigt Feuerpause über Weihnachten an",
+    "url": "https://www.wiwo.de/politik/ausland/die-lage-im-ueberblick-ukraine-krieg-feuerpausen-ueber-die-feiertage/100277237.html",
+    "vorschau": "Über Weihnachten und den Jahreswechsel sollen im Ukraine-Krieg dreimal kurz die Waffen schweigen. Moskau knüpft das an eine Bedingung – und zieht eine klare zeitliche Grenze."
+   },
+   {
+    "quelle": "NYT Business",
+    "titel": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20",
+    "url": "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html",
+    "vorschau": "The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union."
+   },
+   {
+    "quelle": "FT World",
+    "titel": "The defence show open to the US, North Korea and Iran",
+    "url": "https://www.ft.com/content/f8742877-de1a-4b1b-a0e3-11a919e729c4?syn-25a6b1a6=1",
+    "vorschau": "Event in Vietnam highlights ruling Communist Party’s deft balancing act as global geopolitical rivalries intensify"
+   },
+   {
+    "quelle": "FT World",
+    "titel": "Trump hosts G20 leaders at Mar-a-Lago banquet",
+    "url": "https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1",
+    "vorschau": "UK PM warns world ‘possibly weeks away’ from dangerous AI incident"
+   },
+   {
+    "quelle": "Wirtschaftswoche",
+    "titel": "G20-Gipfel: „Er hört nicht zu, er redet“ – scharfe Kritik von Merz an Putin",
+    "url": "https://www.wiwo.de/politik/ausland/g20-gipfel-friedrich-merz-greift-putin-an-er-hoert-nicht-zu-er-redet/100277740.html",
+    "vorschau": "Den Auftritt per Videoschalte beim G20-Gipfel hat Russlands Präsident Putin für neue Angriffe gegen die Europäer genutzt. Kanzler Merz reagierte mit deutlichen Worten."
+   },
+   {
+    "quelle": "NYT Politics",
+    "titel": "Jensen Huang, Nvidia’s C.E.O., Won’t Be Among the Billionaires at the G20 Dinner Hosted by Trump",
+    "url": "https://www.nytimes.com/2026/12/14/us/politics/g20-summit-dinner-jensen-huang-trump.html",
+    "vorschau": "The chief executive Jensen Huang is not expected to join the festivities, which will have heads of state and other tech executives in attendance."
+   },
+   {
+    "quelle": "NYT Politics",
+    "titel": "On G20 Sidelines, Melania Trump Adopts New Cause: Nuclear Technology Education",
+    "url": "https://www.nytimes.com/2026/12/14/us/politics/melania-trump-g20-nuclear-technology.html",
+    "vorschau": "The first lady said she was joining forces with Rafael Grossi, director of the U.N.’s nuclear watchdog agency, at a time when both public figures are raising their international profiles."
+   },
+   {
+    "quelle": "Deutsche Welle",
+    "titel": "Russia confirms three Christmas and New Year ceasefires in Ukraine",
+    "url": "https://www.dw.com/en/russia-confirms-three-christmas-and-new-year-ceasefires-in-ukraine/a-80222328?maca=en-rss-en-all-1573-rdf",
+    "vorschau": "Russia's military has said it will pause its invasion of Ukraine during the Christmas and New Year holidays. Moscow's campaign is approaching its fifth year, with no end in sight as it flounders on the battlefield."
+   },
+   {
+    "quelle": "NYT World",
+    "titel": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
+    "url": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
+    "vorschau": "Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office."
+   },
+   {
+    "quelle": "WSJ World",
+    "titel": "Israel’s New Government Moves Quickly to Break With Netanyahu",
+    "url": "https://www.wsj.com/world/middle-east/israels-new-government-moves-quickly-to-break-with-netanyahu-9b05576c?mod=rss_worldnews",
+    "vorschau": "Prime Minister Gadi Eisenkot is seeking to repair the country’s international standing and internal fissures inflamed by Benjamin Netanyahu’s far-right administration."
+   },
+   {
+    "quelle": "NYT US",
+    "titel": "Carney Won’t Get a Trade Deal at the G20, but He Will Want to Get Close",
+    "url": "https://www.nytimes.com/2026/12/14/us/politics/carney-canada-trade-deal-trump.html",
+    "vorschau": "The Canadian prime minister is still hoping to put an end to the trade war President Trump started nearly two years ago."
+   },
+   {
+    "quelle": "NYT US",
+    "titel": "What to Know About the G20 Meeting of World Leaders",
+    "url": "https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html",
+    "vorschau": "The world’s major leaders will arrive on Monday for the annual Group of 20 meeting as President Trump enters his lame-duck era."
+   },
+   {
+    "quelle": "NYT Business",
+    "titel": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company",
+    "url": "https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html",
+    "vorschau": "President Trump’s company is merging with TAE Technologies at a time of financial strain for Trump Media, the parent of Truth Social."
+   },
+   {
+    "quelle": "NYT Business",
+    "titel": "Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing",
+    "url": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
+    "vorschau": "A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire over unproven accusations of mortgage fraud."
+   },
+   {
+    "quelle": "Guardian World",
+    "titel": "Did Russia really try to hack the UK’s energy network, and how do we know?",
+    "url": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
+    "vorschau": "Attributing a cyber-attack is highly complex, and one expert said deciding to do so was about ‘geopolitical posturing’ En route to the G20, Andy Burnham said it was almost certain that Russia’s FSB security agency had attempted a cyber-attack against UK energy infrastructure in the summer – the “first known offensive cyber-attack against Britain” by the Russian state. The revelation comes amid a growing drumbeat of cyber-attacks across Europe carried out by various actors, including Iran and Rus"
+   },
+   {
+    "quelle": "NYT US",
+    "titel": "Trump Uses Misleading Arguments to Push His D.C. Construction Projects",
+    "url": "https://www.nytimes.com/2026/12/14/us/trump-ballroom-arch-construction-fact-check.html",
+    "vorschau": "President Trump’s building spree across the capital has drawn increasing scrutiny, as lawsuits to halt construction accelerate and details emerge about the projects’ funding."
+   },
+   {
+    "quelle": "Tagesschau",
+    "titel": "Untersuchungskommission zu Hamas-Überfall: Eisenkot will \"aus Fehlern lernen\"",
+    "url": "https://www.tagesschau.de/ausland/asien/untersuchungskommission-israel-ueberfall-hamas-100.html",
+    "vorschau": "Israels neuer Premier Eisenkot setzt um, wogegen sich die Netanjahu-Regierung sträubte: eine Untersuchungskommission zu Hamas-Überfall und Gaza-Krieg. Ob die Spaltung im Land so überwunden wird, bleibt abzuwarten. Von Meret Reh."
+   },
+   {
+    "quelle": "NYT World",
+    "titel": "Xi Warns Europe Not to Try to Cut China Out",
+    "url": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
+    "vorschau": "China’s leader, Xi Jinping, played down Europe’s trade complaints as temporary difficulties, even as the region’s trade deficit tops $1 billion a day."
+   },
+   {
+    "quelle": "Zeit Online",
+    "titel": "Nahostkonflikt: Israel greift den Osten des Libanon an",
+    "url": "https://www.zeit.de/politik/ausland/2026-12/israel-libanon-angriffe-bekaa-ebene-hisbollah-gadi-eisenkot",
+    "vorschau": "Kurz nach dem Regierungswechsel hat Israel mehrere Orte im Libanon bombardiert. Das Militär gab an, dort befänden sich unterirdische Anlagen der Hisbollah-Miliz."
+   },
+   {
+    "quelle": "NYT Business",
+    "titel": "Will Congress Give Shelter Dogs and Cats a Treat for the Holidays?",
+    "url": "https://www.nytimes.com/2026/12/14/us/pet-food-donations-bark-act-congress.html",
+    "vorschau": "Big-box pet stores discard food rather than donating it because they fear being sued if an animal gets sick. A bill protecting them from liability is finally up for a vote."
+   },
+   {
+    "quelle": "Zeit Online",
+    "titel": "Atomwaffen: Nordkorea will Atomwaffenarsenal ausbauen",
+    "url": "https://www.zeit.de/politik/ausland/2026-12/atomwaffen-nordkorea-kim-jong-un-usa-suedkorea",
+    "vorschau": "Nordkoreas Führung will ihr Atomprogramm schneller vorantreiben. Ein Parteifunktionär begründet das mit einer angeblichen Bedrohung durch die USA, Südkorea und Japan."
+   },
+   {
+    "quelle": "Zeit Online",
+    "titel": "Trump Media & Technology: Aktionäre von Trump Media stimmen Zusammenschluss mit Energiefirma zu",
+    "url": "https://www.zeit.de/politik/ausland/2026-12/trump-media-technology-group-tae-technologies-fusion-fusionskraftwerk-donald-trump",
+    "vorschau": "Der Aktienkurs der Medienfirma, zu der Truth Social gehört, ist seit Trumps Amtsantritt um 90 Prozent eingebrochen. Nun setzt das Unternehmen auf Kernfusion."
+   },
+   {
+    "quelle": "NYT Politics",
+    "titel": "Amy Klobuchar, Minnesota’s Governor-Elect, on Leaving the Senate and 2028 Plans",
+    "url": "https://www.nytimes.com/2026/12/14/us/politics/amy-klobuchar-interview-minnesota-governor.html",
+    "vorschau": "She’s leaving the Senate just as Democrats claim a big majority."
+   },
+   {
+    "quelle": "NYT Politics",
+    "titel": "Congress Votes to Legalize Supersonic Flight Over U.S.",
+    "url": "https://www.nytimes.com/2026/12/14/us/politics/congress-domestic-supersonic-flight.html",
+    "vorschau": "The bill directs the F.A.A. to set new noise-based standards for civil cross-country flights that go faster than the speed of sound, but it could be years before passengers can enjoy them."
+   },
+   {
+    "quelle": "NYT Politics",
+    "titel": "Vietnam’s Leader Courts Trump to Try to Head Off Steep Tariffs",
+    "url": "https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html",
+    "vorschau": "Vietnamese officials have been trying to secure a trade deal that would preserve Vietnam’s edge over other manufacturing hubs in Southeast Asia."
+   },
+   {
+    "quelle": "NYT World",
+    "titel": "Japan’s Leader Seeks to Talk Defense With Trump",
+    "url": "https://www.nytimes.com/2026/12/14/world/asia/japans-leader-seeks-to-talk-defense-with-trump.html",
+    "vorschau": "Prime Minister Sanae Takaichi wants to highlight her plans to raise Japan’s military spending about 50 percent in the next five years."
+   },
+   {
+    "quelle": "NYT US",
+    "titel": "The Universities Coming Out Ahead Under Trump",
+    "url": "https://www.nytimes.com/2026/12/14/us/the-universities-coming-out-ahead-under-trump.html",
+    "vorschau": "The Trump administration has slashed research funding at a wide set of universities. But some others are raking in research dollars related to the president’s priorities."
+   },
+   {
+    "quelle": "NYT Business",
+    "titel": "China Wants to Encourage Spending, but Consumers Are Holding Back",
+    "url": "https://www.nytimes.com/2026/12/14/business/china-retail-sales-slump.html",
+    "vorschau": "The waning effects of government subsidies are exposing the depth of the country’s domestic economic troubles."
+   },
+   {
+    "quelle": "NYT Business",
+    "titel": "G.M. and Ford Race to Try to Catch Up to China on Batteries",
+    "url": "https://www.nytimes.com/2026/12/14/business/gm-ford-electric-vehicles-batteries.html",
+    "vorschau": "The automakers aim to survive a global shift to electric vehicles by making lower-cost batteries. But they still depend on Chinese suppliers."
+   },
+   {
+    "quelle": "Guardian World",
+    "titel": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+    "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+    "vorschau": "Dozens trapped under rubble after 5.4-magnitude quake in Gansu province A strong earthquake struck a rural area of north-west China early on Monday, toppling houses, killing at least 62 people and trapping dozens more under rubble in freezing temperatures. Footage from the state broadcaster CCTV showed rescue workers searching through collapsed buildings in snowy weather in mountainous rural areas of Gansu province. Continue reading..."
+   },
+   {
+    "quelle": "Deutsche Welle",
+    "titel": "Venezuela grants amnesty to more than 1,000 detainees",
+    "url": "https://www.dw.com/en/venezuela-grants-amnesty-to-more-than-1-000-detainees/a-80225744?maca=en-rss-en-all-1573-rdf",
+    "vorschau": "Venezuela's interim President Delcy Rodriguez pardoned more than 1,000 people prosecuted for or convicted of acts of political unrest."
+   },
+   {
+    "quelle": "CNBC Finance",
+    "titel": "China's economy shows continued weakness in November as key economic indicators disappoint",
+    "url": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+    "vorschau": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy."
+   },
+   {
+    "quelle": "FT World",
+    "titel": "China’s economic activity falters in November",
+    "url": "https://www.ft.com/content/a3722faf-93b0-4776-8f44-1104a675df3d?syn-25a6b1a6=1",
+    "vorschau": "Slowing industrial growth and worsening investment slump point to signs of strain in export-led model"
+   },
+   {
+    "quelle": "Tagesschau",
+    "titel": "Übergangspräsidentin begnadigt mehr als 1.000 Menschen in Venezuela",
+    "url": "https://www.tagesschau.de/ausland/amerika/venezuela-rodriguez-begnadigt-mehr-als-tausend-menschen-100.html",
+    "vorschau": "In Venezuela hat Übergangspräsidentin Rodríguez mehr als 1.000 Menschen begnadigt, darunter politische Gefangene. Es sei die \"größte Amnestie der Geschichte\". Sie führt das Land seit der umstrittenen Gefangennahme Maduros durch die USA."
+   },
+   {
+    "quelle": "NYT World",
+    "titel": "Earthquake in Northwest China Kills at Least 62",
+    "url": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
+    "vorschau": "Rescuers struggled in icy conditions after a 5.4-magnitude quake struck the remote Gansu Province, damaging thousands of homes."
+   },
+   {
+    "quelle": "NYT World",
+    "titel": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
+    "url": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
+    "vorschau": "As China bites into European industry, Brussels is racing to keep the continent in business."
+   },
+   {
+    "quelle": "WSJ World",
+    "titel": "China’s Economy Sputters Further, Leaving Exports as the Only Plus",
+    "url": "https://www.wsj.com/world/china/chinas-economy-sputters-further-leaving-exports-as-the-only-plus-eeb3710f?mod=rss_worldnews",
+    "vorschau": "An investment drought in property is worsening, while overseas demand is keeping factories healthy."
+   },
+   {
+    "quelle": "WSJ World",
+    "titel": "On the Edge of a Remote Desert, China Expands a Laboratory for Drone Warfare",
+    "url": "https://www.wsj.com/world/china/on-the-edge-of-a-remote-desert-china-expands-a-laboratory-for-drone-warfare-5c62871c?mod=rss_worldnews",
+    "vorschau": "Satellite images of an air base reveal an array of uncrewed flying machines, including one nicknamed the Monster of Malan."
+   },
+   {
+    "quelle": "WSJ World",
+    "titel": "The 12 Hours of Terror Aboard a Tanker Attacked Twice by Iran",
+    "url": "https://www.wsj.com/world/middle-east/the-12-hours-of-terror-aboard-a-tanker-attacked-twice-by-iran-ee44d9a3?mod=rss_worldnews",
+    "vorschau": "Missile strikes on the Tara Gas lay bare the human cost of keeping oil and gas flowing from Gulf waters."
+   },
+   {
+    "quelle": "WSJ World",
+    "titel": "China’s Weary Underclass Turns Economic Bitterness Into Poetry",
+    "url": "https://www.wsj.com/world/china/chinas-weary-underclass-turns-economic-bitterness-into-poetry-5c5045ef?mod=rss_worldnews",
+    "vorschau": "Young people like rapper Xia Jie came of age as the country’s boom slowed; “I’ve had my fill of hardship.”"
+   },
+   {
+    "quelle": "NYT US",
+    "titel": "Judge Deals Blow to Justice Dept. Effort to Indict James Comey Over Classified Leaks",
+    "url": "https://www.nytimes.com/2026/12/14/us/james-comey-leak-case-doj.html",
+    "vorschau": "By throwing out an unorthodox charging document, the judge crippled the department’s effort to pursue James B. Comey, one of President Trump’s most reviled political opponents."
+   },
+   {
+    "quelle": "WSJ Markets",
+    "titel": "Why Vance’s Call to Hand More Stock to Workers Divides CEOs and Investors",
+    "url": "https://www.wsj.com/finance/investing/why-vances-call-to-hand-more-stock-to-workers-divides-ceos-and-investors-36eeafdc?mod=rss_markets_main",
+    "vorschau": "The vice president floats using stock as a way to share in the nation’s vast wealth creation; some companies back the idea but the giveaway could dilute investor shares."
+   },
+   {
+    "quelle": "Tagesschau",
+    "titel": "USA schließen milliardenschwere Handelsabkommen mit Indien und Vietnam",
+    "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/handelsabkommen-usa-indien-vietnam-100.html",
+    "vorschau": "Am Wochenende verkündeten Kanada und Indien überraschend ein Freihandelsabkommen. Nun ziehen die USA nach. Am Rande des G20-Gipfels verkündete US-Präsident Trump neue Abkommen - und davon gleich mehrere."
+   },
+   {
+    "quelle": "WSJ World",
+    "titel": "Opinion | The Man Who Saved Canada",
+    "url": "https://www.wsj.com/opinion/paul-martin-jr-dies-age-88-canada-finance-minister-24d30ecf?mod=rss_worldnews",
+    "vorschau": "Paul Martin was a conservative Liberal who reformed the Ottawa fisc."
+   },
+   {
+    "quelle": "Deutsche Welle",
+    "titel": "US midterms in charts: Democrats win, Republicans take last two seats",
+    "url": "https://www.dw.com/en/us-midterms-in-charts-democrats-win-republicans-take-last-two-seats/a-79841886?maca=en-rss-en-all-1573-rdf",
+    "vorschau": "Republicans have won the last two midterm races in Louisiana, where votes were still being counted. But Democrats won clear majorities in both the House and Senate. Check out DW's data analysis of the election results."
+   },
+   {
+    "quelle": "WSJ Markets",
+    "titel": "Real-Estate Investors Have Found a Neat New Way to Offset Tax: Buy a Carwash",
+    "url": "https://www.wsj.com/finance/investing/real-estate-investors-have-found-a-neat-new-way-to-offset-tax-buy-a-carwash-299b4e3c?mod=rss_markets_main",
+    "vorschau": "Property owners are buying carwash businesses because their favorable tax treatment under Trump’s tax law helps offset capital gains."
+   },
+   {
+    "quelle": "FT World",
+    "titel": "Judge throws out second case against James Comey",
+    "url": "https://www.ft.com/content/5d04c8ae-5ebe-4433-8257-1c1e774503b2?syn-25a6b1a6=1",
+    "vorschau": "Former FBI director has been pursued by the Department of Justice after clashing with Trump"
+   }
+  ],
+  "💰 Wirtschaft": [
+   {
+    "quelle": "Google Wirtschaft DE",
+    "titel": "Ifo: Schlechtere Aussichten für Wirtschaft und Inflation - Allgemeine Zeitung",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQd2daN2JtbWpFdlo2Ty05emR4R1I0ZDlzRUxpNkRqdWNkRjM2cEY2OTdzeWZfY1I1X1h2MTd6S0VhZkljZFBXOXM0ckc1eTJtWUs1Y0dJMjN6aThCRXZjbkhkSldPcjE3TmgxelVEZnhvRkV5U3ZiV3BMbHlKQ25oOTZlMi1XV0o3YmgxMTBGY0JaUW04aFVDTm4xVUV1TzFIRG9CVE9OWU5KSmVTSk5nVm15cG5WRjg1amdpVTZCVk9QdlZoUm9aSElUU0k?oc=5",
+    "vorschau": "Ifo: Schlechtere Aussichten für Wirtschaft und Inflation Allgemeine Zeitung"
+   },
+   {
+    "quelle": "Google Wirtschaft DE",
+    "titel": "Konjunktur: Der teure Scheinaufschwung der deutschen Wirtschaft - WELT",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPLU9JelV1cW9jMXMzX0JIU05oczF0TENSRXdyT002bjhPdC1EVVFtRjlkal81ZkFqUGt2LW53WDBxekVoa3pHZGkxU3hJTFNzMnFDZV9QdU9TREdzWHBTNXNBR1YxYzVvTW5CX2tYdmpZeGtRLW1meVprSFJCSWtDTmV1dFZwU2E5M0xKODA2U0J4c3RUajQ5NFZpNnlUckYzcXU1dURVWmxFd3FNQTIxOU1YVE1waWpjNFJsMXlEdHBLUjJYbGc?oc=5",
+    "vorschau": "Konjunktur: Der teure Scheinaufschwung der deutschen Wirtschaft WELT"
+   },
+   {
+    "quelle": "Google Wirtschaft DE",
+    "titel": "Ifo-Institut senkt Konjunkturprognose für Deutschland – \"Die Erholung ist intakt\" - Wirtschaft - SZ.de - SZ.de",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNzlqMlNIRDhKNHJYV004Tl96alprVGoxY3hUZWxKM2pKN1R4MHFza2dCcTRnSHJCeDNOUDdKWnhOTkVsVGhnVXNzN0FSSGNOUEFtNGQtMFlfcC1nOWhVTFpYcU4yUENIQlJCaDFfQVhsb2lpdVBrVTZIYWhrbUhZY2R5SlFjSVZVVHJsd2p3MG4zUVFEcXZHcXF2aUdaWmZIVDdsbUpORjRTOEJNYlRuZGVCT2pybEZJaXc?oc=5",
+    "vorschau": "Ifo-Institut senkt Konjunkturprognose für Deutschland – \"Die Erholung ist intakt\" - Wirtschaft - SZ.de SZ.de"
+   },
+   {
+    "quelle": "Google Wirtschaft DE",
+    "titel": "ifo senkt Konjunkturprognose: KI-Boom stützt deutsche Wirtschaft - Startbase",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYWVhR3VSOUNWU3pvcFM3b3Q2ZWcwR2FWdHQzNno1WmZDTUpaZGVsZGoySjZMWnVReG1XNV95dUkxLUNYb05FcU9HSC1hbTFnWmhObmc2WU1teTJTdFNkVVRhVnlUU09XLUR5ZzRjNzNoVjZld3Q2Tzg5MzYxY19zaWpxclBKUHdqbUxmWWZ1aWx4SDBrbjRMa01Ndlp5djQ?oc=5",
+    "vorschau": "ifo senkt Konjunkturprognose: KI-Boom stützt deutsche Wirtschaft Startbase"
+   },
+   {
+    "quelle": "CNBC Finance",
+    "titel": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+    "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+    "vorschau": "Musalem spoke Monday to CNBC and voiced a hawkish tone on inflation."
+   },
+   {
+    "quelle": "FT Economics",
+    "titel": "The trade disasters of 2026 that just didn’t happen",
+    "url": "https://www.ft.com/content/b05eadc0-83ec-4924-8587-a9a260306a46?syn-25a6b1a6=1",
+    "vorschau": "The constitutional crises, global food calamities and US-Canada trade wars notable by their absence this year"
+   },
+   {
+    "quelle": "NYT Business",
+    "titel": "How a Tiny Chip Became America’s Biggest Weapon",
+    "url": "https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html",
+    "vorschau": "China’s struggle to produce advanced computer chips may stem from building everything at home, while U.S. chipmakers rely on a global supply chain."
+   },
+   {
+    "quelle": "NYT World",
+    "titel": "From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban",
+    "url": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
+    "vorschau": "Illegal drug makers, cut off from some of the ingredients needed to produce their deadly wares, have come up with a solution: manufacturing their own."
+   },
+   {
+    "quelle": "Wirtschaftswoche",
+    "titel": "Automanager auf Jobsuche: Der harte Realitätscheck beim Gehalt",
+    "url": "https://www.wiwo.de/erfolg/jobsuche/automanager-auf-jobsuche-der-harte-realitaetscheck-beim-gehalt/100276074.html",
+    "vorschau": "Die Autobranche streicht viele Stellen. Sehr gut bezahlte. Das stellt Personalberater und Unternehmen vor ein Problem: Bewerber mit überzogenen Gehaltsforderungen."
+   }
+  ],
+  "📊 Finanzen & Märkte": [
+   {
+    "quelle": "Google Finanzen DE",
+    "titel": "Börse: Dax stabilisiert sich, Bayer mit Kurssprung, Puma-Aktie bricht ein - Manager Magazin",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSjdKdEtPVkJiY2FsaEJxNE1ELW9tWFZWT3FENWt0NkE0ZUZmV3BwVnY3Y24tRVhUUDliZ05ORTgtN3lqbXhxZ2doTFhqc0RzX21QSE93NTdnVGhvZUNKRTh4Sk50YnFGbGduU3NqQnVvS0h4aTNrOGRxd21hcGc4dnJvUmtfM0FnT180OGtRemJSZzdJREZtMkxxa190aG5WMHFfTFlFZnlsY1NXM2s4UlpDYlMyaUU4SmxSM0dEaklXbzBjOHpCNTdlQmxrRnRiMzRFenZqV01tbHFidkRSMA?oc=5",
+    "vorschau": "Börse: Dax stabilisiert sich, Bayer mit Kurssprung, Puma-Aktie bricht ein Manager Magazin"
+   },
+   {
+    "quelle": "Google Finanzen DE",
+    "titel": "Börse Frankfurt in Grün: DAX nachmittags in der Gewinnzone - Finanzen.ch",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQlN6Sk9za0NyLThFOTdnY2ozSWZSSXlIV1ZHUzYxZUlwemN1ZEJGa3NndGVSanZqckppTXYxTzYteFd6WFQ2VVhYSnRKdlVianhWVWx6dEtqQ0JlYlRlOHdfMVJfblJPamtGWDBkdlJseGNQa2Z6cUxsYkRnSUpqVF9VNjRZLUVqYmtqVjJoSHZhcXJhZ01Wd0EtZkJyUnJKOGV5S0ZFZDRVcGxuNW8wN0pPcw?oc=5",
+    "vorschau": "Börse Frankfurt in Grün: DAX nachmittags in der Gewinnzone Finanzen.ch"
+   },
+   {
+    "quelle": "Google Finanzen DE",
+    "titel": "DAX-Aktie zieht an und erreicht entscheidende Marke: Geht es jetzt erst richtig los? - Börse Online",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeF9QQlBGTHhKTXBRNXJFSGl0dWZIZkN1S19FNHFpYnQ1U3dHSl9HUWl4OWlnRVd4SzBjVFc2TURfNkZnOGlVbDZtWUNRdHRVSHpQcFMxQUVlbENNeXNCR044YXM0a2JVVUN3bkNWclFPdHMxSklqTTNkMkU4N1JVZVc5djYxWVJfOWVvZUhCODRmWkx6SGlIZXVKWHpQRkxabklLU29Jc0I2QUplZVdkV0dINWZqQld1Z0RUQmNWQXhWUDk4V1d2S0h6cXpiU3Q3Qk0zc0tBM0l4elZK?oc=5",
+    "vorschau": "DAX-Aktie zieht an und erreicht entscheidende Marke: Geht es jetzt erst richtig los? Börse Online"
+   },
+   {
+    "quelle": "Google Finanzen DE",
+    "titel": "Börse Frankfurt: LUS-DAX im Plus - Finanzen.ch",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOblVybVRaV2Z0dmZ6RXhrZkVGYTlPblhkNk1VMVlQWnpFQmV1TG9IZzdQRnJSbFc2UHFjOUs2V2FCRmdkVmlfb0pNb0wyMnJhWFZwdjhtWVAxSmo0ZlJYVW9Ub0ZRZGpqU2lYOERVUHZiWFI0ZlVvdkxQUk0tejlZNGMyTUN3TExROTNpNFZlQQ?oc=5",
+    "vorschau": "Börse Frankfurt: LUS-DAX im Plus Finanzen.ch"
+   },
+   {
+    "quelle": "Tagesschau",
+    "titel": "Marktbericht: DAX macht ein paar Punkte gut",
+    "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-ezb-102.html",
+    "vorschau": "Der DAX ist leicht erholt in die neue Woche gestartet. Eine Weichenstellung ist das aber noch nicht. Die Märkte bleiben vor allem im Hinblick auf den KI-Boom nervös."
+   },
+   {
+    "quelle": "Google Finanzen DE",
+    "titel": "Krisenfest-Rangliste im DAX: An den zehn schwärzesten Börsentagen 2026 verlor der Index zusammen 21 Prozent – die Fresenius Medical Care Aktie nur 2 Prozent, die SAP Aktie 31 Prozent. Wer hielt stand, wer fiel am tiefsten? - AktienCheck.de",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNzFoN2g3MkM5ZzVaNElGcXF2Y3VVR01HZmh4dEtjZ1Y4QjNyYlE2VWhYRW93RlZmSEVWQjJNeEhIVG8yQlhoWkhVb0NPOEZVNnE2UnpwalZacE16U3Zma3pyZnB6NG8tSFNHQnUzTVExbkxXNldvdGtlcTRIZm5OYzFfeDN2Q3BnUjNxcjBxM2lTbFJhUW4ydWFUWjlWTXpKR19Z?oc=5",
+    "vorschau": "Krisenfest-Rangliste im DAX: An den zehn schwärzesten Börsentagen 2026 verlor der Index zusammen 21 Prozent – die Fresenius Medical Care Aktie nur 2 Prozent, die SAP Aktie 31 Prozent. Wer hielt stand, wer fiel am tiefsten? AktienCheck.de"
+   },
+   {
+    "quelle": "Google Finanzen DE",
+    "titel": "Deutsche Börse Aktie fällt unter SMA50 – Aktien News - XTB.com",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUkpzQmRvcGx5NFF0Sk9yTHdZaGd3NFljNDYwNXhlZThucHRaMVJTdWN1OExkMEdaQjl2VTlXSFhoaTFKYzRIeUpPR1NLNVBoc2s4NG5LeGxHQ0tnRlkzX2ZFTVJ3elR0eXdna2VfV01fLUxpdWNQSzEzelBvS2sxaEFwYloyS25jMUFiUTdrd1NlWjFuSlB1d2FBdlFPekFSUWdYUUJubWw?oc=5",
+    "vorschau": "Deutsche Börse Aktie fällt unter SMA50 – Aktien News XTB.com"
+   },
+   {
+    "quelle": "Google Finanzen DE",
+    "titel": "Aktien Frankfurt Schluss: Dax nur wenig erholt vor Zinsentscheidungen - T-Online",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbDJFNHZ0cURGaWFaOEV4TWVCZHl5N2M4SW03WE9UeHFBanpqVC0yTFRTY2d2RzZheFdLQ0gyS2NSSl84S3F4ZnhnRG9BMFdkWVd5aU9ZU3Qtdkc5SzlLdXJTV1JSQVRKQXlrNHcyM3lUWGdXeG82UkEyR1N5UVlpa0c3SldNZFFHOWVVTmRsMjc5VkFEcXV5MVVKc1NjbDVUWVBXOFZINEt4bWhkZjBrNjE0NW9uSENERVc1b2Y1Q2RrcXVjeDlTS2ZHRklPZw?oc=5",
+    "vorschau": "Aktien Frankfurt Schluss: Dax nur wenig erholt vor Zinsentscheidungen T-Online"
+   },
+   {
+    "quelle": "Google Finanzen DE",
+    "titel": "Beste DAX-Aktien 2026: Bayer vorn mit plus 51 Prozent - AktienCheck.de",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPWk4xbERnMnNpdlIyc0ExVEVCV19tOGNSQk45a0czajdpMTlOUlFuaFJfVnoyUV9rcWhjTDctaDJ4WERQdlozVGp2ek9pOFlkcnZ2MTR1Y2hYZ2t2dXR1LW53?oc=5",
+    "vorschau": "Beste DAX-Aktien 2026: Bayer vorn mit plus 51 Prozent AktienCheck.de"
+   },
+   {
+    "quelle": "Google Finanzen DE",
+    "titel": "DAX-Zeitreise ins Jahr 2016: Vier Konzerne von damals sind rausgeflogen, 14 kamen neu – und zehn der verbliebenen Aktien kosten heute weniger als vor zehn Jahren. Die Bilanz der Mitglieder von damals - AktienCheck.de",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZDZDczAtZm55Uk9PRW5zVlBIZTdOY19ZQnAzZ0lqQjVOVzIxdmZmdlVYc1EzbVg1aWh3eXA1ZFBsVXJreUptcXlNYnVJUnE2TEVrVGhmdFI1OV83eVBjMno4a0owOVNQaERtNkh0a3BrdTUyVlVIaGFJenVPU1MxSUlkM2kyLVhIbm9oX0N4MTFVN01vdEtuelVaRTRuREh3?oc=5",
+    "vorschau": "DAX-Zeitreise ins Jahr 2016: Vier Konzerne von damals sind rausgeflogen, 14 kamen neu – und zehn der verbliebenen Aktien kosten heute weniger als vor zehn Jahren. Die Bilanz der Mitglieder von damals AktienCheck.de"
+   },
+   {
+    "quelle": "Google Finanzen DE",
+    "titel": "Börsennachrichten & Aktienanalysen - Börse Online",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUTBtclZsSWczTmtFS3dhWTJaMkRvNEI2SU9GdmRrTGVTb3RsbnFpOFR4QzdRV1VkZTl3amdvOE5VTDU2ZWV6bTdHV0xEYjBvS2gyTGs2V1RNYjU5eDFMenEzbEFvSDNiYU52RndobW1SM2gyc0MtMVRRcUp3TmI0dTNKU3kzVlFmYUFXb3dtVFVIMWdqVVVwdVFSWkw0ZnFXdzhySDdRRXRCalRSOVZpdnVrQ1pwOV9scms4VUttekVVQQ?oc=5",
+    "vorschau": "Börsennachrichten & Aktienanalysen Börse Online"
+   },
+   {
+    "quelle": "WiWo Finanzen",
+    "titel": "Neocloud-Anbieter: Warum der Fall von CoreWeave ein Menetekel für die KI-Branche ist",
+    "url": "https://www.wiwo.de/finanzen/boerse/coreweave-warum-dieser-fall-ein-menetekel-fuer-die-ki-branche-ist/100277551.html",
+    "vorschau": "Der Neocloud-Anbieter galt als Shootingstar, nun fliegt er aus dem Nasdaq 100. Dahinter stecken drei Probleme – die jetzt nicht nur CoreWeave hat."
+   },
+   {
+    "quelle": "WSJ Markets",
+    "titel": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
+    "url": "https://www.wsj.com/economy/u-s-two-to-10-year-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes-3e4b113f?mod=rss_markets_main",
+    "vorschau": "Treasury yields edged down as persistent inflation raised concerns among investors about the growth impact of anticipated further Federal Reserve interest-rate hikes."
+   },
+   {
+    "quelle": "FT World",
+    "titel": "Has Japan missed a chance to create a chip industry champion?",
+    "url": "https://www.ft.com/content/35190016-1800-4f0b-b388-87bffb34d23a?syn-25a6b1a6=1",
+    "vorschau": "Critics say JSR’s $11bn acquisition by Mitsui Chemicals risks squandering the country’s lead in next-generation semiconductor technology"
+   },
+   {
+    "quelle": "Wirtschaftswoche",
+    "titel": "Euro-Banknoten: Vögel zieren künftig die neuen Euro-Geldscheine",
+    "url": "https://www.wiwo.de/politik/europa/gemeinschaftswaehrung-eisvogel-oder-maria-callas-ezb-zeigt-neue-euro-banknoten/100277438.html",
+    "vorschau": "Eisvogel, Mauerläufer oder Weißstorch – der EZB-Rat hat sich für neue Motive für die Euro-Banknoten entschieden. Bis die Menschen damit bezahlen können, wird es aber noch einige Jahre dauern."
+   },
+   {
+    "quelle": "Guardian World",
+    "titel": "Storks and kingfishers to feature on redesigned euro banknotes",
+    "url": "https://www.theguardian.com/environment/2026/dec/14/storks-kingfishers-european-wildlife-redesigned-new-euro-banknotes",
+    "vorschau": "Wildlife-themed design wins European Central Bank contest, with new notes expected by 2031 White storks, kingfishers and northern gannets soaring over European waterways will grace new euro banknotes expected to enter into circulation by 2031, after a wildlife-themed design won a contest organised by the European Central Bank. The design – which features birds and rivers on one side of the notes and the buildings of the EU’s main political, legal and financial institutions on the other – was the"
+   },
+   {
+    "quelle": "Deutsche Welle",
+    "titel": "ECB presents new euro banknotes",
+    "url": "https://www.dw.com/en/ecb-presents-new-euro-banknotes/a-80224077?maca=en-rss-en-all-1573-rdf",
+    "vorschau": "The European Central Bank has unveiled the winning design for its future banknotes. The ECB says the new notes will be harder to counterfeit, more environmentally friendly and easier for the seeing impaired to recognize."
+   }
+  ],
+  "💻 Tech & KI": [
+   {
+    "quelle": "Google Finanzen DE",
+    "titel": "Apple ist mehr als doppelt so viel wert wie alle 40 DAX-Konzerne zusammen – auch Alphabet, Microsoft, Nvidia und Amazon wiegen jeweils allein mehr als der ganze DAX. Der Größenvergleich in Zahlen - AktienCheck.de",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOXzVDaHlQSnJhdnl2T0xaWFl0QXJ4SXQ5amctUV9DLUdYclVBTmdGaVMzYTZYYkRsa3JvOXN1Y0o1U3JmR0EtdXV6MXQtWUdOM1VUcUdUQlpCR1JsUmdXbkUzSnpGU2xMTnRMQVV6SXhBejktbkFmcFVTYjV5RXI5NzZEQ2dKNnBJblBaOG1qVUFNeGdD?oc=5",
+    "vorschau": "Apple ist mehr als doppelt so viel wert wie alle 40 DAX-Konzerne zusammen – auch Alphabet, Microsoft, Nvidia und Amazon wiegen jeweils allein mehr als der ganze DAX. Der Größenvergleich in Zahlen AktienCheck.de"
+   },
+   {
+    "quelle": "Wirtschaftswoche",
+    "titel": "KI-News aktuell: Anthropic stuft KI-Risiko hoch – Burnham und Microsoft drängen auf Regulierung",
+    "url": "https://www.wiwo.de/unternehmen/it/ki-news-aktuell-anthropic-stuft-ki-risiko-hoch-burnham-draengt-auf-regulierung/100245205.html",
+    "vorschau": "Laut dem Friedensforschungsinstitut Sipri und der Geheimdienstchefin spielt Künstliche Intelligenz in der Kriegsführung eine immer größere Rolle."
+   },
+   {
+    "quelle": "NYT Business",
+    "titel": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
+    "url": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+    "vorschau": "Problems with Azure, Microsoft’s cloud computing service, were mostly resolved by Monday morning and did not appear to be caused by a security breach, the company said. Meta services were also briefly down."
+   },
+   {
+    "quelle": "Guardian World",
+    "titel": "‘Will building datacentres make us safer?’ Our technology and politics reporters answered your questions about cybersecurity in Australia",
+    "url": "https://www.theguardian.com/community/live/2026/dec/15/cyber-attack-australia-woolworths-hack-aus-post-bank-data-breach-ai-your-questions-answered",
+    "vorschau": "As one of Australia’s two biggest supermarkets remained offline following a cyber-attack that has so far cost it $180m, and reports of breaches continued to roll in from other affected businesses, Guardian technology reporter Josh Taylor and political correspondent Josh Butler answered your questions Australian reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks Vole_Canoe asks: What are the barriers to rolling out a nation wide implementation of som"
+   },
+   {
+    "quelle": "FT World",
+    "titel": "Oracle says it completed OpenAI project early, boosting investor outlook",
+    "url": "https://www.ft.com/content/238c82c1-9208-474f-af95-f498b064698d?syn-25a6b1a6=1",
+    "vorschau": "Database group reports better than expected revenue in the latest quarter"
+   },
+   {
+    "quelle": "FT World",
+    "titel": "Wall Street banks bullish on Anthropic as quiet period ends",
+    "url": "https://www.ft.com/content/4a3c8979-9f9e-4fe6-9953-5224e02bf491?syn-25a6b1a6=1",
+    "vorschau": "A total of 46 out of 50 lenders and research groups open coverage with ‘buy’ ratings"
+   },
+   {
+    "quelle": "BBC News",
+    "titel": "Will the Nvidia scandal help rival chip makers?",
+    "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+    "vorschau": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?"
+   },
+   {
+    "quelle": "NYT Business",
+    "titel": "The Deepening Challenges Facing A.I. Data Center Companies",
+    "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+    "vorschau": "Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing."
+   },
+   {
+    "quelle": "WSJ Markets",
+    "titel": "Tech Leads Stocks Lower",
+    "url": "https://www.wsj.com/finance/stocks/tech-leads-stocks-lower-b3b3d9a2?mod=rss_markets_main",
+    "vorschau": "Plus, world leaders gather and Anthropic rises."
+   },
+   {
+    "quelle": "WSJ Markets",
+    "titel": "Tech, Media & Telecom Roundup: Market Talk",
+    "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-8b2bfeee?mod=rss_markets_main",
+    "vorschau": "Find insight on Oracle, Anthropic, Enghouse Systems and more in the latest Market Talks covering Technology, Media and Telecom."
+   },
+   {
+    "quelle": "WSJ World",
+    "titel": "Opinion | Let Jensen Huang Win the AI Race",
+    "url": "https://www.wsj.com/opinion/let-jensen-huang-win-the-ai-race-2cecf997?mod=rss_worldnews",
+    "vorschau": "If Sen. Elizabeth Warren wants to control Nvidia, she should buy shares and seek a seat on the board."
+   }
+  ],
+  "⚡ Energie & Klima": [
+   {
+    "quelle": "FT Economics",
+    "titel": "UK 10-year borrowing costs fall below 5% as oil price drop fuels gilt rally",
+    "url": "https://www.ft.com/content/b7c1b001-e551-4887-91d2-f6bb9dc57a13?syn-25a6b1a6=1",
+    "vorschau": "Falling energy prices and weak economic data have prompted traders to decrease their bets on interest rate rises"
+   }
+  ],
+  "🏥 Gesundheit": [
+   {
+    "quelle": "Deutsche Welle",
+    "titel": "Gunmen kill 2 workers conducting polio vaccine campaign in Pakistan",
+    "url": "https://www.dw.com/en/gunmen-kill-2-workers-conducting-polio-vaccine-campaign-in-pakistan/a-80219409?maca=en-rss-en-all-1573-rdf",
+    "vorschau": "The attack was the second since the vaccination campaign kicked off. Misinformation around polio is common in rural Pakistan, where Islamist militants falsely claim the vaccine aims to sterilize Muslims."
+   }
+  ],
+  "⚖️ Recht & Justiz": [
+   {
+    "quelle": "NYT Politics",
+    "titel": "Supreme Court Declines Challenge to Laws Requiring Ten Commandments in Classrooms",
+    "url": "https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html",
+    "vorschau": "The Supreme Court declined to intervene and review lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the commandments in classrooms."
+   },
+   {
+    "quelle": "NYT US",
+    "titel": "California Supreme Court Poised to Block Newsom’s Death Row Commutations",
+    "url": "https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html",
+    "vorschau": "Gov. Gavin Newsom wants to prevent California from killing 548 prisoners. The state Supreme Court indicated it was prepared to reject his request to commute death sentences for more than half of them."
+   },
+   {
+    "quelle": "FT US",
+    "titel": "Nscale executive accused of stealing trade secrets from rival",
+    "url": "https://www.ft.com/content/06004b65-6c63-458f-a7b3-da166ff5c0ad?syn-25a6b1a6=1",
+    "vorschau": "Lawsuit filed by Applied Digital accused UK neocloud’s chief revenue officer of ‘ongoing corporate espionage’ after leaving competitor"
+   },
+   {
+    "quelle": "FT US",
+    "titel": "Billionaires face a backlash in America. Will that influence judges?",
+    "url": "https://www.ft.com/content/117d5451-1586-4e11-8fb5-99f31d94989d?syn-25a6b1a6=1",
+    "vorschau": "Delaware lawsuit against founders of software group Cloudflare will provide test of whether legal views are changing"
+   }
+  ],
+  "🛡️ Sicherheit & Verteidigung": [
+   {
+    "quelle": "Wirtschaftswoche",
+    "titel": "Rüstung: Kommt bald die Armee der Kampfroboter?",
+    "url": "https://www.wiwo.de/unternehmen/industrie/die-zukunft-des-krieges-kommt-bald-die-armee-der-kampfroboter/100276681.html",
+    "vorschau": "China zeigt einen Militärroboter in Tarnweste, Rheinmetall will nachziehen. Wie viel davon Show ist – und wie viel Zukunft."
+   },
+   {
+    "quelle": "NYT World",
+    "titel": "A Teenage Hero of a Terrorist Attack Seeks a New Mission and Purpose",
+    "url": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
+    "vorschau": "Chaya Dadon, 15, ran to save young children on Bondi Beach in Australia as bullets rained down. She is still processing the events."
+   }
+  ],
+  "🏙️ Gesellschaft": [
+   {
+    "quelle": "BBC News",
+    "titel": "Equality body says it will not take action against Greens over 'Zionism is racism' motion",
+    "url": "https://www.bbc.co.uk/news/articles/cmy0xz1w4reqo?at_medium=RSS&at_campaign=rss",
+    "vorschau": "The Equality and Human Rights Commission say the party has taken steps to prevent discrimination."
+   }
+  ],
+  "🚗 Mobilität & Verkehr": [
+   {
+    "quelle": "FT World",
+    "titel": "UK waters down green jet fuel rules after airline lobbying",
+    "url": "https://www.ft.com/content/e1a03c74-d607-4fb8-83cc-7dacca3b1eba?syn-25a6b1a6=1",
+    "vorschau": "Government says it ‘will continue our work with industry to deliver on our ambitions to reach 10% sustainable fuel by 2030’"
+   },
+   {
+    "quelle": "Wirtschaftswoche",
+    "titel": "Großraumjet 777X: Neuer Rückschlag bei Boeings 777X – Lufthansa wartet",
+    "url": "https://www.wiwo.de/unternehmen/industrie/grossraumjet-777x-neuer-rueckschlag-bei-boeings-777x-lufthansa-wartet/100277689.html",
+    "vorschau": "Das Nachfolge-Modell für den wichtigen Großraum-Jet Boeing 777 ist bereits um Jahre verzögert. Jetzt gibt es das nächste Problem."
+   },
+   {
+    "quelle": "BBC News",
+    "titel": "UK electric vehicle sales target to be cut by government",
+    "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+    "vorschau": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission."
+   },
+   {
+    "quelle": "Guardian World",
+    "titel": "Nauru Airlines accused of serious safety risk as regulator urged to ground fleet",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/15/nauru-airlines-safety-concerns-australia-off-shore-detention-naoero-ntwnfb",
+    "vorschau": "The airline is key to Australia’s $2.5bn offshore detention deal with Pacific island nation Get our breaking news email , free app or daily news podcast The airline responsible for transporting immigration detainees to Naoero – previously known as Nauru – poses a serious safety risk and should be grounded, a legal advocacy group has claimed. Nauru Airlines, the island nation’s national airline, is critical to Australia’s $2.5bn offshore detention arrangement and is the only carrier to offer regu"
+   }
+  ],
+  "🏗️ Immobilien & Bauen": [
+   {
+    "quelle": "Tagesschau",
+    "titel": "Was sich im Mietrecht ändern soll - und was nicht",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/mieten-mietrecht-vorschlaege-expertenkommission-102.html",
+    "vorschau": "Die Mietrechtskommission hat ihre Empfehlungen abgeliefert. Sowohl für Vermieter als auch für Mieter soll sich einiges ändern. Worauf sich die Expertengruppe geeinigt hat und wo keine Einigung gelang."
+   },
+   {
+    "quelle": "WiWo Finanzen",
+    "titel": "Abschlussbericht der Experten: Kommission will Weg zum Bußgeld für sehr hohe Miete vereinfachen",
+    "url": "https://www.wiwo.de/finanzen/immobilien/abschlussbericht-der-experten-kommission-weg-zum-bussgeld-fuer-sehr-hohe-miete-vereinfachen/100277562.html",
+    "vorschau": "Bislang muss ein Vermieter nachweislich die Notlage eines Mieters ausnutzen, damit ein Bußgeld droht. Die Mietrechtskommission will diese Hürde streichen."
+   },
+   {
+    "quelle": "FAZ",
+    "titel": "Mietrechtskommission: Besserer Schutz gegen Wuchermieten",
+    "url": "https://www.faz.net/aktuell/wirtschaft/mietrechtskommission-legt-abschlussbericht-vor-schaerfere-regeln-gegen-mietwucher-201773439.html",
+    "vorschau": "Die „Expertengruppe Mietrecht“ hat ihren Abschlussbericht vorgelegt. Die Bußgeldregelung zu überhöhten Mieten soll verschärft werden. Und für Eigenbedarfskündigungen sollen strengere Regeln gelten."
+   },
+   {
+    "quelle": "FAZ",
+    "titel": "Mietrechtskommission: Die beste Mietenbremse ist Bauen",
+    "url": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/mieten-vermieten/mietrechtskommission-die-beste-mietenbremse-ist-bauen-201774342.html",
+    "vorschau": "Sowohl für Mieter als auch für Vermieter soll sich die Rechtslage verbessern, so rät es eine Kommission der Justizministerin. Das ist gut – aber nicht genug."
+   },
+   {
+    "quelle": "FAZ",
+    "titel": "Merkur braucht Hilfe: Ein erster Warnschuss für Banken im Immobiliengeschäft",
+    "url": "https://www.faz.net/aktuell/finanzen/merkur-privatbank-braucht-hilfe-einlagensicherungsfonds-stuetzt-mit-175-millionen-euro-201773486.html",
+    "vorschau": "Die Merkur Privatbank muss vom Einlagensicherungsfonds mit 175 Millionen Euro gestützt werden. Auch die Aktionäre schießen frisches Geld nach. Auf dem Immobilienmarkt werden Probleme offenkundig."
+   }
+  ],
+  "🇪🇺 Europa & EU": [
+   {
+    "quelle": "FAZ",
+    "titel": "Le Pen und Meloni: Eine Mittelmeerunion gegen Berlin und Brüssel",
+    "url": "https://www.faz.net/aktuell/feuilleton/debatten/le-pens-mittelmeerunion-kojeves-lateinisches-imperium-201772424.html",
+    "vorschau": "Der französisch-russische Philosoph Alexandre Kojève schlug Charles de Gaulle 1945 ein „lateinisches Imperium“ vor, ein katholisches Bündnis von Andalusien bis zum Rhein. Nun wird diese alte Idee wieder aktuell."
+   }
+  ],
+  "📱 Medien & Kultur": [
+   {
+    "quelle": "NYT Business",
+    "titel": "The Internet Is Losing Its Mind Over This Bucket",
+    "url": "https://www.nytimes.com/2026/12/14/business/new-bucket-multipail.html",
+    "vorschau": "It takes a lot to impress social media users. A blue cylindrical container called the MultiPail did it."
+   },
+   {
+    "quelle": "Guardian World",
+    "titel": "Japan sentences remote ringleader of tokuryū crime gang to death",
+    "url": "https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death",
+    "vorschau": "Yuki Watanabe hired ‘pawns’ on social media to carry out a series of violent robberies in which one person was killed A Japanese court has sentenced the ringleader of a criminal gang to death for remotely orchestrating a series of violent robberies in which one person was killed, calling his crimes “extremely despicable”. The public broadcaster NHK said it was the first time the death sentence had been imposed for robberies resulting in one rather than a number of deaths. Continue reading..."
+   }
+  ],
+  "🔥 Sonstiges": [
+   {
+    "quelle": "FT Economics",
+    "titel": "Where globalisation is still alive and well",
+    "url": "https://www.ft.com/content/657eaceb-9323-43a6-9e97-bd1751f9f22f?syn-25a6b1a6=1",
+    "vorschau": "Anti-globalism is making political advances, but commerce tells another story"
+   },
+   {
+    "quelle": "FT Economics",
+    "titel": "Can the US and Europe make each other great again?",
+    "url": "https://www.ft.com/content/4818fbc8-e0ec-445f-92be-2c1d0670723a?syn-25a6b1a6=1",
+    "vorschau": "Both have struggled to reach a consensus about how to deal with Chinese mercantilism"
+   },
+   {
+    "quelle": "FT Economics",
+    "titel": "FirstFT: Borrowing against AI chips tops $200bn",
+    "url": "https://www.ft.com/content/85ef0a94-6027-475b-a020-6115421e675e?syn-25a6b1a6=1",
+    "vorschau": "Also in today’s newsletter: Xi’s warning to Europe and US equities outlook"
+   },
+   {
+    "quelle": "WiWo Finanzen",
+    "titel": "Neobroker: Sechs Prozent Zinsen – Scalable Capital heizt Wettkampf beim Tagesgeld weiter an",
+    "url": "https://www.wiwo.de/finanzen/geldanlage/scalable-capital-neobroker-zahlt-6-prozent-zinsen-und-heizt-wettkampf-beim-tagesgeld-weiter-an/100277597.html",
+    "vorschau": "Der Neobroker lockt Neukunden mit sechs Prozent Zinsen aufs Tagesgeld. Damit führt Scalable Capital im Wettbewerb um Neukunden. Doch das Angebot hat Haken."
+   },
+   {
+    "quelle": "WiWo Finanzen",
+    "titel": "Testament: So verteilt der Milliardär Warren Buffett sein Vermögen",
+    "url": "https://www.wiwo.de/finanzen/boerse/warren-buffett-und-sein-testament-so-verteilt-der-milliardaer-sein-vermoegen/100277730.html",
+    "vorschau": "Schon 2024 hat Buffett festgelegt, wer von seinem Vermögen profitieren soll. Neben seiner Familie bedenkt er auch Freunde und ehemalige Mitarbeiter."
+   },
+   {
+    "quelle": "WiWo Finanzen",
+    "titel": "BörsenTag: Das große Value-Comeback",
+    "url": "https://www.wiwo.de/finanzen/boerse/boersentag-das-grosse-value-comeback/100277530.html",
+    "vorschau": "Der Abstand zwischen Value- und Growth-Aktien ist so groß wie seit dem Jahr 2000 nicht mehr. Steigende Zinsen sind nur ein Grund dafür."
+   },
+   {
+    "quelle": "WiWo Finanzen",
+    "titel": "Altersvorsorge: Diese vier Fälle zeigen, wer vom Altersvorsorgedepot wirklich profitiert",
+    "url": "https://www.wiwo.de/finanzen/vorsorge/altersvorsorgedepot-2027-fuer-wen-sich-die-neue-zusatzrente-wirklich-lohnt/100267511.html",
+    "vorschau": "Das Altersvorsorgedepot läutet eine neue Ära der geförderten Vorsorge ein. Deutschland verabschiedet sich von Garantien und setzt auf Aktien. Das müssen Sie beachten."
+   },
+   {
+    "quelle": "WiWo Finanzen",
+    "titel": "Gasnetz-Rückbau: Fällt die Gasheizung bald aus, weil es kein Netz mehr gibt?",
+    "url": "https://www.wiwo.de/finanzen/immobilien/gasnetz-rueckbau-faellt-die-gasheizung-bald-aus-weil-es-kein-netz-mehr-gibt/100277006.html",
+    "vorschau": "Kommunen dürfen nach dem neuen Energiewirtschaftsgesetz zwar Gasnetze weiterbetreiben. Doch selbst wenn sie das tun, wird es für Gaskunden teurer."
+   },
+   {
+    "quelle": "NYT Business",
+    "titel": "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will",
+    "url": "https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html",
+    "vorschau": "Most of the billionaire’s wealth — and all of his Berkshire Hathaway stock — went to charity. But his will also spells out a range of beneficiaries."
+   },
+   {
+    "quelle": "NYT Business",
+    "titel": "States Sue Federal Regulator Over New Prediction Market Rule",
+    "url": "https://www.nytimes.com/2026/12/14/business/sports-betting-states-cftc-prediction-markets.html",
+    "vorschau": "In an escalating national legal battle, two dozen state attorneys general sued the Commodity Futures Trading Commission to challenge its authority over sports betting."
+   },
+   {
+    "quelle": "NYT Business",
+    "titel": "Cash in Europe Gets a Makeover: It’s Gone to the Birds.",
+    "url": "https://www.nytimes.com/2026/12/14/business/ecb-currency-euro.html",
+    "vorschau": "The next generation of the euro note, which first began circulating in 2002, will feature birds and rivers. The new bills will hit wallets in the 2030s."
+   },
+   {
+    "quelle": "NYT Business",
+    "titel": "BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business",
+    "url": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html",
+    "vorschau": "The British company, which pioneered offshore drilling in a region once rich with energy, is trying to streamline and focus its operations."
+   },
+   {
+    "quelle": "Guardian World",
+    "titel": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+    "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
+    "vorschau": "Organised groups known as ‘goons’ – recruited by politicians to intimidate rivals – are moving online, research finds Kenyan gangs recruited by politicians to intimidate rivals and disrupt events are using TikTok to advertise their work, according to a study published by a Nairobi-based research organisation. Organised groups known locally as “goons” have unleashed chaos at political rallies and anti-government protests across the country in recent years. Disruption is expected to increase in th"
+   },
+   {
+    "quelle": "Guardian World",
+    "titel": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+    "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
+    "vorschau": "Elder, whose age was estimated at 89 or 94, fought to stop environment destruction and protect Indigenous lands Brazil’s most revered Indigenous leader, Raoni Metuktire, who gained international recognition for his efforts to combat environmental destruction and protect Indigenous lands, has died. With his trademark lip plate and bright yellow feather headdress, Metuktire was a member of the Mebêngôkre Indigenous people, known to outsiders as the Kayapó. Continue reading..."
+   },
+   {
+    "quelle": "Guardian World",
+    "titel": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
+    "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
+    "vorschau": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government At least 19 people have been killed in Colombia in an eruption of violence as guerrilla groups retaliated against the attempt by the rightwing president, Abelardo de la Espriella, to clamp down. De la Espriella, in power since August, has launched raids on guerrillas, cartels and groups with paramilitary origins, intensifying the worst wave of violence in a decade. Continue reading..."
+   },
+   {
+    "quelle": "Guardian World",
+    "titel": "Should Australia follow the UK’s lead and crack down on ‘headphone dodgers’ on public transport?",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/15/australia-uk-headphone-dodgers-public-transport",
+    "vorschau": "Andy Burnham is taking action and Australian public transport authorities are getting more complaints, but vanishingly few fines are issued Reader callout: tell us your experiences of ‘headphone dodgers’ on Australian public transport Commute in an Australian city by bus, train, ferry, tram or light rail and you’ve surely encountered the not-so-mythical but oh-so-annoying fellow passenger: the “headphone dodger”. The British prime minister, Andy Burnham, recently announced a crackdown on the so-"
+   },
+   {
+    "quelle": "Guardian World",
+    "titel": "Experts say sniffer dogs encourage harmful drug taking at festivals. NSW police is keeping them anyway",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/15/sydney-epik-festival-deaths-nsw-police-drug-sniffer-dogs-pill-testing-ntwnfb",
+    "vorschau": "After two young men died at Sydney’s Epik festival, there’s renewed pressure on the state government to change police tactics Get our breaking news email , free app or daily news podcast By the time Alex Ross-King and her friends reached the gates of a Sydney festival seven years ago, they were dripping in sweat. The temperature peaked at 33C by 3pm. The 19-year-old, a coronial inquest heard in 2019, had taken almost three caps of MDMA. The inquest found there was “clear evidence” she did this t"
+   },
+   {
+    "quelle": "Guardian World",
+    "titel": "Luke Bateman postpones book tour after backlash over ticket prices: ‘The buck starts and stops with me’",
+    "url": "https://www.theguardian.com/books/2026/dec/15/luke-bateman-postpones-son-of-ember-book-tour-ticket-price-backlash",
+    "vorschau": "BookTok star and former rugby league player says he hopes to bring his debut fantasy novel to ‘every single person’, after being criticised for inaccessible pricing Get our weekend culture and lifestyle email Former rugby league footballer turned BookTok star Luke Bateman has postponed the book tour for his debut novel after a backlash over the ticket prices, including a $250 meet-and-greet tier. Bateman, who became popular as a book reviewer on TikTok after retiring from playing for the Canberr"
+   },
+   {
+    "quelle": "Guardian World",
+    "titel": "Serbians return to devastated homes to collect belongings after deadly factory blasts",
+    "url": "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return",
+    "vorschau": "Police escort evacuees wearing protective gear as investigation continues into explosions that killed at least 14 people Residents have attempted to retrieve belongings from devastated homes as Serbian police sealed off a state-owned explosives factory amid an investigation into a series of blasts that killed at least 14 people and injured more than 1,700. The pre-dawn explosions on Saturday at the Prva Iskra-Namenska Proizvodnja complex in the Belgrade suburb of Barič tore roofs, windows and do"
+   },
+   {
+    "quelle": "Deutsche Welle",
+    "titel": "When dialogue takes courage: DW in Tanzania",
+    "url": "https://www.dw.com/en/when-dialogue-takes-courage-dw-in-tanzania/a-80198269?maca=en-rss-en-all-1573-rdf",
+    "vorschau": "DW and Star TV have launched a new format to bring together different views while supporting and encouraging free speech. \"Convince Me\" explores how compromise and understanding can actually emerge from disagreement."
+   },
+   {
+    "quelle": "Deutsche Welle",
+    "titel": "India's young traders are betting on quick money, big risks",
+    "url": "https://www.dw.com/en/india-s-young-traders-are-betting-on-quick-money-big-risks/a-80220044?maca=en-rss-en-all-1573-rdf",
+    "vorschau": "As more young Indians enter the high-risk derivatives market, many are learning the cost of trading the hard way."
+   },
+   {
+    "quelle": "CNBC Finance",
+    "titel": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
+    "url": "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html",
+    "vorschau": "It comes after the Commodity Futures Trading Commission finalized a rule related to prediction markets earlier this month."
+   },
+   {
+    "quelle": "CNBC Finance",
+    "titel": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+    "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+    "vorschau": "JPMorgan global M&A chief Charlie Bouckaert said AI infrastructure spending will likely hit \"maximum velocity\" in 2027 before plateauing as constraints set in."
+   },
+   {
+    "quelle": "WSJ Markets",
+    "titel": "The Startup Racing to Put Mini Nuclear Reactors on Military Bases—and in Space",
+    "url": "https://www.wsj.com/business/energy-oil/antares-nuclear-reactors-0d93b7f4?mod=rss_markets_main",
+    "vorschau": "Antares has raised nearly $1 billion this year in an effort to deliver reactors to the U.S. military beginning in 2028."
+   },
+   {
+    "quelle": "WSJ Markets",
+    "titel": "Shipping Giant Hapag-Lloyd Revises Offer for Israeli Carrier Zim",
+    "url": "https://www.wsj.com/business/shipping-giant-hapag-lloyd-revises-offer-for-israeli-carrier-zim-deb8c872?mod=rss_markets_main",
+    "vorschau": "Hapag-Lloyd hopes the new terms will ease the Israeli government’s national-security concerns and pave the way for it to agree to the deal."
+   },
+   {
+    "quelle": "WSJ Markets",
+    "titel": "Your Hot Growth Stocks Are Officially in the Bargain Bin",
+    "url": "https://www.wsj.com/finance/stocks/your-hot-growth-stocks-are-officially-in-the-bargain-bin-70260416?mod=rss_markets_main",
+    "vorschau": "Plus, the AI boom’s weakest link"
+   },
+   {
+    "quelle": "WSJ Markets",
+    "titel": "Goldman Sachs Sets Record With $134 Million Deal Fee",
+    "url": "https://www.wsj.com/business/deals/goldman-sachs-record-deal-fee-ea4a71f9?mod=rss_markets_main",
+    "vorschau": "The bank represented Insmed in its $41 billion sale to Sanofi, and it is in line to earn the largest disclosed M&A fee for a single bank."
+   },
+   {
+    "quelle": "WSJ Markets",
+    "titel": "In Buffett’s Will, Friends, Family—and a CNBC Anchor",
+    "url": "https://www.wsj.com/business/buffetts-will-leaves-millions-to-friends-familyand-a-cnbc-anchor-f26b9bc1?mod=rss_markets_main",
+    "vorschau": "Some of the biggest individual gifts will be given to his wife and children as well as select Berkshire colleagues."
+   },
+   {
+    "quelle": "WSJ Markets",
+    "titel": "Health Care Roundup: Market Talk",
+    "url": "https://www.wsj.com/business/health-care-roundup-market-talk-f9a25083?mod=rss_markets_main",
+    "vorschau": "Find insight on Bausch Health, Novo Nordisk, AstraZeneca and more in the latest Market Talks covering Health Care."
+   },
+   {
+    "quelle": "WSJ Markets",
+    "titel": "Financial Services Roundup: Market Talk",
+    "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-756f5a85?mod=rss_markets_main",
+    "vorschau": "Find insight on Zurich Insurance, Hannover Re, Aegon and more in the latest Market Talks covering Financial Services."
+   },
+   {
+    "quelle": "WSJ Markets",
+    "titel": "Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh",
+    "url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-fed-rate-hike-concerns-ai-jitters-weigh-5725dd92?mod=rss_markets_main",
+    "vorschau": "Comments by Fed officials since last week’s meeting have reaffirmed prospects of further monetary-policy tightening."
+   },
+   {
+    "quelle": "WSJ Markets",
+    "titel": "Nikkei Falls 0.6%, Tracking Wall Street’s Losses",
+    "url": "https://www.wsj.com/finance/stocks/nikkei-falls-0-6-tracking-wall-streets-losses-6ce7afad?mod=rss_markets_main",
+    "vorschau": "The Nikkei Stock Average fell 0.6% to 58308.28, tracking Wall Street’s losses overnight."
+   },
+   {
+    "quelle": "WSJ Markets",
+    "titel": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow",
+    "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-tech-fears-fed-outlook-cast-long-shadow-343d9dfa?mod=rss_markets_main",
+    "vorschau": "U.S. stocks ended broadly lower on continued worries over the AI trade and the hawkish shift by monetary policy officials."
+   },
+   {
+    "quelle": "FT World",
+    "titel": "Sajjan Jindal’s big bet on cars",
+    "url": "https://www.ft.com/content/839bc893-fff3-4b97-9483-04cfc49af1f0?syn-25a6b1a6=1",
+    "vorschau": "Also, are retail investors quitting equities?"
+   },
+   {
+    "quelle": "FT World",
+    "titel": "UK government must start ‘afresh’ on social care, says Louise Casey",
+    "url": "https://www.ft.com/content/d579b8ed-77db-4843-a1ef-f46a816d35c5?syn-25a6b1a6=1",
+    "vorschau": "Interim report prepares the case for potentially costly recommendations on reform due next year"
+   },
+   {
+    "quelle": "FT World",
+    "titel": "Head of Met Police’s anti-corruption unit arrested",
+    "url": "https://www.ft.com/content/7d8d21be-53cf-4816-83b7-0b0cfe25342a?syn-25a6b1a6=1",
+    "vorschau": "Officer who runs force’s Directorate of Professional Standards is one of two individuals arrested from the unit"
+   },
+   {
+    "quelle": "FT World",
+    "titel": "US stocks sink as ‘Santa rally’ fades",
+    "url": "https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6=1",
+    "vorschau": "Wall Street reverses early gains at start of last full trading week of 2026"
+   },
+   {
+    "quelle": "FT World",
+    "titel": "Jefferies boss Rich Handler bets on NYC nightlife with Zero Bond stake",
+    "url": "https://www.ft.com/content/d5618e36-dd36-4e34-aab3-051ed25357f7?syn-25a6b1a6=1",
+    "vorschau": "Wall Street’s colourful bank chief takes a stake in private members’ club"
+   },
+   {
+    "quelle": "FAZ",
+    "titel": "Banknoten: Vögel zieren künftig neue Euro-Geldscheine",
+    "url": "https://www.faz.net/aktuell/finanzen/ezb-praesidentin-christine-lagarde-praesentiert-neue-banknoten-voegel-zieren-kuenftig-neue-euro-geldscheine-201775712.html",
+    "vorschau": "Die Euro-Banknoten bekommen ein neues Design: Bald findet sich die bunte Vogelwelt auf den Geldscheinen. Welche Arten zu sehen sind - und wann die Scheine in Umlauf kommen sollen."
+   },
+   {
+    "quelle": "FAZ",
+    "titel": "Merkur Privatbank: Vom Segen zum Fluch",
+    "url": "https://www.faz.net/aktuell/finanzen/merkur-privatbank-braucht-stuetzung-klumpenrisiko-bautraegergeschaeft-wird-zum-verhaengnis-201774360.html",
+    "vorschau": "Die Merkur Privatbank muss gestützt werden. Das sollte nicht überraschen. Das Management hat zu viel auf eine Karte gesetzt – die falsche."
+   },
+   {
+    "quelle": "FAZ",
+    "titel": "Da muss mehr gehen: Ein trauriges Dutzend Börsengänge",
+    "url": "https://www.faz.net/aktuell/finanzen/ipo-bilanz-2026-da-muss-mehr-gehen-als-ein-knappes-dutzend-201774561.html",
+    "vorschau": "Deutschland braucht mehr Börsengänge. Das Potential ist da, aber der Mut fehlt. Nicht nur aufseiten der Investoren."
+   },
+   {
+    "quelle": "FAZ",
+    "titel": "Münchner Krise: Dem FC Bayern fehlen keine Yamals, sondern Adeyemis",
+    "url": "https://www.faz.net/aktuell/sport/fussball/bundesliga/fc-bayern-muenchen-fehlen-keine-yamals-sondern-adeyemis-kommentar-201774808.html",
+    "vorschau": "Wird der deutsche Fußballmeister in dieser Saison vom Pech verfolgt? Das kann man wohl so sagen. Allerdings hat er sich selbst in eine Situation gebracht, in der er zu sehr vom Glück abhängig ist."
+   },
+   {
+    "quelle": "Zeit Online",
+    "titel": "Kollision: Unfall auf A61 bei Swisttal - ein Schwerverletzter",
+    "url": "https://www.zeit.de/news/2026-12/14/unfall-auf-a61-bei-swisttal-sperrung-und-ein-verletzter",
+    "vorschau": ""
+   },
+   {
+    "quelle": "Zeit Online",
+    "titel": "Unfall auf A20: Auto überschlägt sich mehrfach - Feuerwehr befreit Fahrerin",
+    "url": "https://www.zeit.de/news/2026-12/15/auto-ueberschlaegt-sich-mehrfach-feuerwehr-befreit-fahrerin",
+    "vorschau": ""
+   },
+   {
+    "quelle": "Zeit Online",
+    "titel": "Linkes Szeneobjekt: Räumungseinsatz in «Rigaer 94» - Demonstranten protestieren",
+    "url": "https://www.zeit.de/news/2026-12/15/raeumungseinsatz-in-rigaer-94-demonstranten-protestieren",
+    "vorschau": ""
+   },
+   {
+    "quelle": "Zeit Online",
+    "titel": "Tagesgeldzinsen: Lohnt es sich, für 4 Prozent Zinsen ständig neue Konten zu eröffnen?",
+    "url": "https://www.zeit.de/wirtschaft/2026-12/tagesgeldzinsen-bank-kontowechsel-finanzen",
+    "vorschau": "Profis nennen es Tagesgeldhopping: Wir rechnen hier durch, wann sich der Aufwand auszahlt. Und welche Fallstricke niemand übersehen sollte – Grüße an die Schufa!"
+   },
+   {
+    "quelle": "Zeit Online",
+    "titel": "Statistik: Immer mehr Menschen arbeiten im Bereich erneuerbare Energien",
+    "url": "https://www.zeit.de/news/2026-12/15/immer-mehr-menschen-arbeiten-im-bereich-erneuerbare-energien",
+    "vorschau": ""
+   },
+   {
+    "quelle": "Zeit Online",
+    "titel": "Arbeit: Wie es um die Jobs mit Erneuerbaren im Saarland steht",
+    "url": "https://www.zeit.de/news/2026-12/15/wie-es-um-die-jobs-mit-erneuerbaren-im-saarland-steht",
+    "vorschau": ""
+   },
+   {
+    "quelle": "Zeit Online",
+    "titel": "Arbeit: Hessen hat stärksten Jobzuwachs bei erneuerbaren Energien",
+    "url": "https://www.zeit.de/news/2026-12/15/hessen-hat-staerksten-jobzuwachs-bei-erneuerbaren-energien",
+    "vorschau": ""
+   },
+   {
+    "quelle": "Zeit Online",
+    "titel": "Handelsabkommen: USA und Indien beschließen Handelsabkommen",
+    "url": "https://www.zeit.de/politik/ausland/2026-12/handelsabkommen-usa-indien-donald-trump-boeing-zoelle",
+    "vorschau": "Indien hat ein Handelsabkommen im Umfang von mindestens 500 Milliarden Dollar mit den USA geschlossen. Auch mit der EU will Indien ein Freihandelsabkommen unterschreiben."
+   },
+   {
+    "quelle": "Zeit Online",
+    "titel": "Delcy Rodríguez: Venezuelas Übergangspräsidentin begnadigt 1.200 Menschen",
+    "url": "https://www.zeit.de/politik/ausland/2026-12/delcy-rodriguez-amnestie-venezuela-politische-gefangene-nicolas-maduro",
+    "vorschau": "Venezuelas Übergangspräsidentin Delcy Rodríguez hat unter anderem politische Gefangene begnadigt. Die Opposition dringt auf Präsidentschaftswahlen im Juli 2027."
+   },
+   {
+    "quelle": "Tagesschau",
+    "titel": "EU-Parlament stimmt ab: Mehr Zeit für den Abschied vom Verbrenner?",
+    "url": "https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-104.html",
+    "vorschau": "Während die EU-Staaten noch nach einer gemeinsamen Position suchen, will sich das EU-Parlament heute festlegen: Die Abgeordneten entscheiden über ihre Position bei der Abkehr vom \"Verbrenner-Aus\". Von Sarah López."
+   },
+   {
+    "quelle": "Tagesschau",
+    "titel": "USA drohen Kuba erneut und bieten Führung Exil in der Türkei an",
+    "url": "https://www.tagesschau.de/ausland/amerika/usa-bieten-kubanischer-spitze-exil-an-100.html",
+    "vorschau": "Die USA drohen einem Bericht zufolge mit einer Intervention in Kuba und drängen zugleich die Spitze des sozialistischen Staates ins Exil. Davon lässt sich Havanna angeblich wenig beeindrucken. Von Jenny Barke."
+   },
+   {
+    "quelle": "Tagesschau",
+    "titel": "Prozessauftakt zu geplanten Anschlägen auf Synagogen in Köln und Malmö",
+    "url": "https://www.tagesschau.de/ausland/prozessauftakt-geplante-anschlaege-koeln-malmoe-100.html",
+    "vorschau": "In der schwedischen Hauptstadt Stockholm beginnt heute ein Terrorprozess mit Verbindungen nach Deutschland. Der Angeklagte soll unter anderem Anschläge auf Synagogen in Köln und Malmö geplant haben. Von Jana Sinram."
+   },
+   {
+    "quelle": "Tagesschau",
+    "titel": "Indigenen-Anführer Raoni Metuktire: Der Hüter des Amazonas ist tot",
+    "url": "https://www.tagesschau.de/ausland/amerika/brasilien-metuktire-amazonas-100.html",
+    "vorschau": "Sein Engagement für den Regenwald machte ihn weltbekannt. Indigenen-Anführer Raoni Metuktire traf Päpste, Monarchen und legte sich mit manchem Politiker an. Nun starb er im Alter von 94 Jahren."
+   },
+   {
+    "quelle": "Tagesschau",
+    "titel": "Holocaust-Gedenkstätte Yad Vashem errichtet Zentrum in München",
+    "url": "https://www.tagesschau.de/inland/regional/bayern/muenchen-yad-vashem-zentrum-100.html",
+    "vorschau": "Die Holocaust-Gedenkstätte Yad Vashem wird in München ihr erstes Bildungszentrum außerhalb Israels errichten. Es soll innerhalb von drei Jahren eröffnen und ein Ort zum Erinnern werden. Andere Gedenkstätten äußern Bedenken."
+   },
+   {
+    "quelle": "Tagesschau",
+    "titel": "Europäische Zentralbank: Vögel bald auf Euro-Scheinen",
+    "url": "https://www.tagesschau.de/wirtschaft/eu-euro-banknoten-100.html",
+    "vorschau": "Basstölpel statt Beethoven: Die Europäische Zentralbank hat die Motivserie bekannt gegeben, die bald die Euro-Banknoten zieren soll. Zuvor hatten fast zehn Millionen Menschen über die neuen Geldscheine abgestimmt."
+   },
+   {
+    "quelle": "Tagesschau",
+    "titel": "Wohnungen an der Rigaer Straße 94 in Berlin sollen geräumt werden",
+    "url": "https://www.tagesschau.de/inland/regional/berlin/rigaer94-in-berlin-raeumung-100.html",
+    "vorschau": "Seit Jahrzehnten beschäftigt das in Teilen besetzte Haus in Berlin die Eigentümer, Polizei und Gerichte. Am Dienstag sollen Wohnungen im Gebäude an der Rigaer Straße 94 geräumt werden - es gilt als Hochburg der linksextremen Szene."
+   },
+   {
+    "quelle": "Tagesschau",
+    "titel": "Nach Explosionen in Serbien: Große Hilfsbereitschaft, doch die Fragen bleiben",
+    "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hilfsbereitschaft-100.html",
+    "vorschau": "Die Lager sind voll und viele spenden Blut - die Hilfsbereitschaft nach der Explosion in einer Sprengstofffabrik in Serbien ist weiterhin groß. Doch die Menschen stellen Fragen. Von Silke Hahne."
+   },
+   {
+    "quelle": "Wirtschaftswoche",
+    "titel": "Autobauer: Stellantis drosselt Produktion in neun Werken",
+    "url": "https://www.wiwo.de/unternehmen/auto/stellantis-autobauer-drosselt-produktion-in-neun-werken/100277676.html",
+    "vorschau": "Der Autobauer zieht die Produktionsbremse. In den ersten drei Monaten 2027 soll die Fertigung in neun Werken in Nordamerika zeitweise ruhen."
+   },
+   {
+    "quelle": "Wirtschaftswoche",
+    "titel": "WirmachenDruck: Die Aufsteiger-Geschichte zweier Brüder",
+    "url": "https://www.wiwo.de/unternehmen/industrie/wirmachendruck-wie-zwei-brueder-europas-groesstes-printunternehmen-aufbauten/100277030.html",
+    "vorschau": "Die Brüder Samuel und Johannes Voetter haben mit Visitenkarten, Kaffee­bechern und Duschrückwänden Europas größtes Printunternehmen aufgebaut. Der Weg dahin: eine Achterbahnfahrt."
+   },
+   {
+    "quelle": "Wirtschaftswoche",
+    "titel": "Nachfolge in Familienunternehmen: So kann die eigene Firma doch überleben",
+    "url": "https://www.wiwo.de/erfolg/management/nachfolge-in-familienunternehmen-so-kann-die-eigene-firma-doch-ueberleben/29685086.html",
+    "vorschau": "Wenn Betriebe wegen fehldender Nachfolger dicht machen, ist das bitter für Unternehmer wie Mitarbeiter. Viele müssen auch schließen, weil die Kinder die Nachfolge nicht antreten wollen. Was sind die Alternativen?"
+   },
+   {
+    "quelle": "Wirtschaftswoche",
+    "titel": "Spritpreisdeckel: Was sich für Autofahrer im Januar ändert",
+    "url": "https://www.wiwo.de/politik/konjunktur/tanken-deckel-statt-12-uhr-regel-was-heisst-das-fuer-den-spritpreis/100276942.html",
+    "vorschau": "Der Spritpreisdeckel kommt, die 12-Uhr-Regel und der Tankrabatt enden: Was die Pläne für Verbraucher bedeuten – und ob Autofahrer nochmal tanken sollten."
+   },
+   {
+    "quelle": "Wirtschaftswoche",
+    "titel": "Branchenverband: Stahlverarbeiter – tausende Arbeitsplätze verloren",
+    "url": "https://www.wiwo.de/unternehmen/industrie/branchenverband-stahlverarbeiter-tausende-arbeitsplaetze-verloren/100277577.html",
+    "vorschau": "Schwächere Nachfrage aus Auto- und Maschinenbau setzt die Stahl- und Metallverarbeiter unter Druck. Warum der Branchenverband auch beim Schutz vor Importen mehr Unterstützung verlangt."
+   },
+   {
+    "quelle": "FT US",
+    "titel": "Jeep-owner Stellantis to idle North American production in early 2027",
+    "url": "https://www.ft.com/content/f050aa90-db6b-46ee-8e19-a9e53116d6d9?syn-25a6b1a6=1",
+    "vorschau": "Carmaker struggles with unsold vehicles piling up at dealerships as more Americans are priced out of the market"
+   },
+   {
+    "quelle": "FT US",
+    "titel": "AI-powered hacking tools behind recent surge in attacks",
+    "url": "https://www.ft.com/content/29b48eba-6d9b-4665-bdaa-8bc01fe40808?syn-25a6b1a6=1",
+    "vorschau": "Senior executives warn wave of incidents beginning in November is ‘just the prelude’"
+   },
+   {
+    "quelle": "NYT Politics",
+    "titel": "U.S. Says It Has Reached Trade Deals With India and Vietnam",
+    "url": "https://www.nytimes.com/2026/12/14/us/politics/trade-deal-india-vietnam-united-states.html",
+    "vorschau": "The preliminary agreements, which need to be finalized, include reductions of tariffs on U.S. exports and deepen America’s presence in Asia."
+   },
+   {
+    "quelle": "NYT Politics",
+    "titel": "José E. Serrano, Lawmaker Who Represented South Bronx for Decades, Has Died",
+    "url": "https://www.nytimes.com/2026/12/14/nyregion/jose-e-serrano-dead.html",
+    "vorschau": "The longest-serving Hispanic and Puerto Rican member of the House, he fought for federal funds to help revive his district. He died at 83."
+   },
+   {
+    "quelle": "Google Finanzen DE",
+    "titel": "Börsengänge: Die große Enttäuschung auf dem Parkett. - FAZ",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ1daMjVCQmZSNjhuX0NpY2VzY1U4TVljcGM0Ynk2V0xSZjlFbm9UNzBUQnc4ajZaMmNEcHNRbnNaZmR5VTFTWmhYM3JBYWx0NV9GN0hjOEdZeUE5RXRwNnpfRzRET3pLem5tMHYtTDJsVy11Z3RneHEzRWNnVHNaV2VOM3RNVWRQRHppUlpSVGR6Y1FvczgxOUFfckJMa0xjbzIxODdxbkNoQQ?oc=5",
+    "vorschau": "Börsengänge: Die große Enttäuschung auf dem Parkett. FAZ"
+   },
+   {
+    "quelle": "BBC News",
+    "titel": "Social care failings in England enough to make blood boil, says government review",
+    "url": "https://www.bbc.co.uk/news/articles/cqe87xknz10wo?at_medium=RSS&at_campaign=rss",
+    "vorschau": "Interim report from Casey Commission reveals devastating failures in England's care system and calls for radical overhaul."
+   },
+   {
+    "quelle": "BBC News",
+    "titel": "'We've lived the same stories,' Gisèle Pelicot tells Joanne Young as they meet for the first time",
+    "url": "https://www.bbc.co.uk/news/articles/cqrkgv6787k1o?at_medium=RSS&at_campaign=rss",
+    "vorschau": "The two women, brought together in Paris by BBC Newsnight, discuss why they spoke out after being drugged and abused by their husbands without their knowledge."
+   },
+   {
+    "quelle": "BBC News",
+    "titel": "A hug, tears and a message of hope - watch Joanne Young and Gisèle Pelicot's emotional encounter",
+    "url": "https://www.bbc.co.uk/news/videos/cwm25r0z41nyo?at_medium=RSS&at_campaign=rss",
+    "vorschau": "BBC Newsnight organised for the two survivors of abuse to meeting and talk in Paris."
+   },
+   {
+    "quelle": "BBC News",
+    "titel": "Billionaire Warren Buffett leaves millions for longtime employees",
+    "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+    "vorschau": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth."
+   },
+   {
+    "quelle": "BBC News",
+    "titel": "Some UK defence capabilities will soon be at lowest point, military chief warns",
+    "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss",
+    "vorschau": "Air Chief Marshall Sir Richard Knighton said there would be \"gaps\" as old equipment was retired and replacements were not ready to be deployed."
+   },
+   {
+    "quelle": "BBC News",
+    "titel": "Two men guilty of killing teenage girl in row over boy",
+    "url": "https://www.bbc.co.uk/news/articles/cmkgd8pn7wq7o?at_medium=RSS&at_campaign=rss",
+    "vorschau": "Blake Dowling and Archie Rycroft had been on trial at Leeds Crown Court over Chloe's death."
+   },
+   {
+    "quelle": "BBC News",
+    "titel": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+    "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+    "vorschau": "The firm says it has \"identified a security incident\" and is contacting affected customers."
+   },
+   {
+    "quelle": "BBC News",
+    "titel": "Town's entire police force resigns after 70-year-old woman tasered in traffic stop",
+    "url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+    "vorschau": "A tiny Oklahoma town is grappling with the fallout after an elderly woman was pepper-sprayed and tasered."
+   },
+   {
+    "quelle": "BBC News",
+    "titel": "'Getting Cher is better than Elvis,' organisers say, as Glastonbury grows and stages move",
+    "url": "https://www.bbc.co.uk/news/articles/c64gnyv3kd87o?at_medium=RSS&at_campaign=rss",
+    "vorschau": "Organiser Emily Eavis teases line-up additions and improvements to the site after a fallow year."
+   },
+   {
+    "quelle": "BBC News",
+    "titel": "'I got a £25 dessert for £2.87' - how to save on Christmas dinner with yellow sticker items",
+    "url": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
+    "vorschau": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items."
+   },
+   {
+    "quelle": "NYT World",
+    "titel": "Dozens of Miners Missing After Deadly Blast in India",
+    "url": "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html",
+    "vorschau": "Carbon monoxide levels have prevented rescuers from reaching workers trapped underground after an explosion, officials said."
+   },
+   {
+    "quelle": "NYT World",
+    "titel": "Honor, Shields and Swagger: The Legend of Zulu Stick Fighting in South Africa",
+    "url": "https://www.nytimes.com/2026/12/14/world/africa/stick-fighting-zulu-kwazulu-natal.html",
+    "vorschau": "Young men in South Africa are maintaining a centuries-old practice, uniting their communities and history, even as unemployment dims their future."
+   },
+   {
+    "quelle": "NYT World",
+    "titel": "Egypt’s Journalists on Trial",
+    "url": "https://www.nytimes.com/2026/12/14/world/egypt-journalists-g20.html",
+    "vorschau": "More than a decade after the Arab Spring, website blocks, state-linked buyouts and terrorism charges have pushed the country’s remaining independent newsrooms to the brink."
+   },
+   {
+    "quelle": "NYT World",
+    "titel": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
+    "url": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
+    "vorschau": "Born before his Kayapó people had regular contact with Western society, he helped lead the global fight for the protection of Indigenous lands and cultures. He was 94."
+   },
+   {
+    "quelle": "NYT World",
+    "titel": "Why Did We Evolve to Dream? Scientists Want to Know.",
+    "url": "https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html",
+    "vorschau": "You might wonder what your nocturnal reveries mean. Scientists also want to know why we evolved to have them."
+   },
+   {
+    "quelle": "NYT World",
+    "titel": "Born Into Yemen’s War",
+    "url": "https://www.nytimes.com/video/world/middleeast/100000011301234/yemen-war-aden-mother-saudi-arabia-houthis.html",
+    "vorschau": "Shaima Abdulrahman fled the front line of Yemen’s renewed war when she was nine months pregnant. Now her newborn son is fighting for his life in an incubator in the country’s provisional capital, Aden, cared for by nurses who have gone months without pay."
+   },
+   {
+    "quelle": "NYT World",
+    "titel": "‘Everything Had to Be Montessori’: The Rise of a Hot Toy Trend",
+    "url": "https://www.nytimes.com/2026/12/14/us/montessori-toys-playroom.html",
+    "vorschau": "The Montessori name, which was never trademarked, has been attached to a range of products with no connection to the trusted child-learning approach. Many new parents feel pressure to open their wallets."
+   },
+   {
+    "quelle": "NYT US",
+    "titel": "Campbell’s Ends Cream of Onion Soup, to the Ire of Casserole Fans",
+    "url": "https://www.nytimes.com/2026/12/14/us/campbells-cream-of-onion-soup-discontinued.html",
+    "vorschau": "Cans of cream of onion soup disappeared from store shelves this fall after the company discontinued the product in September, a change shoppers recently began to notice."
+   },
+   {
+    "quelle": "NYT US",
+    "titel": "Remains of 28 People Are Found in Stolen Moving Truck in California",
+    "url": "https://www.nytimes.com/2026/12/14/us/human-remains-stolen-truck-torrance-california.html",
+    "vorschau": "The unidentified remains were discovered inside the truck, which was abandoned with the engine running in an alley behind a home in Torrance, the police said."
+   },
+   {
+    "quelle": "NYT US",
+    "titel": "Border Agent Shooting in ‘Road Rage Incident’ Sparks Demand for Answers",
+    "url": "https://www.nytimes.com/2026/12/14/us/san-francisco-road-rage-federal-agent.html",
+    "vorschau": "Few details have emerged in the days since Olivia Kim Quinn was fatally shot by an off-duty federal agent in San Francisco, and no arrests have been made."
+   },
+   {
+    "quelle": "NYT US",
+    "titel": "Wife of Killers’ Guitarist Said She Jumped From Window to Escape Burglars",
+    "url": "https://www.nytimes.com/2026/12/14/us/killers-guitarist-dave-keuning-wife-emilie-burglary.html",
+    "vorschau": "Emilie Keuning was holding her 3-month-old, who was unhurt in the fall from the second story of their home in Los Angeles."
+   },
+   {
+    "quelle": "NYT US",
+    "titel": "After a Three-Year Legal Fight, She Brought Home Her 14th and 15th Child",
+    "url": "https://www.nytimes.com/2026/12/14/us/custody-battle-foster-parents-twins-winquist-lewis.html",
+    "vorschau": "A court decides the fate of 3-year-old twins at the center of a fight between foster parents and a 69-year-old mother of 13."
+   },
+   {
+    "quelle": "NYT US",
+    "titel": "Rigged Bar Exam Scores Mean These Lawyers May Lose Their Licenses",
+    "url": "https://www.nytimes.com/2026/12/14/us/bar-exam-tampering-lawyers-arkansas.html",
+    "vorschau": "Samantha Stephenson was told her law license will no longer be valid after a court employee was accused of tampering with tests. Now she’s trying to salvage her career."
+   },
+   {
+    "quelle": "NYT US",
+    "titel": "South Texas Mosque Fires Come in a Year of Anti-Muslim Rhetoric",
+    "url": "https://www.nytimes.com/2026/12/14/us/south-texas-mosque-fires-anti-muslim-rhetoric.html",
+    "vorschau": "In the Rio Grande Valley, Muslim worshipers plan to pray in one another’s homes and on a local college campus as their congregations prepare to rebuild."
+   },
+   {
+    "quelle": "WSJ World",
+    "titel": "Opinion | This Man May Have the World’s Hardest Job",
+    "url": "https://www.wsj.com/opinion/this-man-may-have-the-worlds-hardest-job-b38b7662?mod=rss_worldnews",
+    "vorschau": "Eisenkot takes office amid strong regional partnerships and new security challenges."
+   },
+   {
+    "quelle": "WSJ World",
+    "titel": "Opinion | U.N. Out of Lebanon",
+    "url": "https://www.wsj.com/opinion/u-n-out-of-lebanon-7e7975a5?mod=rss_worldnews",
+    "vorschau": "France wants to rehabilitate Unifil, the peacekeeping mission that has brought anything but peace."
+   },
+   {
+    "quelle": "WSJ World",
+    "titel": "Opinion | How to Preserve a Language in the AI Age",
+    "url": "https://www.wsj.com/opinion/how-to-preserve-a-language-in-the-ai-age-8c8fe90e?mod=rss_worldnews",
+    "vorschau": "Iceland is investing in technology to keep our tongue alive."
+   }
+  ]
+ }
+}
